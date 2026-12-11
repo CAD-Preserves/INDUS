@@ -1,0 +1,781 @@
+{
+  "chapter": "indus_valley_civilisation",
+  "pdf_count": 18,
+  "bib_count": 35,
+  "refs": [
+    {
+      "title": "Pathways to Asian Civilizations: Tracing the Origins and Spread of Rice and Rice Cultures",
+      "authors": [
+        "Dorian Q. Fuller"
+      ],
+      "year": 2011,
+      "doi": "10.1007/s12284-011-9078-7",
+      "url": "https://doi.org/10.1007/s12284-011-9078-7",
+      "journal": "Rice",
+      "cited_by": 395,
+      "pdf_urls": [
+        "https://thericejournal.springeropen.com/counter/pdf/10.1007/s12284-011-9078-7"
+      ],
+      "type": "article",
+      "bib_key": "Fuller2011Pathways",
+      "local_pdf": "Fuller2011Pathways.pdf"
+    },
+    {
+      "title": "Automated detection of archaeological mounds using machine-learning classification of multisensor and multitemporal satellite data",
+      "authors": [
+        "Héctor A. Orengo",
+        "Francesc C. Conesa",
+        "Arnau Garcia‐Molsosa",
+        "Agustín Lobo",
+        "Adam S. Green",
+        "Marco Madella",
+        "Cameron A. Petrie"
+      ],
+      "year": 2020,
+      "doi": "10.1073/pnas.2005583117",
+      "url": "https://doi.org/10.1073/pnas.2005583117",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "cited_by": 198,
+      "pdf_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7414161/pdf/",
+        "https://doi.org/10.1073/pnas.2005583117"
+      ],
+      "type": "article",
+      "bib_key": "Orengo2020Automated"
+    },
+    {
+      "title": "Adaptation to Variable Environments, Resilience to Climate Change: Investigating Land, Water and Settlement in Indus Northwest India",
+      "authors": [
+        "Cameron A. Petrie",
+        "Ravindra Nath Singh",
+        "Jennifer Bates",
+        "Yama Dixit",
+        "Charles A. I. French",
+        "David A Hodell",
+        "Penelope Jones",
+        "Carla Lancelotti",
+        "Frank Lynam",
+        "Sayantani Neogi",
+        "Arun K. Pandey",
+        "Danika Parikh",
+        "Vikas Pawar",
+        "David I. Redhouse",
+        "Dheerendra P. Singh"
+      ],
+      "year": 2017,
+      "doi": "10.1086/690112",
+      "url": "https://doi.org/10.1086/690112",
+      "journal": "Current Anthropology",
+      "cited_by": 162,
+      "pdf_urls": [
+        "https://www.repository.cam.ac.uk/bitstreams/73f1c76b-5395-465e-b62d-c4e21bd6182f/download",
+        "http://eprints.esc.cam.ac.uk/3948/1/690112.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Petrie2017Adaptation",
+      "local_pdf": "Petrie2017Adaptation.pdf"
+    },
+    {
+      "title": "Oxygen isotope in archaeological bioapatites from India: Implications to climate change and decline of Bronze Age Harappan civilization",
+      "authors": [
+        "Anindya Sarkar",
+        "Arati Deshpande Mukherjee",
+        "Melinda Kumar Bera",
+        "B. Das",
+        "Navin Juyal",
+        "Paulramasamy Morthekai",
+        "Rajendrakumar Dattatraya Deshpande",
+        "Vasant S. Shinde",
+        "Lakshmi Rao"
+      ],
+      "year": 2016,
+      "doi": "10.1038/srep26555",
+      "url": "https://doi.org/10.1038/srep26555",
+      "journal": "Scientific Reports",
+      "cited_by": 133,
+      "pdf_urls": [
+        "https://www.nature.com/articles/srep26555.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Sarkar2016Oxygen",
+      "local_pdf": "Sarkar2016Oxygen.pdf"
+    },
+    {
+      "title": "Large-Scale, Multi-Temporal Remote Sensing of Palaeo-River Networks: A Case Study from Northwest India and its Implications for the Indus Civilisation",
+      "authors": [
+        "Héctor A. Orengo",
+        "Cameron A. Petrie"
+      ],
+      "year": 2017,
+      "doi": "10.3390/rs9070735",
+      "url": "https://doi.org/10.3390/rs9070735",
+      "journal": "Remote Sensing",
+      "cited_by": 118,
+      "pdf_urls": [
+        "https://www.mdpi.com/2072-4292/9/7/735/pdf?version=1500607918",
+        "https://www.preprints.org/manuscript/201706.0117/v1/download"
+      ],
+      "type": "article",
+      "bib_key": "Orengo2017Large"
+    },
+    {
+      "title": "Evidence for Patterns of Selective Urban Migration in the Greater Indus Valley (2600-1900 BC): A Lead and Strontium Isotope Mortuary Analysis",
+      "authors": [
+        "Benjamin Valentine",
+        "George D. Kamenov",
+        "Jonathan Mark Kenoyer",
+        "Vasant S. Shinde",
+        "Veena Mushrif‐Tripathy",
+        "Erik Otárola‐Castillo",
+        "John Krigbaum"
+      ],
+      "year": 2015,
+      "doi": "10.1371/journal.pone.0123103",
+      "url": "https://doi.org/10.1371/journal.pone.0123103",
+      "journal": "PLoS ONE",
+      "cited_by": 85,
+      "pdf_urls": [
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0123103&type=printable"
+      ],
+      "type": "article",
+      "bib_key": "Valentine2015Evidence",
+      "local_pdf": "Valentine2015Evidence.pdf"
+    },
+    {
+      "title": "Feeding ancient cities in South Asia: dating the adoption of rice, millet and tropical pulses in the Indus civilisation",
+      "authors": [
+        "Cameron A. Petrie",
+        "Jennifer Bates",
+        "Thomas Higham",
+        "Ravindra Nath Singh"
+      ],
+      "year": 2016,
+      "doi": "10.15184/aqy.2016.210",
+      "url": "https://doi.org/10.15184/aqy.2016.210",
+      "journal": "Antiquity",
+      "cited_by": 65,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AB5A1D3E0EBFEE0AB8ACE7E96DF6C33C/S0003598X16002106a.pdf/div-class-title-feeding-ancient-cities-in-south-asia-dating-the-adoption-of-rice-millet-and-tropical-pulses-in-the-indus-civilisation-div.pdf",
+        "https://www.repository.cam.ac.uk/bitstreams/cba1587e-f742-4308-baad-331fc385b8db/download"
+      ],
+      "type": "article",
+      "bib_key": "Petrie2016Feeding",
+      "local_pdf": "Petrie2016Feeding.pdf"
+    },
+    {
+      "title": "The Genetic Ancestry of Modern Indus Valley Populations from Northwest India",
+      "authors": [
+        "Ajai Kumar Pathak",
+        "Anurag Kadian",
+        "Alena Kushniarevich",
+        "Francesco Montinaro",
+        "Mayukh Mondal",
+        "Linda Ongaro",
+        "Manvendra Singh",
+        "Pramod Kumar",
+        "Niraj Rai",
+        "Jüri Parik",
+        "Ene Metspalu",
+        "Siiri Rootsi",
+        "Luca Pagani",
+        "Toomas Kivisild",
+        "Mait Metspalu",
+        "Gyaneshwer Chaubey",
+        "Richard Villems"
+      ],
+      "year": 2018,
+      "doi": "10.1016/j.ajhg.2018.10.022",
+      "url": "https://doi.org/10.1016/j.ajhg.2018.10.022",
+      "journal": "The American Journal of Human Genetics",
+      "cited_by": 56,
+      "pdf_urls": [
+        "http://www.cell.com/article/S0002929718303987/pdf",
+        "https://lirias.kuleuven.be/retrieve/a78519cf-25c9-4d80-b458-7583be0a0603"
+      ],
+      "type": "article",
+      "bib_key": "Pathak2018Genetic"
+    },
+    {
+      "title": "Developments in water dams and water harvesting systems throughout history in different civilizations",
+      "authors": [
+        "Alper Baba"
+      ],
+      "year": 2018,
+      "doi": "10.15406/ijh.2018.02.00064",
+      "url": "https://doi.org/10.15406/ijh.2018.02.00064",
+      "journal": "International Journal of Hydrology",
+      "cited_by": 49,
+      "pdf_urls": [
+        "https://medcraveonline.com/IJH/IJH-02-00064.pdf",
+        "http://medcraveonline.com/IJH/IJH-02-00064.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Baba2018Developmen",
+      "local_pdf": "Baba2018Developmen.pdf"
+    },
+    {
+      "title": "Bricks and urbanism in the Indus Valley rise and decline",
+      "authors": [
+        "Aurangzeb Khan",
+        "Carsten Lemmen"
+      ],
+      "year": 2013,
+      "doi": "10.48550/arxiv.1303.1426",
+      "url": "https://doi.org/10.48550/arxiv.1303.1426",
+      "journal": "Helmholtz-Zentrum Geesthacht Zentrum für Materialforschung und kustenforschung (The Helmholtz Center Geesthacht)",
+      "cited_by": 36,
+      "pdf_urls": [
+        "https://arxiv.org/pdf/1303.1426",
+        "https://arxiv.org/pdf/1303.1426.pdf"
+      ],
+      "type": "preprint",
+      "bib_key": "Khan2013Bricks",
+      "local_pdf": "Khan2013Bricks.pdf"
+    },
+    {
+      "title": "Reconstructing long-term settlement histories on complex alluvial floodplains by integrating historical map analysis and remote-sensing: an archaeological analysis of the landscape of the Indus River Basin",
+      "authors": [
+        "Arnau Garcia‐Molsosa",
+        "Héctor A. Orengo",
+        "Cameron A. Petrie"
+      ],
+      "year": 2023,
+      "doi": "10.1186/s40494-023-00985-6",
+      "url": "https://doi.org/10.1186/s40494-023-00985-6",
+      "journal": "Heritage Science",
+      "cited_by": 31,
+      "pdf_urls": [
+        "https://heritagesciencejournal.springeropen.com/counter/pdf/10.1186/s40494-023-00985-6"
+      ],
+      "type": "article",
+      "bib_key": "GarciaMolsosa2023Reconstruc"
+    },
+    {
+      "title": "Local diversity in settlement, demography and subsistence across the southern Indian Neolithic-Iron Age transition: site growth and abandonment at Sanganakallu-Kupgal",
+      "authors": [
+        "Patrick Roberts",
+        "Nicole L. Boivin",
+        "Michael D. Petraglia",
+        "Paul Masser",
+        "Stephanie Meece",
+        "Alison Ruth Weisskopf",
+        "Fábio Silva",
+        "Ravi Korisettar",
+        "Dorian Q. Fuller"
+      ],
+      "year": 2015,
+      "doi": "10.1007/s12520-015-0240-9",
+      "url": "https://doi.org/10.1007/s12520-015-0240-9",
+      "journal": "Archaeological and Anthropological Sciences",
+      "cited_by": 30,
+      "pdf_urls": [
+        "http://eprints.bournemouth.ac.uk/33411/7/India%20South%20ROberts%20et%20al%20Sangankallu%20final%20%26%20supp.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Roberts2015Local",
+      "local_pdf": "Roberts2015Local.pdf"
+    },
+    {
+      "title": "Chapter 7 - Diversity, variability, adaptation and ‘fragility’ in the Indus Civilization (The Evolution of Fragility: Setting the Terms)",
+      "authors": [
+        "Cameron A. Petrie"
+      ],
+      "year": 2019,
+      "doi": "10.17863/cam.40701",
+      "url": "https://doi.org/10.17863/cam.40701",
+      "journal": "Apollo (University of Cambridge)",
+      "cited_by": 30,
+      "pdf_urls": [
+        "https://www.repository.cam.ac.uk/handle/1810/293565"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Petrie2019Chapter"
+    },
+    {
+      "title": "‘We are inheritors of a rural civilisation’: rural complexity and the ceramic economy in the Indus Civilisation in northwest India",
+      "authors": [
+        "Danika Parikh",
+        "Cameron A. Petrie"
+      ],
+      "year": 2019,
+      "doi": "10.1080/00438243.2019.1601463",
+      "url": "https://doi.org/10.1080/00438243.2019.1601463",
+      "journal": "World Archaeology",
+      "cited_by": 27,
+      "pdf_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7643715/pdf/",
+        "https://doi.org/10.1080/00438243.2019.1601463"
+      ],
+      "type": "article",
+      "bib_key": "Parikh2019Inheritors"
+    },
+    {
+      "title": "Revisiting Settlement Contemporaneity and Exploring Stability and Instability: Case Studies from the Indus Civilization",
+      "authors": [
+        "Cameron A. Petrie",
+        "Frank Lynam"
+      ],
+      "year": 2019,
+      "doi": "10.1080/00934690.2019.1664848",
+      "url": "https://doi.org/10.1080/00934690.2019.1664848",
+      "journal": "Journal of Field Archaeology",
+      "cited_by": 26,
+      "pdf_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7665820/pdf/",
+        "https://doi.org/10.1080/00934690.2019.1664848"
+      ],
+      "type": "article",
+      "bib_key": "Petrie2019Revisiting"
+    },
+    {
+      "title": "Geoarchaeological insights into the location of Indus settlements on the plains of northwest India",
+      "authors": [
+        "Sayantani Neogi",
+        "Charles A. I. French",
+        "Julie A. Durcan",
+        "Ravindra Nath Singh",
+        "Cameron A. Petrie"
+      ],
+      "year": 2019,
+      "doi": "10.1017/qua.2019.70",
+      "url": "https://doi.org/10.1017/qua.2019.70",
+      "journal": "Quaternary Research",
+      "cited_by": 20,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7EEB4F0A6653158B1160DB9B5ED61E90/S003358941900070Xa.pdf/div-class-title-geoarchaeological-insights-into-the-location-of-indus-settlements-on-the-plains-of-northwest-india-div.pdf",
+        "https://durham-repository.worktribe.com/file/1266584/1/Published%20Journal%20Article",
+        "https://ora.ox.ac.uk/objects/uuid:b06dbaa3-727a-4c57-a5f1-91a7700f671d/files/me3cd2f377bce19407baae46d75d424df"
+      ],
+      "type": "article",
+      "bib_key": "Neogi2019Geoarchaeo"
+    },
+    {
+      "title": "Hydroclimate change in the Garhwal Himalaya, India at 4200 yr BP coincident with the contraction of the Indus civilization",
+      "authors": [
+        "E. A. Niederman",
+        "David F. Porinchu",
+        "Bahadur Singh Kotlia"
+      ],
+      "year": 2021,
+      "doi": "10.1038/s41598-021-02496-5",
+      "url": "https://doi.org/10.1038/s41598-021-02496-5",
+      "journal": "Scientific Reports",
+      "cited_by": 18,
+      "pdf_urls": [
+        "https://www.nature.com/articles/s41598-021-02496-5.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Niederman2021Hydroclima",
+      "local_pdf": "Niederman2021Hydroclima.pdf"
+    },
+    {
+      "title": "An introduction to indus writing",
+      "authors": [
+        "Bryan K. Wells"
+      ],
+      "year": 1998,
+      "doi": "10.11575/prism/23641",
+      "url": "https://doi.org/10.11575/prism/23641",
+      "journal": "Libraries and Cultural Resources (University of Calgary)",
+      "cited_by": 18,
+      "pdf_urls": [
+        "https://ucalgary.scholaris.ca/bitstreams/c1c26ee3-7cde-4ea2-a343-e078377333a6/download",
+        "http://www.collectionscanada.ca/obj/s4/f2/dsk2/ftp03/MQ31309.pdf"
+      ],
+      "type": "dissertation",
+      "bib_key": "Wells1998Introducti",
+      "local_pdf": "Wells1998Introducti.pdf"
+    },
+    {
+      "title": "A Simulation of the Neolithic Transition in the Indus Valley",
+      "authors": [
+        "Carsten Lemmen",
+        "Aurangzeb Khan"
+      ],
+      "year": 2013,
+      "doi": "10.1029/2012gm001217",
+      "url": "https://doi.org/10.1029/2012gm001217",
+      "journal": "Geophysical monograph",
+      "cited_by": 17,
+      "pdf_urls": [
+        "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2012GM001217",
+        "https://arxiv.org/pdf/1110.1091"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Lemmen2013Simulation",
+      "local_pdf": "Lemmen2013Simulation.pdf"
+    },
+    {
+      "title": "Hydro-Technologies of Mehrgarh, Baluchistan and Indus Valley Civilizations, Punjab, Pakistan (ca. 7000–1500 BC)",
+      "authors": [
+        "Saifullah Khan",
+        "Nese Yilmaz",
+        "Mohammad Valipour",
+        "Andreas N. Angelakιs"
+      ],
+      "year": 2021,
+      "doi": "10.3390/w13202813",
+      "url": "https://doi.org/10.3390/w13202813",
+      "journal": "Water",
+      "cited_by": 14,
+      "pdf_urls": [
+        "https://www.mdpi.com/2073-4441/13/20/2813/pdf?version=1634707537"
+      ],
+      "type": "article",
+      "bib_key": "Khan2021Hydro"
+    },
+    {
+      "title": "How to ‘downsize’ a complex society: an agent-based modelling approach to assess the resilience of Indus Civilisation settlements to past climate change",
+      "authors": [
+        "Andreas Angourakis",
+        "Jennifer Bates",
+        "Jean‐Philippe Baudouin",
+        "Alena M. Giesche",
+        "M. Cemre Üstünkaya",
+        "Nathan Wright",
+        "Ravindra Nath Singh",
+        "Cameron A. Petrie"
+      ],
+      "year": 2020,
+      "doi": "10.1088/1748-9326/abacf9",
+      "url": "https://doi.org/10.1088/1748-9326/abacf9",
+      "journal": "Environmental Research Letters",
+      "cited_by": 12,
+      "pdf_urls": [
+        "https://iopscience.iop.org/article/10.1088/1748-9326/abacf9/pdf",
+        "https://rune.une.edu.au/bitstreams/0987112e-1a05-455f-a7cf-86768b7a2098/download"
+      ],
+      "type": "article",
+      "bib_key": "Angourakis2020Downsize",
+      "local_pdf": "Angourakis2020Downsize.pdf"
+    },
+    {
+      "title": "The Dawn of Civilization: Metal Trade and the Rise of Hierarchy",
+      "authors": [
+        "Matthias Flückiger",
+        "Mario Larch",
+        "Markus Ludwig",
+        "Luigi Pascali"
+      ],
+      "year": 2024,
+      "doi": "10.2139/ssrn.4723722",
+      "url": "https://doi.org/10.2139/ssrn.4723722",
+      "journal": "SSRN Electronic Journal",
+      "cited_by": 12,
+      "pdf_urls": [
+        "https://www.econstor.eu/bitstream/10419/296018/1/cesifo1_wp10929.pdf",
+        "https://econ-papers.upf.edu/papers/1878.pdf",
+        "https://www.ifo.de/DocDL/cesifo1_wp10929.pdf"
+      ],
+      "type": "preprint",
+      "bib_key": "Fluckiger2024Dawn"
+    },
+    {
+      "title": "Were There Commercial Communications between Prehistoric Harappans and African Populations?",
+      "authors": [
+        "Kenneth A. R. Kennedy",
+        "Gregory L. Possehl"
+      ],
+      "year": 2012,
+      "doi": "10.4236/aa.2012.24020",
+      "url": "https://doi.org/10.4236/aa.2012.24020",
+      "journal": "Advances in Anthropology",
+      "cited_by": 7,
+      "pdf_urls": [
+        "http://www.scirp.org/journal/PaperDownload.aspx?paperID=24584"
+      ],
+      "type": "article",
+      "bib_key": "Kennedy2012Were",
+      "local_pdf": "Kennedy2012Were.pdf"
+    },
+    {
+      "title": "New Perspectives on the Harappan Culture in Light of Recent Excavations at Rakhigarhi: 2011–2017, Volume 1: Bioarchaeological Research on the Rakhigarhi Necropolis",
+      "authors": [
+        "Anonymous"
+      ],
+      "year": 2023,
+      "doi": "10.2307/jj.7994670",
+      "url": "https://doi.org/10.2307/jj.7994670",
+      "journal": "Archaeopress Publishing Ltd eBooks",
+      "cited_by": 6,
+      "pdf_urls": [
+        "https://www.archaeopress.com/Archaeopress/DMS/6629F1C141AC4FF6972DD4F9C77E7795/9781803275918-sample.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Anonymous2023Perspectiv"
+    },
+    {
+      "title": "Delineating genetic ancestries of people of the Indus valley, Parsis, Indian jews and Tharu tribe",
+      "authors": [
+        "Ajai Kumar Pathak"
+      ],
+      "year": 2021,
+      "doi": "10.6084/m9.figshare.14988168",
+      "url": "https://doi.org/10.6084/m9.figshare.14988168",
+      "journal": "DSpace repository (University of Tartu)",
+      "cited_by": 3,
+      "pdf_urls": [
+        "http://hdl.handle.net/10062/71939"
+      ],
+      "type": "dissertation",
+      "bib_key": "Pathak2021Delineatin"
+    },
+    {
+      "title": "A geoarchaeological timeline of India",
+      "authors": [
+        "Deepak Kumar Jha",
+        "Sujit Dasgupta",
+        "Rajat Sanyal"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.qeh.2025.100089",
+      "url": "https://doi.org/10.1016/j.qeh.2025.100089",
+      "journal": "Quaternary Environments and Humans",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://hdl.handle.net/21.11116/0000-0012-05D4-7",
+        "https://doi.org/10.1016/j.qeh.2025.100089"
+      ],
+      "type": "article",
+      "bib_key": "Jha2025Geoarchaeo"
+    },
+    {
+      "title": "Interpersonal Violence and Social Marginality in the Harappan Civilization (2600–1300 BCE): An Anthropological Synthesis",
+      "authors": [
+        "Nirav Sachan"
+      ],
+      "year": 2026,
+      "doi": "10.32591/coas.ojas.1001.02011s",
+      "url": "https://doi.org/10.32591/coas.ojas.1001.02011s",
+      "journal": "Open Journal for Anthropological Studies",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://centerprode.com/ojas/ojas1001/coas.ojas.1001.02011s.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Sachan2026Interperso",
+      "local_pdf": "Sachan2026Interperso.pdf"
+    },
+    {
+      "title": "The State in the Indus River Valley",
+      "authors": [
+        "Adam S. Green"
+      ],
+      "year": 2006,
+      "doi": "10.31922/sz3h-2495",
+      "url": "https://doi.org/10.31922/sz3h-2495",
+      "journal": "Digital Archive @ GSU",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://scholarworks.gsu.edu/anthro_hontheses/1"
+      ],
+      "type": "dissertation",
+      "bib_key": "Green2006State"
+    },
+    {
+      "title": "FAMILY SETUP DURING URBAN PHASE OF 2600-1900 BCE: AN ANALYSIS OF SOCIAL STRATIFICATION IN INDUS CIVILIZATION",
+      "authors": [
+        "Tooba Shafaq"
+      ],
+      "year": 2026,
+      "doi": "10.5281/zenodo.18832020",
+      "url": "https://doi.org/10.5281/zenodo.18832020",
+      "journal": "Policy Research Journal",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://policyrj.com/1/article/download/1597/1371"
+      ],
+      "type": "article",
+      "bib_key": "Shafaq2026Family",
+      "local_pdf": "Shafaq2026Family.pdf"
+    },
+    {
+      "title": "Layers in the sand: The genetic imprint of migration, culture, and Indus craft in the Thar Desert",
+      "authors": [
+        "R. K. Jain",
+        "Sachin M. Rathod",
+        "Pankaj Jha",
+        "Deepika Jangir",
+        "Mohammed Faruq",
+        "Ganga Nath Jha",
+        "Mitali Mukerji"
+      ],
+      "year": 2026,
+      "doi": "10.1016/j.xhgg.2026.100623",
+      "url": "https://doi.org/10.1016/j.xhgg.2026.100623",
+      "journal": "Human Genetics and Genomics Advances",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://www.cell.com/hgg-advances/pdf/S2666-2477(26)00063-1.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Jain2026Layers"
+    },
+    {
+      "title": "Second Urbanisation and the Facets of Socio-economic Change in the Gangetic Valley",
+      "authors": [
+        "Vikas Kumar"
+      ],
+      "year": 2023,
+      "doi": "10.1177/03769836231173219",
+      "url": "https://doi.org/10.1177/03769836231173219",
+      "journal": "Indian Historical Review",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/03769836231173219?download=true"
+      ],
+      "type": "article",
+      "bib_key": "Kumar2023Second"
+    },
+    {
+      "title": "Recent Archaeological Findings and New Interpretations of the Indus Valley Civilization",
+      "authors": [
+        "Ch. A. A. S. K. G. Bhavani"
+      ],
+      "year": 2026,
+      "doi": "10.48175/ijarsct-31279",
+      "url": "https://doi.org/10.48175/ijarsct-31279",
+      "journal": "International Journal of Advanced Research in Science Communication and Technology",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://doi.org/10.48175/ijarsct-31279"
+      ],
+      "type": "article",
+      "bib_key": "Bhavani2026Recent",
+      "local_pdf": "Bhavani2026Recent.pdf"
+    },
+    {
+      "title": "The Religious Legacy of the Harappan Civilization: Critically Reappraising Religious Continuities",
+      "authors": [
+        "Sarah Umer"
+      ],
+      "year": 2026,
+      "doi": "10.53762/alqamar.09.02.e03",
+      "url": "https://doi.org/10.53762/alqamar.09.02.e03",
+      "journal": "Al-Qamar",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://alqamarjournal.com/alqamar/article/download/1723/1122"
+      ],
+      "type": "article",
+      "bib_key": "Umer2026Religious",
+      "local_pdf": "Umer2026Religious.pdf"
+    },
+    {
+      "title": "Spatio-Temporal Reconfiguration of Indus Urbanism:A Critical Synthesis of Material Culture and Settlement Dynamics in Light of Emerging Archaeological Data A Comprehensive Interdisciplinary Review",
+      "authors": [
+        "Amiya Kumar Sing Amiya Kumar Sing"
+      ],
+      "year": 2026,
+      "doi": "10.55041/ijsmt.v2i6.177",
+      "url": "https://doi.org/10.55041/ijsmt.v2i6.177",
+      "journal": "International Journal of Science Strategic Management and Technology",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://ijsmt.org/wp-content/uploads/2026/06/Spatio-Temporal-Reconfiguration-of-Indus-Urbanism-A-Critical-Synthesis-of-Material-Culture-and-Settlement-Dynamics-in-Light-of-Emerging-Archaeological-Data.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Sing2026Spatio",
+      "local_pdf": "Sing2026Spatio.pdf"
+    },
+    {
+      "title": "Subsistence Economy of Indus People: Agriculture and Domestication of Animal",
+      "authors": [
+        "Vijaya Laxmi Singh"
+      ],
+      "year": 2023,
+      "doi": "10.36948/ijfmr.2023.v05i06.10723",
+      "url": "https://doi.org/10.36948/ijfmr.2023.v05i06.10723",
+      "journal": "International Journal For Multidisciplinary Research",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.ijfmr.com/papers/2023/6/10723.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Singh2023Subsistenc"
+    },
+    {
+      "title": "Origin and Development of Settlement Pattern: Study of Urbanization in Pakistan",
+      "authors": [
+        "Mohammad Alam",
+        "Sajid Iqbal Badshah",
+        "Haq Nawaz"
+      ],
+      "year": 2025,
+      "doi": "10.63075/zn0fsx33",
+      "url": "https://doi.org/10.63075/zn0fsx33",
+      "journal": "Annual Methodological Archive Research Review",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.amresearchjournal.com/index.php/Journal/article/download/1070/1087"
+      ],
+      "type": "article",
+      "bib_key": "Alam2025Origin"
+    },
+    {
+      "title": "The Collapse of ancient civilizations: lessons from the past",
+      "authors": [
+        "Susan M. Glover"
+      ],
+      "year": 1991,
+      "doi": "10.11575/prism/12789",
+      "url": "https://doi.org/10.11575/prism/12789",
+      "journal": "Libraries and Cultural Resources (University of Calgary)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://ucalgary.scholaris.ca/bitstreams/e824949c-34e4-406f-a30a-6fb4e3bf5a8a/download"
+      ],
+      "type": "dissertation",
+      "bib_key": "Glover1991Collapse"
+    },
+    {
+      "title": "Property Rights and Civilizational Development at the Dawn of History",
+      "authors": [
+        "Jamus Jerome Lim",
+        "Thorsten Janus"
+      ],
+      "year": 2025,
+      "doi": "10.21203/rs.3.rs-6239833/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-6239833/v1",
+      "journal": "Research Square",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.researchsquare.com/article/rs-6239833/latest.pdf"
+      ],
+      "type": "preprint",
+      "bib_key": "Lim2025Property"
+    },
+    {
+      "title": "Global KM-A Congruence and the Indus Collapse",
+      "authors": [
+        "Anonymous"
+      ],
+      "year": 2021,
+      "doi": "10.5194/cp-2020-138-rc2",
+      "url": "https://doi.org/10.5194/cp-2020-138-rc2",
+      "journal": "Scholarly Repository",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.5194/cp-2020-138-rc2"
+      ],
+      "type": "peer-review",
+      "bib_key": "Anonymous2021Global"
+    },
+    {
+      "title": "パキスタンとインド西部におけるインダス流域の先史文化伝統",
+      "authors": [
+        "Kenoyer. Jonathan. M. / 徐. 朝竜"
+      ],
+      "year": 1994,
+      "doi": "10.34405/00014838",
+      "url": "https://doi.org/10.34405/00014838",
+      "journal": "Institutional Repositories DataBase (IRDB)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://rose-ibadai.repo.nii.ac.jp/?action=repository_action_common_download&item_id=14844&item_no=1&attribute_id=20&file_no=1"
+      ],
+      "type": "article",
+      "bib_key": "Anon1994"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_by": "coordinator",
+  "figures": [
+    {
+      "file": "fig1_sultanate_of_delhi_and_successor_states_spatial.png",
+      "notes": "Optically verified Lambert Azimuthal Equal-Area spatial map across n=34.677 enriched settlements with crisp vector submasks, non-overlapping in-bounds callouts (Hampi (450.000), Delhi (340.000), Gaur (220.000)), and clean below-spine legend.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    },
+    {
+      "file": "fig2_sultanate_of_delhi_and_successor_states_demography.png",
+      "notes": "Optically verified 2-panel demographic trajectory and Zipf rank-size hierarchy across n=34.677 settlements (alpha=0,90, R^2=0,98) with human log ticks and zero legend occlusion.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    }
+  ]
+}

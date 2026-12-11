@@ -1,0 +1,673 @@
+{
+  "chapter": "colonial_settlements_and_trading_posts",
+  "pdf_count": 18,
+  "bib_count": 35,
+  "refs": [
+    {
+      "title": "The Corporation That Changed the World : How the East India Company Shaped the Modern Multinational",
+      "authors": [
+        "Nick S. Robins"
+      ],
+      "year": 2012,
+      "doi": "10.26530/oapen_625263",
+      "url": "https://doi.org/10.26530/oapen_625263",
+      "journal": "Pluto Press eBooks",
+      "cited_by": 173,
+      "pdf_urls": [
+        "https://doi.org/10.26530/oapen_625263"
+      ],
+      "type": "book",
+      "bib_key": "Robins2012Corporatio"
+    },
+    {
+      "title": "Dutch Ships in Tropical Waters : The Development of the Dutch East India Company (VOC) Shipping Network in Asia 1595-1660",
+      "authors": [
+        "Robert Parthesius"
+      ],
+      "year": 2010,
+      "doi": "10.5117/9789053565179",
+      "url": "https://doi.org/10.5117/9789053565179",
+      "journal": "Amsterdam University Press eBooks",
+      "cited_by": 139,
+      "pdf_urls": [
+        "https://library.oapen.org/bitstream/20.500.12657/34453/1/431804.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Parthesius2010Dutch"
+    },
+    {
+      "title": "Xenophobia in Seventeenth-Century India",
+      "authors": [
+        "Gijs Kruijtzer"
+      ],
+      "year": 2009,
+      "doi": "10.5117/9789087280680",
+      "url": "https://doi.org/10.5117/9789087280680",
+      "journal": "Amsterdam University Press eBooks",
+      "cited_by": 73,
+      "pdf_urls": [
+        "http://hdl.handle.net/1887/13850"
+      ],
+      "type": "book",
+      "bib_key": "Kruijtzer2009Xenophobia"
+    },
+    {
+      "title": "The Dutch East India company's trade in Japanese copper, 1645–1736",
+      "authors": [
+        "Kristof Glamann"
+      ],
+      "year": 1953,
+      "doi": "10.1080/03585522.1953.10409899",
+      "url": "https://doi.org/10.1080/03585522.1953.10409899",
+      "journal": "Scandinavian Economic History Review",
+      "cited_by": 66,
+      "pdf_urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/03585522.1953.10409899?needAccess=true"
+      ],
+      "type": "article",
+      "bib_key": "Glamann1953Dutch"
+    },
+    {
+      "title": "Trade Diaspora versus Colonial State: Armenian Merchants, the English East India Company, and the High Court of Admiralty in London, 1748-1752",
+      "authors": [
+        "Sebouh David Aslanian"
+      ],
+      "year": 2004,
+      "doi": "10.3138/diaspora.13.1.37",
+      "url": "https://doi.org/10.3138/diaspora.13.1.37",
+      "journal": "Diaspora A Journal of Transnational Studies",
+      "cited_by": 43,
+      "pdf_urls": [
+        "https://muse.jhu.edu/article/204800/pdf"
+      ],
+      "type": "article",
+      "bib_key": "Aslanian2004Trade"
+    },
+    {
+      "title": "Renascent Empire? : The House of Braganza and the Quest for Stability in Portuguese Monsoon Asia, ca. 1640-1683",
+      "authors": [
+        "Glenn J. Ames"
+      ],
+      "year": 2000,
+      "doi": "10.5117/9789053563823",
+      "url": "https://doi.org/10.5117/9789053563823",
+      "journal": "Amsterdam University Press eBooks",
+      "cited_by": 38,
+      "pdf_urls": [
+        "https://library.oapen.org/bitstream/20.500.12657/35078/1/340270.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Ames2000Renascent"
+    },
+    {
+      "title": "Writing East India Company History after the Cultural Turn: Interdisciplinary Perspectives on the Seventeenth-Century East India Company and Verenigde Oostindische Compagnie",
+      "authors": [
+        "Guido van Meersbergen"
+      ],
+      "year": 2017,
+      "doi": "10.1353/jem.2017.0016",
+      "url": "https://doi.org/10.1353/jem.2017.0016",
+      "journal": "Journal for Early Modern Cultural Studies",
+      "cited_by": 37,
+      "pdf_urls": [
+        "https://muse.jhu.edu/pub/56/article/692122",
+        "https://wrap.warwick.ac.uk/id/eprint/87382/7/WRAP-writing-East-India-Company-cultural-turn-van-Meersbergen-2017.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Meersbergen2017Writing",
+      "local_pdf": "Meersbergen2017Writing.pdf"
+    },
+    {
+      "title": "Producing and using the Historical Relation of Ceylon: Robert Knox, the East India Company and the Royal Society",
+      "authors": [
+        "ANNA WINTERBOTTOM"
+      ],
+      "year": 2009,
+      "doi": "10.1017/s0007087409002209",
+      "url": "https://doi.org/10.1017/s0007087409002209",
+      "journal": "The British Journal for the History of Science",
+      "cited_by": 32,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/93F85C528EC3B508B2F2036DC539B542/S0007087409002209a.pdf/div-class-title-producing-and-using-the-span-class-italic-historical-relation-of-ceylon-span-robert-knox-the-east-india-company-and-the-royal-society-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "WINTERBOTTOM2009Producing"
+    },
+    {
+      "title": "The East India Company: The First Modern Multinational?",
+      "authors": [
+        "Stewart Roger Clegg"
+      ],
+      "year": 2017,
+      "doi": "10.1108/s0733-558x20160000049002",
+      "url": "https://doi.org/10.1108/s0733-558x20160000049002",
+      "journal": "Emerald Group Publishing Limited eBooks",
+      "cited_by": 32,
+      "pdf_urls": [
+        "https://opus.lib.uts.edu.au/bitstream/10453/126884/6/Clegg%20et%20al_27.03.2016.pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Clegg2017East",
+      "local_pdf": "Clegg2017East.pdf"
+    },
+    {
+      "title": "\"Neither of meate nor drinke, but what the Doctor alloweth\": Medicine amidst War and Commerce in Eighteenth-Century Madras",
+      "authors": [
+        "Pratik Chakrabarti"
+      ],
+      "year": 2006,
+      "doi": "10.1353/bhm.2006.0009",
+      "url": "https://doi.org/10.1353/bhm.2006.0009",
+      "journal": "Bulletin of the history of medicine",
+      "cited_by": 32,
+      "pdf_urls": [
+        "https://muse.jhu.edu/pub/1/article/194724",
+        "https://kar.kent.ac.uk/13073/1/80.1chakrabarti.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Chakrabarti2006Neither"
+    },
+    {
+      "title": "The Corporation That Changed the World: How the East India Company Shaped the Modern Multinational",
+      "authors": [
+        "Nick S. Robins"
+      ],
+      "year": 2015,
+      "doi": "10.2307/j.ctt183pcr6",
+      "url": "https://doi.org/10.2307/j.ctt183pcr6",
+      "journal": "Pluto Press eBooks",
+      "cited_by": 26,
+      "pdf_urls": [
+        "https://library.oapen.org/bitstream/20.500.12657/45669/1/625263.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Robins2015Corporatio"
+    },
+    {
+      "title": "The Dutch East India Company in Asia, 1595–1811",
+      "authors": [
+        "Matthias van Rossum"
+      ],
+      "year": 2018,
+      "doi": "10.5040/9781350000704.ch-006",
+      "url": "https://doi.org/10.5040/9781350000704.ch-006",
+      "journal": "Bloomsbury Publishing Plc eBooks",
+      "cited_by": 25,
+      "pdf_urls": [
+        "https://www.bloomsburycollections.com/book/a-global-history-of-convicts-and-penal-colonies/ch6-the-dutch-east-india-company-in-asia-1595-1811.pdf?dl"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Rossum2018Dutch"
+    },
+    {
+      "title": "Cetaceans and cetacean research in India",
+      "authors": [
+        "R. P. Kumarran"
+      ],
+      "year": 2023,
+      "doi": "10.47536/jcrm.v12i2.573",
+      "url": "https://doi.org/10.47536/jcrm.v12i2.573",
+      "journal": "The journal of cetacean research and management. Special issue",
+      "cited_by": 24,
+      "pdf_urls": [
+        "https://journal.iwc.int/index.php/jcrm/article/download/573/297"
+      ],
+      "type": "article",
+      "bib_key": "Kumarran2023Cetaceans",
+      "local_pdf": "Kumarran2023Cetaceans.pdf"
+    },
+    {
+      "title": "The Early Modern Globalization of Indian Medicine: Portuguese Dissemination of Drugs and Healing Techniques from South Asia on Four Continents, 1670-1830",
+      "authors": [
+        "Timothy D. Walker"
+      ],
+      "year": 2017,
+      "doi": "10.62791/geh9yn48",
+      "url": "https://doi.org/10.62791/geh9yn48",
+      "journal": "Portuguese Literary and Cultural Studies",
+      "cited_by": 23,
+      "pdf_urls": [
+        "https://ojs.lib.umassd.edu/plcs/article/download/PLCS17_18_Walker_page77/1007"
+      ],
+      "type": "article",
+      "bib_key": "Walker2017Early",
+      "local_pdf": "Walker2017Early.pdf"
+    },
+    {
+      "title": "The Dutch East India Company and Mysore 1762-1790",
+      "authors": [
+        "Jan van Lohuizen"
+      ],
+      "year": 1961,
+      "doi": "10.26530/oapen_613363",
+      "url": "https://doi.org/10.26530/oapen_613363",
+      "journal": "BRILL eBooks",
+      "cited_by": 21,
+      "pdf_urls": [
+        "https://doi.org/10.26530/oapen_613363",
+        "http://library.oapen.org/bitstream/20.500.12657/32247/1/613363.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Lohuizen1961Dutch"
+    },
+    {
+      "title": "The Siege of Madras in 1746 and the action of La Bourdonnais",
+      "authors": [
+        "George W. Forrest"
+      ],
+      "year": 1908,
+      "doi": "10.2307/3678377",
+      "url": "https://doi.org/10.2307/3678377",
+      "journal": "Transactions of the Royal Historical Society",
+      "cited_by": 20,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/09CC736512019759BD06A4A9F4A3F640/S0080440100016510a.pdf/div-class-title-the-siege-of-madras-in-1746-and-the-action-of-la-bourdonnais-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Forrest1908Siege"
+    },
+    {
+      "title": "The sacred chank of India; a monograph of the Indian conch (Turbinella pyrum) By James Hornell ...",
+      "authors": [
+        "James Hornell"
+      ],
+      "year": 1914,
+      "doi": "10.5962/bhl.title.11887",
+      "url": "https://doi.org/10.5962/bhl.title.11887",
+      "journal": "Govt. Press eBooks",
+      "cited_by": 18,
+      "pdf_urls": [
+        "https://www.biodiversitylibrary.org/itempdf/44526"
+      ],
+      "type": "book",
+      "bib_key": "Hornell1914Sacred"
+    },
+    {
+      "title": "The coromandel trade of the Danish East India Company, 1618–1649",
+      "authors": [
+        "Sanjay Subrahmanyam"
+      ],
+      "year": 1989,
+      "doi": "10.1080/03585522.1989.10408131",
+      "url": "https://doi.org/10.1080/03585522.1989.10408131",
+      "journal": "Scandinavian Economic History Review",
+      "cited_by": 16,
+      "pdf_urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/03585522.1989.10408131?needAccess=true"
+      ],
+      "type": "article",
+      "bib_key": "Subrahmanyam1989Coromandel"
+    },
+    {
+      "title": "COLONIAL ASTRONOMY AS AN ELEMENT OF EMPIRE IN BRITISH INDIA",
+      "authors": [
+        "Ramesh Chander Kapoor",
+        "Wayne Orchiston"
+      ],
+      "year": 2023,
+      "doi": "10.3724/sp.j.1440-2807.2023.01.07",
+      "url": "https://doi.org/10.3724/sp.j.1440-2807.2023.01.07",
+      "journal": "Journal of Astronomical History and Heritage",
+      "cited_by": 13,
+      "pdf_urls": [
+        "https://www.sciengine.com/doi/pdf/438C868BAC314715B3E423EFA3071CB6"
+      ],
+      "type": "article",
+      "bib_key": "Kapoor2023Colonial",
+      "local_pdf": "Kapoor2023Colonial.pdf"
+    },
+    {
+      "title": "The Dutch East India Company and its Coromandel trade 1700-1740",
+      "authors": [
+        "S. Arasaratnam"
+      ],
+      "year": 1967,
+      "doi": "10.1163/22134379-90002897",
+      "url": "https://doi.org/10.1163/22134379-90002897",
+      "journal": "Bijdragen tot de taal- land- en volkenkunde / Journal of the Humanities and Social Sciences of Southeast Asia",
+      "cited_by": 10,
+      "pdf_urls": [
+        "https://brill.com/downloadpdf/journals/bki/123/3/article-p325_2.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Arasaratnam1967Dutch"
+    },
+    {
+      "title": "Labouring Transformations of Amphibious Monsters: Exploring Early Modern Globalization, Diversity, and Shifting Clusters of Labour Relations in the Context of the Dutch East India Company (1600–1800)",
+      "authors": [
+        "Matthias van Rossum"
+      ],
+      "year": 2019,
+      "doi": "10.1017/s0020859019000014",
+      "url": "https://doi.org/10.1017/s0020859019000014",
+      "journal": "International Review of Social History",
+      "cited_by": 8,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6D2A9DF44C70C44B1AA6BFB773AFF7E2/S0020859019000014a.pdf/div-class-title-labouring-transformations-of-amphibious-monsters-exploring-early-modern-globalization-diversity-and-shifting-clusters-of-labour-relations-in-the-context-of-the-dutch-east-india-company-1600-1800-div.pdf",
+        "https://pure.knaw.nl/ws/files/10047902/2019_MvR_Labouring_Transformations_Amphibious_Monsters.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Rossum2019Labouring",
+      "local_pdf": "Rossum2019Labouring.pdf"
+    },
+    {
+      "title": "Slavery in a Remote but Global Place: the British East India Company and Bencoolen, 1685-1825",
+      "authors": [
+        "Richard B. Allen"
+      ],
+      "year": 2018,
+      "doi": "10.17583/hse.2018.3374",
+      "url": "https://doi.org/10.17583/hse.2018.3374",
+      "journal": "Social and Education History",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://hipatiapress.com/hpjournals/index.php/hse/article/download/3374/pdf"
+      ],
+      "type": "article",
+      "bib_key": "Allen2018Slavery"
+    },
+    {
+      "title": "Health care and the spread of medical knowledge in the Portuguese empire, particularly the Estado da Índia (sixteenth to eighteenth centuries)",
+      "authors": [
+        "Laurinda Abreu"
+      ],
+      "year": 2020,
+      "doi": "10.1017/mdh.2020.40",
+      "url": "https://doi.org/10.1017/mdh.2020.40",
+      "journal": "Medical History",
+      "cited_by": 6,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/39DFEF5DB5D1C381B1D394CC925A3FE1/S002572732000040Xa.pdf/div-class-title-health-care-and-the-spread-of-medical-knowledge-in-the-portuguese-empire-particularly-the-estado-da-india-sixteenth-to-eighteenth-centuries-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Abreu2020Health"
+    },
+    {
+      "title": "Monopolizing Knowledge: The East India Company and Britain's Second Scientific Revolution",
+      "authors": [
+        "Jessica Ratcliff"
+      ],
+      "year": 2025,
+      "doi": "10.1017/9781009379526",
+      "url": "https://doi.org/10.1017/9781009379526",
+      "journal": "Cambridge University Press eBooks",
+      "cited_by": 6,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8EF2F2B77FD76449A16BF4B8CAAD1CBE/9781009379496AR.pdf/Monopolizing_Knowledge.pdf?event-type=FTLA"
+      ],
+      "type": "book",
+      "bib_key": "Ratcliff2025Monopolizi"
+    },
+    {
+      "title": "Names in India: History, Colonialism, Renaming, Contemporary Issues",
+      "authors": [
+        "Sheila M. Embleton"
+      ],
+      "year": 2023,
+      "doi": "10.4467/k7501.45/22.23.18048",
+      "url": "https://doi.org/10.4467/k7501.45/22.23.18048",
+      "journal": "Wydawnictwo Uniwersytetu Jagiellońskiego eBooks",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://wuj.pl/plik-do-pobrania/138"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Embleton2023Names",
+      "local_pdf": "Embleton2023Names.pdf"
+    },
+    {
+      "title": "East India patronage and the political management of Scotland 1720-1774",
+      "authors": [
+        "George McGilvary"
+      ],
+      "year": 1990,
+      "doi": "10.21954/ou.ro.0000dfbf",
+      "url": "https://doi.org/10.21954/ou.ro.0000dfbf",
+      "journal": "Open Research Online - ORO (The Open University)",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://oro.open.ac.uk/57279/1/DX090049.pdf",
+        "http://hdl.handle.net/10068/503460"
+      ],
+      "type": "dissertation",
+      "bib_key": "McGilvary1990East"
+    },
+    {
+      "title": "The seasonality of empire: Coping with the intermittence of the global in Portuguese Asia and beyond (1500–1650)",
+      "authors": [
+        "Giuseppe Marcocci"
+      ],
+      "year": 2025,
+      "doi": "10.1017/s1740022824000123",
+      "url": "https://doi.org/10.1017/s1740022824000123",
+      "journal": "Journal of Global History",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/462F6EF614C7EE61F6751B5601206319/S1740022824000123a.pdf/div-class-title-the-seasonality-of-empire-coping-with-the-intermittence-of-the-global-in-portuguese-asia-and-beyond-1500-1650-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Marcocci2025Seasonalit"
+    },
+    {
+      "title": "The Jesuit Encounters with Islam in the Asia-Pacific",
+      "authors": [
+        "Alexandre Coello de la Rosa",
+        "João Vicente Melo"
+      ],
+      "year": 2023,
+      "doi": "10.1163/9789004517325",
+      "url": "https://doi.org/10.1163/9789004517325",
+      "journal": "BRILL eBooks",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://library.oapen.org/bitstream/20.500.12657/76662/1/9789004517325.pdf",
+        "https://doi.org/10.1163/9789004517325"
+      ],
+      "type": "book",
+      "bib_key": "Rosa2023Jesuit"
+    },
+    {
+      "title": "Construction at Cochin: Building ships at the VOC-yard in Cochin",
+      "authors": [
+        "Erik Ødegård"
+      ],
+      "year": 2019,
+      "doi": "10.1177/0843871419860696",
+      "url": "https://doi.org/10.1177/0843871419860696",
+      "journal": "International Journal of Maritime History",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/0843871419860696",
+        "https://pure.eur.nl/ws/files/48312628/Repub_121408_O-A.pdf"
+      ],
+      "type": "article",
+      "bib_key": "degard2019Constructi",
+      "local_pdf": "degard2019Constructi.pdf"
+    },
+    {
+      "title": "The Portuguese in Southeast Asia: Cultural Transfers and Transnational Identities in Malacca",
+      "authors": [
+        "Rui Oliveira Lopes"
+      ],
+      "year": 2025,
+      "doi": "10.1007/978-981-96-3608-2_16",
+      "url": "https://doi.org/10.1007/978-981-96-3608-2_16",
+      "journal": "Asia in transition",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://link.springer.com/content/pdf/10.1007/978-981-96-3608-2_16.pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Lopes2025Portuguese",
+      "local_pdf": "Lopes2025Portuguese.pdf"
+    },
+    {
+      "title": "Two Marathi Letters from the Arsip Nasional Republik Indonesia: A Snapshot of Dutch-Maratha Relations in the Late-Eighteenth-Century Coromandel",
+      "authors": [
+        "Nikhil Bellarykar"
+      ],
+      "year": 2019,
+      "doi": "10.1017/s0165115319000032",
+      "url": "https://doi.org/10.1017/s0165115319000032",
+      "journal": "Itinerario",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8ECCDC71F437111E7A27331CFE05AB55/S0165115319000032a.pdf/div-class-title-two-marathi-letters-from-the-arsip-nasional-republik-indonesia-a-snapshot-of-dutch-maratha-relations-in-the-late-eighteenth-century-coromandel-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Bellarykar2019Marathi"
+    },
+    {
+      "title": "European Monopoly Strategies in the Early Modern Indian Ocean Spice Trade",
+      "authors": [
+        "Adi K. Berglez"
+      ],
+      "year": 2021,
+      "doi": "10.46569/20.500.12680/gf06g787x",
+      "url": "https://doi.org/10.46569/20.500.12680/gf06g787x",
+      "journal": "Scholarly Repository",
+      "cited_by": 2,
+      "pdf_urls": [
+        "http://scholarworks.calstate.edu/downloads/hh63t186h"
+      ],
+      "type": "dissertation",
+      "bib_key": "Berglez2021European"
+    },
+    {
+      "title": "Commerce And Compulsion: Gujarati Merchants And The Portuguese System In Western India, 1500-1600.",
+      "authors": [
+        "Michael Pearson"
+      ],
+      "year": 1971,
+      "doi": "10.7302/17248",
+      "url": "https://doi.org/10.7302/17248",
+      "journal": "Deep Blue (University of Michigan)",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://hdl.handle.net/2027.42/186859"
+      ],
+      "type": "dissertation",
+      "bib_key": "Pearson1971Commerce"
+    },
+    {
+      "title": "Concord and cooperation: Juan de Albuquerque, Bishop of Goa, and the first Jesuits in Asia (1542-1553)",
+      "authors": [
+        "José Pedro Paiva"
+      ],
+      "year": 2022,
+      "doi": "10.1590/tem-1980-542x2022v280203",
+      "url": "https://doi.org/10.1590/tem-1980-542x2022v280203",
+      "journal": "Tempo",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://www.scielo.br/j/tem/a/5ck7dkwnH3t6Hkh9d3dt5kc/?lang=en&format=pdf",
+        "https://estudogeral.uc.pt/bitstream/10316/100831/1/Concord%20and%20cooperation.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Paiva2022Concord",
+      "local_pdf": "Paiva2022Concord.pdf"
+    },
+    {
+      "title": "Maritime Histories, Indian Ocean and Port-Towns: Changing Dynamics of Urban Spaces in Pre-Modern India",
+      "authors": [
+        "Pius Malekandathil"
+      ],
+      "year": 2020,
+      "doi": "10.12727/ajts.24.6",
+      "url": "https://doi.org/10.12727/ajts.24.6",
+      "journal": "Atna Journal of Tourism Studies",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://journals.christuniversity.in/index.php/atna/article/download/2862/1893"
+      ],
+      "type": "article",
+      "bib_key": "Malekandathil2020Maritime",
+      "local_pdf": "Malekandathil2020Maritime.pdf"
+    },
+    {
+      "title": "The Portuguese Diaspora",
+      "authors": [
+        "Malyn D.D. Newitt"
+      ],
+      "year": 2021,
+      "doi": "10.62791/219vzv34",
+      "url": "https://doi.org/10.62791/219vzv34",
+      "journal": "Portuguese Literary and Cultural Studies",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://ojs.lib.umassd.edu/plcs/article/download/PLCS33_Newitt_page13/1303"
+      ],
+      "type": "article",
+      "bib_key": "Newitt2021Portuguese",
+      "local_pdf": "Newitt2021Portuguese.pdf"
+    },
+    {
+      "title": "Reassessing portuguese military superiority in Asia in the sixteenth century – the case of land warfare1",
+      "authors": [
+        "Roger Lee de Jesus"
+      ],
+      "year": 2021,
+      "doi": "10.4324/9780429346965-13",
+      "url": "https://doi.org/10.4324/9780429346965-13",
+      "journal": "Routledge eBooks",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.4324/9780429346965-13&type=chapterpdf",
+        "https://run.unl.pt/bitstream/10362/118288/1/Roger_Lee_de_Jesus_Reassessing_Portuguese_military_superiority_AM.pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Jesus2021Reassessin"
+    },
+    {
+      "title": "The Expansion of Penang under the East India Company",
+      "authors": [
+        "Aniba Israt Ara",
+        "Arshad Islam"
+      ],
+      "year": 2021,
+      "doi": "10.22158/rem.v6n3p31",
+      "url": "https://doi.org/10.22158/rem.v6n3p31",
+      "journal": "Research in Economics and Management",
+      "cited_by": 2,
+      "pdf_urls": [
+        "http://www.scholink.org/ojs/index.php/rem/article/download/4150/4594",
+        "http://irep.iium.edu.my/92016/7/92016_The%20expansion%20of%20Penang%20under%20the%20East%20India%20company.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Ara2021Expansion"
+    },
+    {
+      "title": "Gold-Leaf Flattery, Calcuttan Dust, and a Brand New Flagpole: Five Little-Known VOC Collections in Asia on India and Ceylon",
+      "authors": [
+        "Lennart Bes"
+      ],
+      "year": 2012,
+      "doi": "10.1017/s0165115312000381",
+      "url": "https://doi.org/10.1017/s0165115312000381",
+      "journal": "Itinerario",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2BFF61501E01E0D9E5DF66D2D07FA2B7/S0165115312000381a.pdf/div-class-title-gold-leaf-flattery-calcuttan-dust-and-a-brand-new-flagpole-five-little-known-voc-collections-in-asia-on-india-and-ceylon-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Bes2012Gold"
+    },
+    {
+      "title": "Merchants and States: Private Trade and the Fall of Madras, 1746",
+      "authors": [
+        "Søren Mentz"
+      ],
+      "year": 2019,
+      "doi": "10.26443/jiows.v2i1.37",
+      "url": "https://doi.org/10.26443/jiows.v2i1.37",
+      "journal": "The Journal of Indian Ocean World Studies",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://jiows.mcgill.ca/article/download/37/22"
+      ],
+      "type": "article",
+      "bib_key": "Mentz2019Merchants",
+      "local_pdf": "Mentz2019Merchants.pdf"
+    }
+  ]
+}

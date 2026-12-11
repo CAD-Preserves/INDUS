@@ -1,0 +1,255 @@
+{
+  "chapter": "nepal_and_bhutan_until_british_rule",
+  "pdf_count": 16,
+  "bib_count": 21,
+  "refs": [
+    {
+      "title": "Ruptured space and spatial estrangement: (Un)making of public space in Kathmandu",
+      "authors": [
+        "Urmi Sengupta"
+      ],
+      "year": 2017,
+      "doi": "10.1177/0042098017727689",
+      "url": "https://doi.org/10.1177/0042098017727689",
+      "journal": "Urban Studies",
+      "cited_by": 14,
+      "pdf_urls": [
+        "https://pureadmin.qub.ac.uk/ws/files/133110023/public_space_Urban_Studies.PDF"
+      ],
+      "type": "article",
+      "bib_key": "Sengupta2017Ruptured",
+      "local_pdf": "Sengupta2017Ruptured.pdf"
+    },
+    {
+      "title": "Urban infrastructure, climate change, disaster and risk: lessons from the past for the future",
+      "authors": [
+        "Robin A. E. Coningham",
+        "Lisa J. Lucero"
+      ],
+      "year": 2021,
+      "doi": "10.5871/jba/009s8.079",
+      "url": "https://doi.org/10.5871/jba/009s8.079",
+      "journal": "Journal of the British Academy",
+      "cited_by": 10,
+      "pdf_urls": [
+        "https://www.thebritishacademy.ac.uk/documents/3539/JBA-9s9-05-Coningham-etal.pdf",
+        "https://durham-repository.worktribe.com/preview/5303371/1223024VOR.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Coningham2021Urban",
+      "local_pdf": "Coningham2021Urban.pdf"
+    },
+    {
+      "title": "Traditional Water Resource Use and Adaptation Efforts in Nepal <Article>",
+      "authors": [
+        "Ranjan Shrestha",
+        "Keshav Lall Maharjan"
+      ],
+      "year": 2016,
+      "doi": "10.15027/39227",
+      "url": "https://doi.org/10.15027/39227",
+      "journal": "Journal of International Development and Cooperation",
+      "cited_by": 8,
+      "pdf_urls": [
+        "https://hiroshima.repo.nii.ac.jp/records/2022042"
+      ],
+      "type": "article",
+      "bib_key": "Shrestha2016Traditiona"
+    },
+    {
+      "title": "Mythical and Symbolic Origins of the City: the Case of the Kathmandu Valley",
+      "authors": [
+        "Gérard Toffin"
+      ],
+      "year": 1990,
+      "doi": "10.1177/039219219003815205",
+      "url": "https://doi.org/10.1177/039219219003815205",
+      "journal": "Diogenes",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://hal.archives-ouvertes.fr/hal-00592202/file/039219219003815205.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Toffin1990Mythical"
+    },
+    {
+      "title": "Conservation and Management of Cultural Heritage of Kathmandu Valley: A Case of Traditional Guthi System",
+      "authors": [
+        "Salik Ram Subedi",
+        "Sudha Shrestha"
+      ],
+      "year": 2024,
+      "doi": "10.3126/jacem.v9i1.71466",
+      "url": "https://doi.org/10.3126/jacem.v9i1.71466",
+      "journal": "Journal of Advanced College of Engineering and Management",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://www.nepjol.info/index.php/JACEM/article/download/71466/54574"
+      ],
+      "type": "article",
+      "bib_key": "Subedi2024Conservati",
+      "local_pdf": "Subedi2024Conservati.pdf"
+    },
+    {
+      "title": "Nepali : The emergence of a national language.",
+      "authors": [
+        "Michael Hütt"
+      ],
+      "year": 1984,
+      "doi": "10.25501/soas.00028974",
+      "url": "https://doi.org/10.25501/soas.00028974",
+      "journal": "SOAS Research Online (SOAS University of London)",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://eprints.soas.ac.uk/28974/1/10673218.pdf",
+        "https://doi.org/10.25501/SOAS.00028974"
+      ],
+      "type": "dissertation",
+      "bib_key": "Hutt1984Nepali"
+    },
+    {
+      "title": "An Ethnographic Study on the Opportunity and Challenges Faced by the Sikamī (Woodcarvers) of Bhaktapur Municipality in Woodcarving",
+      "authors": [
+        "Saroj Raj Gosai"
+      ],
+      "year": 2025,
+      "doi": "10.3126/bagisworij.v4i1.78074",
+      "url": "https://doi.org/10.3126/bagisworij.v4i1.78074",
+      "journal": "Bagiswori Journal",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://www.nepjol.info/index.php/bagisworij/article/download/78074/59815"
+      ],
+      "type": "article",
+      "bib_key": "Gosai2025Ethnograph",
+      "local_pdf": "Gosai2025Ethnograph.pdf"
+    },
+    {
+      "title": "Religious, Cultural and Archaeological Significance of Salinadi River Catchment",
+      "authors": [
+        "Reshma Maskey",
+        "Smriti Regmi"
+      ],
+      "year": 2024,
+      "doi": "10.3126/forestry.v21i1.79665",
+      "url": "https://doi.org/10.3126/forestry.v21i1.79665",
+      "journal": "Forestry Journal of Institute of Forestry Nepal",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.nepjol.info/index.php/forestry/article/download/79665/61013"
+      ],
+      "type": "article",
+      "bib_key": "Maskey2024Religious",
+      "local_pdf": "Maskey2024Religious.pdf"
+    },
+    {
+      "title": "From Darbar to Sangrahalaya : creating new history in the Narayanhiti palace, Nepal",
+      "authors": [
+        "Bryony Whitmarsh"
+      ],
+      "year": 2022,
+      "doi": "10.25501/soas.00030978",
+      "url": "https://doi.org/10.25501/soas.00030978",
+      "journal": "SOAS Research Online (SOAS University of London)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://soas-repository.worktribe.com/file/378021/1/4657_Whitmarsh_text.pdf"
+      ],
+      "type": "dissertation",
+      "bib_key": "Whitmarsh2022Darbar"
+    },
+    {
+      "title": "Cosmos, Consciousness, and Epistemology in the Vedic Sage Tradition: A Shaiva Hermeneutical Perspective",
+      "authors": [
+        "Himal Giri"
+      ],
+      "year": 2026,
+      "doi": "10.2139/ssrn.7562898",
+      "url": "https://doi.org/10.2139/ssrn.7562898",
+      "journal": "SSRN Electronic Journal",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.2139/ssrn.7562898"
+      ],
+      "type": "preprint",
+      "bib_key": "Giri2026Cosmos"
+    },
+    {
+      "bib_key": "Kovacs2024Bengal",
+      "title": "Bengal: From a Periphery to the Heartland of South Asia",
+      "doi": "10.24193/subbgeogr.2024.2.07",
+      "local_pdf": "Kovacs2024Bengal.pdf",
+      "year": 2024
+    },
+    {
+      "bib_key": "Glattli2021Conservati",
+      "title": "Conservation and Contestation at South Asian Heritage Sites",
+      "doi": "10.18452/22372",
+      "local_pdf": "Glattli2021Conservati.pdf",
+      "year": 2021
+    },
+    {
+      "bib_key": "Ling2016India",
+      "title": "India China: Rethinking Borders and Security",
+      "doi": "10.3998/mpub.6577564",
+      "local_pdf": "Ling2016India.pdf",
+      "year": 2016
+    },
+    {
+      "bib_key": "Parajuli1999Agro",
+      "title": "Agro-ecology and irrigation technology : comparative research on farmer-managed irrigation systems in the Mid-hills of Nepal",
+      "doi": "10.18174/197083",
+      "local_pdf": "Parajuli1999Agro.pdf",
+      "year": 1999
+    },
+    {
+      "bib_key": "Blackwell1996Incorporat",
+      "title": "Incorporating Asia in the General Education Curriculum",
+      "doi": "10.65959/eaa.43",
+      "local_pdf": "Blackwell1996Incorporat.pdf",
+      "year": 1996
+    },
+    {
+      "bib_key": "GnecchiRuscone2018Unraveling",
+      "title": "Unraveling the combined effects of demography and natural selection in shaping the genomic background of Southern Himalayan populations",
+      "doi": "10.6092/unibo/amsdottorato/8533",
+      "local_pdf": "GnecchiRuscone2018Unraveling.pdf",
+      "year": 2018
+    },
+    {
+      "bib_key": "Anon2023London",
+      "title": "London South Bank University",
+      "doi": "10.1057/978-1-349-96073-6_3525",
+      "local_pdf": "Anon2023London.pdf",
+      "year": 2023
+    },
+    {
+      "bib_key": "De2022Legacies",
+      "title": "Legacies of domestication, Neolithic diffusion and trade between Indian subcontinent and Island Southeast Asia shape maternal genetic diversity of Andaman cattle",
+      "doi": "10.1371/journal.pone.0278681",
+      "local_pdf": "De2022Legacies.pdf",
+      "year": 2022
+    },
+    {
+      "bib_key": "Kieniewicz2020Identifyin",
+      "title": "Identifying Local People: Colonial and Postcolonial Practices in Central Asia",
+      "doi": "10.31338/uw.9788323547334.pp.23-48",
+      "local_pdf": "Kieniewicz2020Identifyin.pdf",
+      "year": 2020
+    },
+    {
+      "bib_key": "Kraaijenbrink2014Linguistic",
+      "title": "A Linguistically Informed Autosomal STR Survey of Human Populations Residing in the Greater Himalayan Region",
+      "doi": "10.1371/journal.pone.0091534",
+      "local_pdf": "Kraaijenbrink2014Linguistic.pdf",
+      "year": 2014
+    },
+    {
+      "bib_key": "Compagna2026Layered",
+      "title": "Layered Empire: Precolonial Continuity, Indigenous Agency, and Hybrid Knowledge on Bengal’s Northeast Frontier, 1790-1810",
+      "doi": "10.18743/pub.00057504",
+      "local_pdf": "Compagna2026Layered.pdf",
+      "year": 2026
+    }
+  ]
+}

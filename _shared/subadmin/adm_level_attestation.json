@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0_adm123_attestation",
+  "region": "INDUS",
+  "updated_at_utc": "2026-12-07T03:53:30Z",
+  "entries": [
+    {
+      "year_start": -10000,
+      "year_end": -601,
+      "adm1": "unattested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Pre-state Palaeolithic, Neolithic, Chalcolithic, Indus Valley Civilisation, and Early/Middle Vedic horizons lacked surviving territorial sub-administrative boundary cadastres."
+    },
+    {
+      "year_start": -600,
+      "year_end": -322,
+      "adm1": "partially_attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Sixteen Mahajanapadas and Vedic/Nanda regional polities attested at ADM1 (Schwartzberg Plate III.B / Joppen); lower district/grama boundaries unmapped."
+    },
+    {
+      "year_start": -321,
+      "year_end": 1555,
+      "adm1": "attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Mauryan provinces, Gupta bhuktis, Chola mandalams, Delhi Sultanate iqtas, Vijayanagara rajyas, and Bahmani tarafs attested at ADM1 via Joppen & Schwartzberg plates; contiguous ADM2/ADM3 polygons unavailable."
+    },
+    {
+      "year_start": 1556,
+      "year_end": 1737,
+      "adm1": "attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Mughal imperial Subahs and Deccan/Rajput vassal domains attested at ADM1 per Ain-i-Akbari (1595) and Schwartzberg Plates 082a/083c; Sarkars and Parganas lack contiguous drawn boundary polygons on surviving historical plates."
+    },
+    {
+      "year_start": 1738,
+      "year_end": 1871,
+      "adm1": "attested",
+      "adm2": "partially_attested",
+      "adm3": "unattested",
+      "reason": "Maratha Confederacy Subahs/Prants, EIC Pre-1872 Collectorates and Regulation Districts, Oudh/Durrani/Kalat divisions attested at ADM1-ADM2; interior Princely States unpartitioned prior to 1872 Imperial Census."
+    },
+    {
+      "year_start": 1872,
+      "year_end": 1946,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "unattested",
+      "reason": "British India Provinces & Princely State Agencies attested at ADM1, 225+ British & Ceylon Districts & multi-district Agencies at ADM2 (Census of India 1872-1941); contiguous taluk/tehsil ADM3 polygons unavailable."
+    },
+    {
+      "year_start": 1947,
+      "year_end": 1983,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "unattested",
+      "reason": "Post-Partition States/Provinces at ADM1 and full India/Pakistan/East Bengal/Bangladesh/Ceylon/Nepal/Bhutan districts/divisions at ADM2 across 1947-1983 (fixing the 1948-1950 gap); pre-1984 ADM3 vector cadastres absent."
+    },
+    {
+      "year_start": 1984,
+      "year_end": 1997,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "partially_attested",
+      "reason": "Full South Asia ADM1/ADM2 plus Bangladesh 544 Upazilas attested at ADM3 following the 1982-1984 Local Government Ordinance."
+    },
+    {
+      "year_start": 1998,
+      "year_end": 2000,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "partially_attested",
+      "reason": "Full South Asia ADM1/ADM2 plus Bangladesh Upazilas (544) and Pakistan Tehsils (554) attested at ADM3 (1998 PBS Census / geoBoundaries)."
+    },
+    {
+      "year_start": 2001,
+      "year_end": 2026,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "partially_attested",
+      "reason": "Full South Asia ADM1/ADM2 plus modern ADM3 across India (6,820 sub-districts, Census 2011 / Saket), Pakistan (554 tehsils, PBS 1998/2017), and Bangladesh (544 upazilas, BBS 2001/2011/2022); Sri Lanka DS divisions, Nepal municipalities, and Bhutan gewogs lack polygon caches on disk."
+    }
+  ]
+}

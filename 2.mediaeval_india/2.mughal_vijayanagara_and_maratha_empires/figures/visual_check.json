@@ -1,0 +1,20 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_by": "coordinator",
+  "figures": [
+    {
+      "file": "fig1_mughal_vijayanagara_and_maratha_empires_spatial.png",
+      "notes": "Optically verified Lambert Azimuthal Equal-Area spatial map across n=46.429 enriched settlements with crisp vector submasks, non-overlapping in-bounds callouts (Delhi (500.000), Agra (500.000), Hampi (450.000)), and clean below-spine legend.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    },
+    {
+      "file": "fig2_mughal_vijayanagara_and_maratha_empires_demography.png",
+      "notes": "Optically verified 2-panel demographic trajectory and Zipf rank-size hierarchy across n=46.429 settlements (alpha=0,87, R^2=0,98) with human log ticks and zero legend occlusion.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    }
+  ]
+}

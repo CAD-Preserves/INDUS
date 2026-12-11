@@ -1,0 +1,473 @@
+{
+  "chapter": "vedic_period",
+  "pdf_count": 16,
+  "bib_count": 32,
+  "refs": [
+    {
+      "title": "Archaeobotanical Remains in Ancient Cultural and Socioeconomical Dynamics of the Indian Subcontinent",
+      "authors": [
+        "Kapila Saraswat"
+      ],
+      "year": 1991,
+      "doi": "10.54991/jop.1991.1797",
+      "url": "https://doi.org/10.54991/jop.1991.1797",
+      "journal": "The Palaeobotanist",
+      "cited_by": 52,
+      "pdf_urls": [
+        "https://jpsonline.co.in/index.php/jop/article/download/1797/1792"
+      ],
+      "type": "article",
+      "bib_key": "Saraswat1991Archaeobot"
+    },
+    {
+      "title": "Geoarchaeological insights into the location of Indus settlements on the plains of northwest India",
+      "authors": [
+        "Sayantani Neogi",
+        "Charles A. I. French",
+        "Julie A. Durcan",
+        "Ravindra Nath Singh",
+        "Cameron A. Petrie"
+      ],
+      "year": 2019,
+      "doi": "10.1017/qua.2019.70",
+      "url": "https://doi.org/10.1017/qua.2019.70",
+      "journal": "Quaternary Research",
+      "cited_by": 20,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7EEB4F0A6653158B1160DB9B5ED61E90/S003358941900070Xa.pdf/div-class-title-geoarchaeological-insights-into-the-location-of-indus-settlements-on-the-plains-of-northwest-india-div.pdf",
+        "https://durham-repository.worktribe.com/file/1266584/1/Published%20Journal%20Article",
+        "https://ora.ox.ac.uk/objects/uuid:b06dbaa3-727a-4c57-a5f1-91a7700f671d/files/me3cd2f377bce19407baae46d75d424df"
+      ],
+      "type": "article",
+      "bib_key": "Neogi2019Geoarchaeo"
+    },
+    {
+      "title": "Stoneyards and Artists in Gandhara The Buddhist Stupa of Saidu Sharif I, Swat (c. 50 CE)",
+      "authors": [
+        "Luca M. Olivieri"
+      ],
+      "year": 2022,
+      "doi": "10.30687/978-88-6969-578-0",
+      "url": "https://doi.org/10.30687/978-88-6969-578-0",
+      "journal": "Marco Polo",
+      "cited_by": 14,
+      "pdf_urls": [
+        "http://ecf.unive.it/it/edizioni4/libri/978-88-6969-577-3/table"
+      ],
+      "type": "book",
+      "bib_key": "Olivieri2022Stoneyards"
+    },
+    {
+      "title": "Late-Holocene climate change and cultural evolution in Northwest India",
+      "authors": [
+        "Aakanksha Kumari",
+        "Surabhi Verma",
+        "Vabhika Rishi",
+        "Mehta Bulbul",
+        "Anubhav Singh",
+        "Rajveer Sharma",
+        "William F. Defliese",
+        "Jonathan A. Holmes",
+        "Yama Dixit"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.quascirev.2025.109309",
+      "url": "https://doi.org/10.1016/j.quascirev.2025.109309",
+      "journal": "Quaternary Science Reviews",
+      "cited_by": 10,
+      "pdf_urls": [
+        "https://discovery.ucl.ac.uk/id/eprint/10207479/1/JQSR-D-24-00739_Revised-Clean-version.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Kumari2025Late",
+      "local_pdf": "Kumari2025Late.pdf"
+    },
+    {
+      "title": "Indian Archaeology 1978-79 -- A Review",
+      "authors": [
+        "B. K. Thapar"
+      ],
+      "year": 1981,
+      "doi": "10.5281/zenodo.3367248",
+      "url": "https://doi.org/10.5281/zenodo.3367248",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 9,
+      "pdf_urls": [
+        "https://zenodo.org/record/3367249"
+      ],
+      "type": "book",
+      "bib_key": "Thapar1981Indian"
+    },
+    {
+      "title": "Monsoon In History And Present",
+      "authors": [
+        "Ashok Priyadarshan Dimri",
+        "Mathew Koll Roxy",
+        "Aka Sharma",
+        "Anil Kumar Pokharia",
+        "Ch.R. Gayathri",
+        "Jaishri Sanwal",
+        "Aka Sharma",
+        "Sampat Kumar Tandon",
+        "Debadatta Pattanaik",
+        "U. C. Mohanty"
+      ],
+      "year": 2022,
+      "doi": "10.54991/jop.2022.463",
+      "url": "https://doi.org/10.54991/jop.2022.463",
+      "journal": "The Palaeobotanist",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://jpsonline.co.in/index.php/jop/article/download/463/1382"
+      ],
+      "type": "article",
+      "bib_key": "Dimri2022Monsoon"
+    },
+    {
+      "title": "10.A Indic Sources",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2019,
+      "doi": "10.1515/9783110607741-015",
+      "url": "https://doi.org/10.1515/9783110607741-015",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607741-015/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2019Indic"
+    },
+    {
+      "title": "Introducing Anthropological Historiography as an integral component of Twenty-first Century Historiography: The role played by Anthropological Historiography in the attainment of long-term Anthropological goals and objectives Sujay Rao Mandavilli",
+      "authors": [
+        "Sujay Rao Mandavilli"
+      ],
+      "year": 2022,
+      "doi": "10.22541/au.166186970.02598395/v1",
+      "url": "https://doi.org/10.22541/au.166186970.02598395/v1",
+      "journal": "Scholarly Repository",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.authorea.com/doi/pdf/10.22541/au.166186970.02598395"
+      ],
+      "type": "preprint",
+      "bib_key": "Mandavilli2022Introducin"
+    },
+    {
+      "title": "A geoarchaeological timeline of India",
+      "authors": [
+        "Deepak Kumar Jha",
+        "Sujit Dasgupta",
+        "Rajat Sanyal"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.qeh.2025.100089",
+      "url": "https://doi.org/10.1016/j.qeh.2025.100089",
+      "journal": "Quaternary Environments and Humans",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://hdl.handle.net/21.11116/0000-0012-05D4-7",
+        "https://doi.org/10.1016/j.qeh.2025.100089"
+      ],
+      "type": "article",
+      "bib_key": "Jha2025Geoarchaeo"
+    },
+    {
+      "title": "Indus Epigraphic Perspectives: Exploring Past Decipherment Attempts & Possible New Approaches",
+      "authors": [
+        "Paul D. LeBlanc"
+      ],
+      "year": 2013,
+      "doi": "10.20381/ruor-3247",
+      "url": "https://doi.org/10.20381/ruor-3247",
+      "journal": "uO Research (University of Ottawa)",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://doi.org/10.20381/ruor-3247"
+      ],
+      "type": "dissertation",
+      "bib_key": "LeBlanc2013Indus"
+    },
+    {
+      "title": "Fish Symbolism in Indus Valley Epigraphy and Protohistoric Accounts",
+      "authors": [
+        "Shamashis Sengupta"
+      ],
+      "year": 2023,
+      "doi": "10.23993/store.110917",
+      "url": "https://doi.org/10.23993/store.110917",
+      "journal": "Studia Orientalia Electronica",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://journal.fi/store/article/download/110917/88837"
+      ],
+      "type": "article",
+      "bib_key": "Sengupta2023Fish"
+    },
+    {
+      "title": "Second Urbanisation and the Facets of Socio-economic Change in the Gangetic Valley",
+      "authors": [
+        "Vikas Kumar"
+      ],
+      "year": 2023,
+      "doi": "10.1177/03769836231173219",
+      "url": "https://doi.org/10.1177/03769836231173219",
+      "journal": "Indian Historical Review",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/03769836231173219?download=true"
+      ],
+      "type": "article",
+      "bib_key": "Kumar2023Second"
+    },
+    {
+      "title": "Tibba Name Shah: Northernmost Site of Painted Grey Ware.",
+      "authors": [
+        "Fahim Latief"
+      ],
+      "year": 2026,
+      "doi": "10.56975/tijer.v13i8.163693",
+      "url": "https://doi.org/10.56975/tijer.v13i8.163693",
+      "journal": "Technix International Journal for Engineering Research",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://tijer.org/tijer/papers/TIJER2608069.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Latief2026Tibba",
+      "local_pdf": "Latief2026Tibba.pdf"
+    },
+    {
+      "title": "Archaeoceramic Traditions of India: Markers of Cultural Change and Continuity",
+      "authors": [
+        "Indira Malapaka"
+      ],
+      "year": 2025,
+      "doi": "10.21275/sr25924085646",
+      "url": "https://doi.org/10.21275/sr25924085646",
+      "journal": "International Journal of Science and Research (IJSR)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.ijsr.net/archive/v14i10/SR25924085646.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Malapaka2025Archaeocer",
+      "local_pdf": "Malapaka2025Archaeocer.pdf"
+    },
+    {
+      "title": "The Socio-Economic, Cultural and Ecological Dynamics of Pre-colonial Uttarakhand in the Central Himalayan Region: A Critical Review",
+      "authors": [
+        "Suman Kumari Joshi"
+      ],
+      "year": 2026,
+      "doi": "10.66558/jsshi.2026.2.1",
+      "url": "https://doi.org/10.66558/jsshi.2026.2.1",
+      "journal": "Journal of Social Sciences Humanities and Innovation",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://jsshi.net/files/published-files/jsshi/2026/52-61.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Joshi2026Socio"
+    },
+    {
+      "title": "Genomic, Hydrogeomorphic, and Linguistic Syntaxis in the Indus Valley Civilization: Insights from Rakhigarhi DNA to Keezhadi and Quaternary Proxies",
+      "authors": [
+        "Ashokaditya P Dhurandhar"
+      ],
+      "year": 2025,
+      "doi": "10.56975/ijcrt.v13i11.296742",
+      "url": "https://doi.org/10.56975/ijcrt.v13i11.296742",
+      "journal": "INTERNATIONAL JOURNAL OF CREATIVE RESEARCH THOUGHTS",
+      "cited_by": 0,
+      "pdf_urls": [
+        "http://www.ijcrt.org/download1.php?file=IJCRT2511449.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Dhurandhar2025Genomic",
+      "local_pdf": "Dhurandhar2025Genomic.pdf"
+    },
+    {
+      "title": "The Indian Antiquary 61 (1932)",
+      "authors": [
+        "Charles E. A. W. Krishnaswami Aiyangar Oldham",
+        "S. Krishnaswami Aiyangar",
+        "Devadatta Ramkrishna Bhandarkar"
+      ],
+      "year": 1932,
+      "doi": "10.5281/zenodo.3457371",
+      "url": "https://doi.org/10.5281/zenodo.3457371",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://zenodo.org/record/3457372"
+      ],
+      "type": "book",
+      "bib_key": "Oldham1932Indian"
+    },
+    {
+      "title": "Marco Polo",
+      "authors": [
+        "Anonymous"
+      ],
+      "year": 2022,
+      "doi": "10.30687/0005-0005",
+      "url": "https://doi.org/10.30687/0005-0005",
+      "journal": "Marco Polo",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://edizionicafoscari.unive.it/media/pdf/books/978-88-6969-577-3/978-88-6969-577-3_ZveyJXB.pdf"
+      ],
+      "type": "paratext",
+      "bib_key": "Anonymous2022Marco",
+      "local_pdf": "Anonymous2022Marco.pdf"
+    },
+    {
+      "title": "Bibliography of India History up to 1750",
+      "authors": [
+        "Hermann Kulke"
+      ],
+      "year": 2009,
+      "doi": "10.11588/xarep.00000780",
+      "url": "https://doi.org/10.11588/xarep.00000780",
+      "journal": "CrossAsia-Repository (Universität Heidelberg)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "http://crossasia-repository.ub.uni-heidelberg.de/780/1/Bibliographie_30_06_05_drei.pdf"
+      ],
+      "type": "paratext",
+      "bib_key": "Kulke2009Bibliograp"
+    },
+    {
+      "title": "パキスタンとインド西部におけるインダス流域の先史文化伝統",
+      "authors": [
+        "Kenoyer. Jonathan. M. / 徐. 朝竜"
+      ],
+      "year": 1994,
+      "doi": "10.34405/00014838",
+      "url": "https://doi.org/10.34405/00014838",
+      "journal": "Institutional Repositories DataBase (IRDB)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://rose-ibadai.repo.nii.ac.jp/?action=repository_action_common_download&item_id=14844&item_no=1&attribute_id=20&file_no=1"
+      ],
+      "type": "article",
+      "bib_key": "Anon1994",
+      "local_pdf": "Anon1994.pdf"
+    },
+    {
+      "title": "Hellas Eschate : the interactions of Greek and non-Greek populations in Bactria-Sogdiana during the Hellenistic period",
+      "authors": [
+        "Gurtej Jassar"
+      ],
+      "year": 2009,
+      "doi": "10.14288/1.0087929",
+      "url": "https://doi.org/10.14288/1.0087929",
+      "journal": "cIRcle (University of British Columbia)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "http://hdl.handle.net/2429/6304"
+      ],
+      "type": "dissertation",
+      "bib_key": "Jassar2009Hellas"
+    },
+    {
+      "title": "Journal of GIS based Historical Studies",
+      "authors": [
+        "JANGIS"
+      ],
+      "year": 2025,
+      "doi": "10.5281/zenodo.7368978",
+      "url": "https://doi.org/10.5281/zenodo.7368978",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://zenodo.org/records/7368979/files/JANGIS%202019%20Vol-6%20FINAL.pdf"
+      ],
+      "type": "article",
+      "bib_key": "JANGIS2025Journal"
+    },
+    {
+      "title": "Ecological Changes in Ancient India",
+      "authors": [
+        "Rakesh"
+      ],
+      "year": 2022,
+      "doi": "10.53550/eec.2022.v28i04s.061",
+      "url": "https://doi.org/10.53550/eec.2022.v28i04s.061",
+      "journal": "Ecology Environment and Conservation",
+      "cited_by": 0,
+      "pdf_urls": [
+        "http://www.envirobiotechjournals.com/EEC/augsuppl2022/EEC-60.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Rakesh2022Ecological",
+      "local_pdf": "Rakesh2022Ecological.pdf"
+    },
+    {
+      "bib_key": "Schug2009Ancient",
+      "title": "Ancient Skeletal Evidence for Leprosy in India (2000 B.C.)",
+      "doi": "10.1038/npre.2009.2745.1",
+      "local_pdf": "Schug2009Ancient.pdf",
+      "year": 2009
+    },
+    {
+      "bib_key": "Mishra2026Historical",
+      "title": "Historical Geography of India: From Indus Valley to Colonial Cartographies",
+      "doi": "10.66871/trf-j.v1i2.014",
+      "local_pdf": "Mishra2026Historical.pdf",
+      "year": 2026
+    },
+    {
+      "bib_key": "Kovacs2024Bengal",
+      "title": "Bengal: From a Periphery to the Heartland of South Asia",
+      "doi": "10.24193/subbgeogr.2024.2.07",
+      "local_pdf": "Kovacs2024Bengal.pdf",
+      "year": 2024
+    },
+    {
+      "bib_key": "Glattli2021Conservati",
+      "title": "Conservation and Contestation at South Asian Heritage Sites",
+      "doi": "10.18452/22372",
+      "local_pdf": "Glattli2021Conservati.pdf",
+      "year": 2021
+    },
+    {
+      "bib_key": "Asghar2025Historical",
+      "title": "The Historical Evolution of Mewati Muslim community in India and Pakistan",
+      "doi": "10.63544/ijss.v4i3.218",
+      "local_pdf": "Asghar2025Historical.pdf",
+      "year": 2025
+    },
+    {
+      "bib_key": "Pokharel2026Revisiting",
+      "title": "Revisiting the Ethnolinguistic Prehistory of South Asia: Old Philological Narratives Vs. New Evidence-Based Model",
+      "doi": "10.3126/nl.v40i1.101966",
+      "local_pdf": "Pokharel2026Revisiting.pdf",
+      "year": 2026
+    },
+    {
+      "bib_key": "Biswas2024Environmen",
+      "title": "Environmental Humanities in India",
+      "doi": "10.1007/978-981-97-3933-2",
+      "local_pdf": "Biswas2024Environmen.pdf",
+      "year": 2024
+    },
+    {
+      "bib_key": "Donder2025Spiritual",
+      "title": "Spiritual Vibrations and Vedic Philosophy as Foundations of Balinese Culture and Global Appeal: The Sakala-Niskala as Parā Vidyā-Aparā Vidyā Paradigm",
+      "doi": "10.24843/jkb.2025.v15.i03.p10",
+      "local_pdf": "Donder2025Spiritual.pdf",
+      "year": 2025
+    },
+    {
+      "bib_key": "Siddiqui2017Hindutva",
+      "title": "Hindutva, Neoliberalism and the Reinventing of India",
+      "doi": "10.1453/jest.v4i2.1280",
+      "local_pdf": "Siddiqui2017Hindutva.pdf",
+      "year": 2017
+    }
+  ]
+}

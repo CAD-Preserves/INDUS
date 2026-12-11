@@ -1,0 +1,612 @@
+{
+  "active_domestic_catchments": 2971,
+  "adm2_coverage_ratio": 0.9652,
+  "domestic_catchments": 3078,
+  "domestic_site_count_unique_sum": 16212.067000000172,
+  "generated_at_gmt0": "2026-12-07T23:28:11.551Z",
+  "kriged_raster_stats": {
+    "01_palaeolithic_mesolithic_early_neolithic": {
+      "active_cells": 47131,
+      "filename": "01_palaeolithic_mesolithic_early_neolithic.png",
+      "max_value": 0.037439,
+      "mean_value": 0.00535,
+      "p50_value": 0.004877,
+      "p90_value": 0.007839,
+      "p99_value": 0.020102,
+      "valid_mask_cells": 62811
+    },
+    "02_pre_harappan_chalcolithic_neolithic": {
+      "active_cells": 46219,
+      "filename": "02_pre_harappan_chalcolithic_neolithic.png",
+      "max_value": 1.478736,
+      "mean_value": 0.018128,
+      "p50_value": 0.01535,
+      "p90_value": 0.029514,
+      "p99_value": 0.064119,
+      "valid_mask_cells": 62811
+    },
+    "03_mature_harappan_indus_urban": {
+      "active_cells": 47430,
+      "filename": "03_mature_harappan_indus_urban.png",
+      "max_value": 2.080127,
+      "mean_value": 0.02099,
+      "p50_value": 0.010688,
+      "p90_value": 0.037086,
+      "p99_value": 0.187974,
+      "valid_mask_cells": 62811
+    },
+    "04_late_harappan_vedic_megalithic": {
+      "active_cells": 48050,
+      "filename": "04_late_harappan_vedic_megalithic.png",
+      "max_value": 1.382748,
+      "mean_value": 0.02684,
+      "p50_value": 0.013265,
+      "p90_value": 0.062175,
+      "p99_value": 0.212625,
+      "valid_mask_cells": 62811
+    },
+    "05_mahajanapadas_nanda_maurya": {
+      "active_cells": 49125,
+      "filename": "05_mahajanapadas_nanda_maurya.png",
+      "max_value": 0.733274,
+      "mean_value": 0.022686,
+      "p50_value": 0.011544,
+      "p90_value": 0.054393,
+      "p99_value": 0.17114,
+      "valid_mask_cells": 62811
+    },
+    "06_indo_greek_kushan_satavahana_sangam": {
+      "active_cells": 49325,
+      "filename": "06_indo_greek_kushan_satavahana_sangam.png",
+      "max_value": 1.543957,
+      "mean_value": 0.040715,
+      "p50_value": 0.021209,
+      "p90_value": 0.096363,
+      "p99_value": 0.306419,
+      "valid_mask_cells": 62811
+    },
+    "07_gupta_vakataka_pallava_classical": {
+      "active_cells": 49472,
+      "filename": "07_gupta_vakataka_pallava_classical.png",
+      "max_value": 0.987026,
+      "mean_value": 0.026652,
+      "p50_value": 0.015497,
+      "p90_value": 0.062386,
+      "p99_value": 0.184209,
+      "valid_mask_cells": 62811
+    },
+    "08_early_mediaeval_tripartite_chola": {
+      "active_cells": 49708,
+      "filename": "08_early_mediaeval_tripartite_chola.png",
+      "max_value": 1.41515,
+      "mean_value": 0.040906,
+      "p50_value": 0.024311,
+      "p90_value": 0.095312,
+      "p99_value": 0.267005,
+      "valid_mask_cells": 62811
+    },
+    "09_sultanate_vijayanagara_regional": {
+      "active_cells": 49912,
+      "filename": "09_sultanate_vijayanagara_regional.png",
+      "max_value": 1.426091,
+      "mean_value": 0.033713,
+      "p50_value": 0.020663,
+      "p90_value": 0.079405,
+      "p99_value": 0.208485,
+      "valid_mask_cells": 62811
+    },
+    "10_mughal_maratha_early_colonial": {
+      "active_cells": 50115,
+      "filename": "10_mughal_maratha_early_colonial.png",
+      "max_value": 3.498724,
+      "mean_value": 0.07247,
+      "p50_value": 0.045056,
+      "p90_value": 0.170967,
+      "p99_value": 0.444495,
+      "valid_mask_cells": 62811
+    }
+  },
+  "median_voronoi_radius_km": 19.67,
+  "p90_voronoi_radius_km": 26.53,
+  "raw_tau1_dimensionless": 1.5688,
+  "residual_kriging_wls_betas": {
+    "01_palaeolithic_mesolithic_early_neolithic": {
+      "beta_0_hab": 0.1295,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0654,
+      "beta_4_coastal": 0.103
+    },
+    "02_pre_harappan_chalcolithic_neolithic": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.0818
+    },
+    "03_mature_harappan_indus_urban": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.01
+    },
+    "04_late_harappan_vedic_megalithic": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.01
+    },
+    "05_mahajanapadas_nanda_maurya": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.01
+    },
+    "06_indo_greek_kushan_satavahana_sangam": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.01
+    },
+    "07_gupta_vakataka_pallava_classical": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.01
+    },
+    "08_early_mediaeval_tripartite_chola": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.01
+    },
+    "09_sultanate_vijayanagara_regional": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.01
+    },
+    "10_mughal_maratha_early_colonial": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.01
+    }
+  },
+  "tau1_dimensionless": 1.35,
+  "tau2_dimensionless": 2.9025,
+  "urban_mask_applied": true,
+  "urban_mask_buffer_radius": 3,
+  "valid_cells": 62811,
+  "variogram_models": {
+    "01_palaeolithic_mesolithic_early_neolithic": {
+      "c0_nugget": 0.000003,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 31.58,
+      "empirical_gammas": [
+        0.000018,
+        0.000018,
+        0.000048,
+        0.000055,
+        0.000059,
+        0.00007,
+        0.000073,
+        0.000074,
+        0.000074
+      ],
+      "empirical_u_lags": [
+        0.7769,
+        1.3458,
+        1.7987,
+        2.5477,
+        3.6032,
+        4.8893,
+        6.7577,
+        9.3637,
+        12.7237
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6056,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.1295,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0654,
+        "beta_4_coastal": 0.103
+      },
+      "residual_r2": 0.9989,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "02_pre_harappan_chalcolithic_neolithic": {
+      "c0_nugget": 0.000005,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 32.09,
+      "empirical_gammas": [
+        0.000016,
+        0.000016,
+        0.000065,
+        0.000068,
+        0.000084,
+        0.000091,
+        0.000097,
+        0.000104,
+        0.000106
+      ],
+      "empirical_u_lags": [
+        0.7769,
+        1.3458,
+        1.7987,
+        2.5477,
+        3.6032,
+        4.8893,
+        6.7577,
+        9.3637,
+        12.7237
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6316,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.0818
+      },
+      "residual_r2": 0.9988,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "03_mature_harappan_indus_urban": {
+      "c0_nugget": 0.000006,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 32.19,
+      "empirical_gammas": [
+        0.000016,
+        0.000016,
+        0.000067,
+        0.000072,
+        0.000089,
+        0.000092,
+        0.000103,
+        0.000112,
+        0.000119
+      ],
+      "empirical_u_lags": [
+        0.7769,
+        1.3458,
+        1.7987,
+        2.5477,
+        3.6032,
+        4.8893,
+        6.7577,
+        9.3637,
+        12.7237
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6371,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.01
+      },
+      "residual_r2": 0.999,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "04_late_harappan_vedic_megalithic": {
+      "c0_nugget": 0.000006,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 30.91,
+      "empirical_gammas": [
+        0.00003,
+        0.00003,
+        0.000093,
+        0.000097,
+        0.000112,
+        0.000117,
+        0.000128,
+        0.000135,
+        0.000141
+      ],
+      "empirical_u_lags": [
+        0.7769,
+        1.3458,
+        1.7987,
+        2.5477,
+        3.6032,
+        4.8893,
+        6.7577,
+        9.3637,
+        12.7237
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5719,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.01
+      },
+      "residual_r2": 0.9987,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "05_mahajanapadas_nanda_maurya": {
+      "c0_nugget": 0.000005,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 31.36,
+      "empirical_gammas": [
+        0.000026,
+        0.000026,
+        0.000073,
+        0.00008,
+        0.000093,
+        0.000099,
+        0.000108,
+        0.000113,
+        0.000117
+      ],
+      "empirical_u_lags": [
+        0.7769,
+        1.3458,
+        1.7987,
+        2.5477,
+        3.6032,
+        4.8893,
+        6.7577,
+        9.3637,
+        12.7237
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5949,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.01
+      },
+      "residual_r2": 0.9988,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "06_indo_greek_kushan_satavahana_sangam": {
+      "c0_nugget": 0.000009,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 29.76,
+      "empirical_gammas": [
+        0.000065,
+        0.000065,
+        0.000124,
+        0.000142,
+        0.000157,
+        0.000167,
+        0.000179,
+        0.000186,
+        0.000189
+      ],
+      "empirical_u_lags": [
+        0.7769,
+        1.3458,
+        1.7987,
+        2.5477,
+        3.6032,
+        4.8893,
+        6.7577,
+        9.3637,
+        12.7237
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5133,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.01
+      },
+      "residual_r2": 0.9988,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "07_gupta_vakataka_pallava_classical": {
+      "c0_nugget": 0.000005,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 30.5,
+      "empirical_gammas": [
+        0.000029,
+        0.000029,
+        0.000082,
+        0.000086,
+        0.000099,
+        0.000101,
+        0.000107,
+        0.000111,
+        0.000113
+      ],
+      "empirical_u_lags": [
+        0.7769,
+        1.3458,
+        1.7987,
+        2.5477,
+        3.6032,
+        4.8893,
+        6.7577,
+        9.3637,
+        12.7237
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5511,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.01
+      },
+      "residual_r2": 0.9988,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "08_early_mediaeval_tripartite_chola": {
+      "c0_nugget": 0.000008,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 29.68,
+      "empirical_gammas": [
+        0.000052,
+        0.000052,
+        0.000124,
+        0.000124,
+        0.000148,
+        0.000147,
+        0.000157,
+        0.000164,
+        0.000167
+      ],
+      "empirical_u_lags": [
+        0.7769,
+        1.3458,
+        1.7987,
+        2.5477,
+        3.6032,
+        4.8893,
+        6.7577,
+        9.3637,
+        12.7237
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5094,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.01
+      },
+      "residual_r2": 0.9988,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "09_sultanate_vijayanagara_regional": {
+      "c0_nugget": 0.000007,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 30.47,
+      "empirical_gammas": [
+        0.000036,
+        0.000036,
+        0.000092,
+        0.000096,
+        0.000114,
+        0.000117,
+        0.000126,
+        0.000133,
+        0.000139
+      ],
+      "empirical_u_lags": [
+        0.7769,
+        1.3458,
+        1.7987,
+        2.5477,
+        3.6032,
+        4.8893,
+        6.7577,
+        9.3637,
+        12.7237
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5493,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.01
+      },
+      "residual_r2": 0.9989,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "10_mughal_maratha_early_colonial": {
+      "c0_nugget": 0.000013,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 28.88,
+      "empirical_gammas": [
+        0.0001,
+        0.0001,
+        0.000194,
+        0.000211,
+        0.000232,
+        0.000241,
+        0.000256,
+        0.000274,
+        0.000287
+      ],
+      "empirical_u_lags": [
+        0.7769,
+        1.3458,
+        1.7987,
+        2.5477,
+        3.6032,
+        4.8893,
+        6.7577,
+        9.3637,
+        12.7237
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.4685,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.01
+      },
+      "residual_r2": 0.9989,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    }
+  },
+  "wls_covariates_active": true
+}

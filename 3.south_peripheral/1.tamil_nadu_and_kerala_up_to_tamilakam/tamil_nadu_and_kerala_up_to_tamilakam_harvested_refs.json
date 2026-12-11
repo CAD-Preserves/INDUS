@@ -1,0 +1,626 @@
+{
+  "chapter": "tamil_nadu_and_kerala_up_to_tamilakam",
+  "pdf_count": 11,
+  "bib_count": 35,
+  "refs": [
+    {
+      "title": "Indian Archaeology 1982-83 -- A Review",
+      "authors": [
+        "M. S. Nagaraja Rao"
+      ],
+      "year": 1985,
+      "doi": "10.5281/zenodo.3367071",
+      "url": "https://doi.org/10.5281/zenodo.3367071",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 146,
+      "pdf_urls": [
+        "https://zenodo.org/record/3367072"
+      ],
+      "type": "review",
+      "bib_key": "Rao1985Indian"
+    },
+    {
+      "title": "Banana Cultivation in South Asia and East Asia: A review of the evidence from archaeology and linguistics",
+      "authors": [
+        "Dorian Q. Fuller",
+        "Marco Madella"
+      ],
+      "year": 2009,
+      "doi": "10.17348/era.7.0.333-351",
+      "url": "https://doi.org/10.17348/era.7.0.333-351",
+      "journal": "Ethnobotany Research and Applications",
+      "cited_by": 102,
+      "pdf_urls": [
+        "https://ethnobotanyjournal.org/index.php/era/article/download/358/236"
+      ],
+      "type": "article",
+      "bib_key": "Fuller2009Banana",
+      "local_pdf": "Fuller2009Banana.pdf"
+    },
+    {
+      "title": "Archaeobotanical Remains in Ancient Cultural and Socioeconomical Dynamics of the Indian Subcontinent",
+      "authors": [
+        "Kapila Saraswat"
+      ],
+      "year": 1991,
+      "doi": "10.54991/jop.1991.1797",
+      "url": "https://doi.org/10.54991/jop.1991.1797",
+      "journal": "The Palaeobotanist",
+      "cited_by": 52,
+      "pdf_urls": [
+        "https://jpsonline.co.in/index.php/jop/article/download/1797/1792"
+      ],
+      "type": "article",
+      "bib_key": "Saraswat1991Archaeobot"
+    },
+    {
+      "title": "Chera, Chola, Pandya: Using Archaeological Evidence to Identify the Tamil Kingdoms of Early Historic South India",
+      "authors": [
+        "Shinu Anna Abraham"
+      ],
+      "year": 2003,
+      "doi": "10.1353/asi.2003.0031",
+      "url": "https://doi.org/10.1353/asi.2003.0031",
+      "journal": "Asian perspectives",
+      "cited_by": 40,
+      "pdf_urls": [
+        "https://scholarspace.manoa.hawaii.edu/bitstreams/776f8b6e-0f5b-484d-a537-0879d83d4068/download"
+      ],
+      "type": "article",
+      "bib_key": "Abraham2003Chera"
+    },
+    {
+      "title": "Migration, Trade and Peoples: Part 1: Indian Ocean Commerce and the Archaeology of Western India",
+      "authors": [
+        "Roberta Tomber",
+        "Lucy Blue",
+        "Shinu Anna Abraham"
+      ],
+      "year": 2009,
+      "doi": "10.5281/zenodo.253810",
+      "url": "https://doi.org/10.5281/zenodo.253810",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 38,
+      "pdf_urls": [
+        "https://zenodo.org/record/253810"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Tomber2009Migration"
+    },
+    {
+      "title": "Dry, rainfed or irrigated? Reevaluating the role and development of rice agriculture in Iron Age-Early Historic South India using archaeobotanical approaches",
+      "authors": [
+        "Eleanor Kingwell-Banham"
+      ],
+      "year": 2019,
+      "doi": "10.1007/s12520-019-00795-7",
+      "url": "https://doi.org/10.1007/s12520-019-00795-7",
+      "journal": "Archaeological and Anthropological Sciences",
+      "cited_by": 38,
+      "pdf_urls": [
+        "https://link.springer.com/content/pdf/10.1007/s12520-019-00795-7.pdf"
+      ],
+      "type": "article",
+      "bib_key": "KingwellBanham2019Rainfed",
+      "local_pdf": "KingwellBanham2019Rainfed.pdf"
+    },
+    {
+      "title": "Local diversity in settlement, demography and subsistence across the southern Indian Neolithic-Iron Age transition: site growth and abandonment at Sanganakallu-Kupgal",
+      "authors": [
+        "Patrick Roberts",
+        "Nicole L. Boivin",
+        "Michael D. Petraglia",
+        "Paul Masser",
+        "Stephanie Meece",
+        "Alison Ruth Weisskopf",
+        "Fábio Silva",
+        "Ravi Korisettar",
+        "Dorian Q. Fuller"
+      ],
+      "year": 2015,
+      "doi": "10.1007/s12520-015-0240-9",
+      "url": "https://doi.org/10.1007/s12520-015-0240-9",
+      "journal": "Archaeological and Anthropological Sciences",
+      "cited_by": 30,
+      "pdf_urls": [
+        "http://eprints.bournemouth.ac.uk/33411/7/India%20South%20ROberts%20et%20al%20Sangankallu%20final%20%26%20supp.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Roberts2015Local",
+      "local_pdf": "Roberts2015Local.pdf"
+    },
+    {
+      "title": "New rock art discoveries in the Kurnool District, Andhra Pradesh, India",
+      "authors": [
+        "Paul S. C. Tacon",
+        "Nicole L. Boivin",
+        "Jamie Hampson",
+        "James Blinkhorn",
+        "Ravi Korisettar",
+        "Michael D. Petraglia"
+      ],
+      "year": 2010,
+      "doi": "10.1017/s0003598x00066618",
+      "url": "https://doi.org/10.1017/s0003598x00066618",
+      "journal": "Antiquity",
+      "cited_by": 19,
+      "pdf_urls": [
+        "https://ora.ox.ac.uk/objects/uuid:7aaf8c60-c731-4a53-af6b-2b5cffe3d97d/files/mb4a4e936318cf10bcff670e8d1f45b88"
+      ],
+      "type": "article",
+      "bib_key": "Tacon2010Rock",
+      "local_pdf": "Tacon2010Rock.pdf"
+    },
+    {
+      "title": "Indian Archaeology 1972-73 -- A Review",
+      "authors": [
+        "Deshpande, M. N."
+      ],
+      "year": 1978,
+      "doi": "10.5281/zenodo.3407578",
+      "url": "https://doi.org/10.5281/zenodo.3407578",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 18,
+      "pdf_urls": [
+        "https://zenodo.org/record/3407579"
+      ],
+      "type": "review",
+      "bib_key": "N1978Indian"
+    },
+    {
+      "title": "Indian Archaeology 1975-76 -- A Review",
+      "authors": [
+        "B. K. Thapar"
+      ],
+      "year": 1979,
+      "doi": "10.5281/zenodo.3386793",
+      "url": "https://doi.org/10.5281/zenodo.3386793",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 17,
+      "pdf_urls": [
+        "https://zenodo.org/record/3386794"
+      ],
+      "type": "book",
+      "bib_key": "Thapar1979Indian"
+    },
+    {
+      "title": "Indian Archaeology 1966-67 -- A Review",
+      "authors": [
+        "M. N. Deshpande"
+      ],
+      "year": 1975,
+      "doi": "10.5281/zenodo.5184689",
+      "url": "https://doi.org/10.5281/zenodo.5184689",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 16,
+      "pdf_urls": [
+        "https://zenodo.org/records/5184690/files/Indian%20Archaeology%201966-67%20A%20Review.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Deshpande1975Indian"
+    },
+    {
+      "title": "Coring, profiling, and trenching: Archaeological field strategies for investigating the Pleistocene-Holocene-Anthropocene continuum",
+      "authors": [
+        "Torben C. Rick",
+        "Abdullah Alsharekh",
+        "Todd J. Braje",
+        "Alison Crowther",
+        "Jon M. Erlandson",
+        "Dorian Q. Fuller",
+        "Kristina M. Gill",
+        "Huw S. Groucutt",
+        "Maria Guagnin",
+        "Richard Helm",
+        "Courtney A. Hofman",
+        "Mark Horton",
+        "Andrea U. Kay",
+        "Ravi Korisettar",
+        "Chantal Radimilahy",
+        "Leslie A. Reeder-Myers",
+        "Ceri Shipton",
+        "Henry T. Wright",
+        "Michael D. Petraglia",
+        "Nicole L. Boivin"
+      ],
+      "year": 2022,
+      "doi": "10.1016/j.quaint.2022.02.011",
+      "url": "https://doi.org/10.1016/j.quaint.2022.02.011",
+      "journal": "Quaternary International",
+      "cited_by": 14,
+      "pdf_urls": [
+        "https://doi.org/10.1016/j.quaint.2022.02.011",
+        "https://rau.repository.guildhe.ac.uk/id/eprint/16845/1/1-s2.0-S1040618222000258-main.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Rick2022Coring",
+      "local_pdf": "Rick2022Coring.pdf"
+    },
+    {
+      "title": "Recent Developments in the Archaeology of Long-Distance Connections Across the Ancient Indian Ocean",
+      "authors": [
+        "Shinu Anna Abraham"
+      ],
+      "year": 2023,
+      "doi": "10.1146/annurev-anthro-101819-110124",
+      "url": "https://doi.org/10.1146/annurev-anthro-101819-110124",
+      "journal": "Annual Review of Anthropology",
+      "cited_by": 10,
+      "pdf_urls": [
+        "https://www.annualreviews.org/doi/pdf/10.1146/annurev-anthro-101819-110124"
+      ],
+      "type": "review",
+      "bib_key": "Abraham2023Recent"
+    },
+    {
+      "title": "Indian Archaeology 1978-79 -- A Review",
+      "authors": [
+        "B. K. Thapar"
+      ],
+      "year": 1981,
+      "doi": "10.5281/zenodo.3367248",
+      "url": "https://doi.org/10.5281/zenodo.3367248",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 9,
+      "pdf_urls": [
+        "https://zenodo.org/record/3367249"
+      ],
+      "type": "book",
+      "bib_key": "Thapar1981Indian"
+    },
+    {
+      "title": "10 Tools of Economic Connectivity in Early Historic South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2021,
+      "doi": "10.1515/9783110607642-015",
+      "url": "https://doi.org/10.1515/9783110607642-015",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607642-015/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2021Tools"
+    },
+    {
+      "title": "Indian merchants abroad: Integrating the Indian ocean world during the early first millennium CE",
+      "authors": [
+        "Matthew Adam Cobb"
+      ],
+      "year": 2023,
+      "doi": "10.1017/s1740022823000153",
+      "url": "https://doi.org/10.1017/s1740022823000153",
+      "journal": "Journal of Global History",
+      "cited_by": 6,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/07C260E3C025C0203EA0E25A25242E69/S1740022823000153a.pdf/div-class-title-indian-merchants-abroad-integrating-the-indian-ocean-world-during-the-early-first-millennium-ce-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Cobb2023Indian"
+    },
+    {
+      "title": "Early Iron Age Megalithic Culture of Peninsular Indian and South India",
+      "authors": [
+        "Mohanty, R. K",
+        "Tilok Thakuria"
+      ],
+      "year": 2014,
+      "doi": "10.5281/zenodo.3404766",
+      "url": "https://doi.org/10.5281/zenodo.3404766",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://zenodo.org/record/3404767"
+      ],
+      "type": "book-chapter",
+      "bib_key": "K2014Early"
+    },
+    {
+      "title": "Chapter 12 Archaeobotany",
+      "authors": [
+        "Dorian Q. Fuller"
+      ],
+      "year": 2020,
+      "doi": "10.1515/9783110653540-023",
+      "url": "https://doi.org/10.1515/9783110653540-023",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110653540-023/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Fuller2020Chapter"
+    },
+    {
+      "title": "3. Early Historic South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2019,
+      "doi": "10.1515/9783110607741-005",
+      "url": "https://doi.org/10.1515/9783110607741-005",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607741-005/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2019Early"
+    },
+    {
+      "title": "14 Political, Corporate, and Ritual Economic Processes of Early Historic South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2021,
+      "doi": "10.1515/9783110607642-022",
+      "url": "https://doi.org/10.1515/9783110607642-022",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607642-022/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2021Political"
+    },
+    {
+      "title": "Camel Systems and Pastoralists’ Lifestyle in Semi-Deserts and Mountains: Constraints and Challenges",
+      "authors": [
+        "Ayman Balla Mustafa",
+        "Asim Faraz"
+      ],
+      "year": 2023,
+      "doi": "10.33002/pp0106",
+      "url": "https://doi.org/10.33002/pp0106",
+      "journal": "Pastures & Pastoralism",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://grassrootsjournals.org/pp/pp01-fullvolume.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Mustafa2023Camel"
+    },
+    {
+      "title": "Aridification of the Indian subcontinent during the Holocene : implications for landscape evolution, sedimentation, carbon cycle, and human civilizations",
+      "authors": [
+        "Camilo Ponton"
+      ],
+      "year": 2012,
+      "doi": "10.1575/1912/5291",
+      "url": "https://doi.org/10.1575/1912/5291",
+      "journal": "Woods Hole Open Access Server (WHOAS)",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://darchive.mblwhoilibrary.org/bitstream/1912/5291/1/Ponton_thesis.pdf"
+      ],
+      "type": "dissertation",
+      "bib_key": "Ponton2012Aridificat"
+    },
+    {
+      "title": "Megalithic Cemeteries and Land Use in the Yān Oya River Basin of Sri Lanka",
+      "authors": [
+        "Ranjith Bandara Dissanayake"
+      ],
+      "year": 2022,
+      "doi": "10.29173/anlk655",
+      "url": "https://doi.org/10.29173/anlk655",
+      "journal": "Ancient Lanka",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://mrujs.mtroyal.ca/index.php/anlk/article/download/655/466"
+      ],
+      "type": "article",
+      "bib_key": "Dissanayake2022Megalithic",
+      "local_pdf": "Dissanayake2022Megalithic.pdf"
+    },
+    {
+      "title": "Hierarchy and Balance: The Role of Monumentality in European and Indian Landscapes - An Archaeological and Anthropological Perspective",
+      "authors": [
+        "Maria Wunderlich",
+        "Tiatoshi Jamir",
+        "Johannes Müller"
+      ],
+      "year": 2019,
+      "doi": "10.12766/jna.2019s.2",
+      "url": "https://doi.org/10.12766/jna.2019s.2",
+      "journal": "Journal of neolithic archaelogy",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://www.jna.uni-kiel.de/index.php/jna/article/download/196/335"
+      ],
+      "type": "article",
+      "bib_key": "Wunderlich2019Hierarchy"
+    },
+    {
+      "title": "South Indian Megalithic Culture: Dtabase and its application",
+      "authors": [
+        "Mythili Rao",
+        "Ashok Marathe"
+      ],
+      "year": 1989,
+      "doi": "10.12759/hsr.14.1989.4.17-23",
+      "url": "https://doi.org/10.12759/hsr.14.1989.4.17-23",
+      "journal": "Historical social research",
+      "cited_by": 2,
+      "pdf_urls": [
+        "http://www.ssoar.info/ssoar/handle/document/5171"
+      ],
+      "type": "article",
+      "bib_key": "Rao1989South"
+    },
+    {
+      "title": "Using commensals as proxies for historical inference in the Indian ocean: genetic and zooarchaeological perspectives",
+      "authors": [
+        "Heidi Eager"
+      ],
+      "year": 2014,
+      "doi": "10.5287/ora-daj5eogzd",
+      "url": "https://doi.org/10.5287/ora-daj5eogzd",
+      "journal": "Oxford University Research Archive (ORA) (University of Oxford)",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://ora.ox.ac.uk/objects/uuid:e6be79c9-3fb8-4a7f-b117-0c607b64c95a/files/m966dee126c1a875f785fda0e0b06377d"
+      ],
+      "type": "dissertation",
+      "bib_key": "Eager2014Using",
+      "local_pdf": "Eager2014Using.pdf"
+    },
+    {
+      "title": "The Paliyars and Shiva Temples of the Caturagiri Hills, Virudunagar District, Tamil Nadu, South India and the Caturagiri Vazhinadaiccindu",
+      "authors": [
+        "Veerasamy Selvakumar"
+      ],
+      "year": 2018,
+      "doi": "10.15613/hijrh/2018/v5i2/181531",
+      "url": "https://doi.org/10.15613/hijrh/2018/v5i2/181531",
+      "journal": "HuSS International Journal of Research in Humanities and Social Sciences",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://doi.org/10.15613/hijrh/2018/v5i2/181531"
+      ],
+      "type": "article",
+      "bib_key": "Selvakumar2018Paliyars"
+    },
+    {
+      "title": "Grave Goods from Megalithic Burials in the Upland Forests of the Nilgiri Mountains, South India: Analysis and Chronology",
+      "authors": [
+        "Daniela De Simone"
+      ],
+      "year": 2021,
+      "doi": "10.1353/asi.2021.0003",
+      "url": "https://doi.org/10.1353/asi.2021.0003",
+      "journal": "Asian perspectives",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://muse.jhu.edu/article/837992/pdf",
+        "https://scholarspace.manoa.hawaii.edu/bitstreams/65e29688-f1b7-4357-af80-71f91be76a21/download"
+      ],
+      "type": "article",
+      "bib_key": "Simone2021Grave"
+    },
+    {
+      "title": "Tracing the Sacred Legacy: Queen Heo Hwang-ok’s Pagoda Stones and Their Cultural Relevance in Ancient Tamil Nadu",
+      "authors": [
+        "Iruthayapandi Selestin Raja",
+        "Aravindha Raja Selvaraj"
+      ],
+      "year": 2026,
+      "doi": "10.34293/sijash.v13i3.9534",
+      "url": "https://doi.org/10.34293/sijash.v13i3.9534",
+      "journal": "Shanlax International Journal of Arts Science and Humanities",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://shanlaxjournals.in/journals/index.php/sijash/article/download/9534/8372"
+      ],
+      "type": "article",
+      "bib_key": "Raja2026Tracing",
+      "local_pdf": "Raja2026Tracing.pdf"
+    },
+    {
+      "title": "Social distinctions during the south Indian Neolithic: changing mortuary practices in a late prehistoric cemetery at Maski",
+      "authors": [
+        "Peter Johansen",
+        "Andrew M. Bauer"
+      ],
+      "year": 2023,
+      "doi": "10.15184/aqy.2023.81",
+      "url": "https://doi.org/10.15184/aqy.2023.81",
+      "journal": "Antiquity",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/579DA88FC92E970E5A0518F21736FF9D/S0003598X23000819a.pdf/div-class-title-social-distinctions-during-the-south-indian-neolithic-changing-mortuary-practices-in-a-late-prehistoric-cemetery-at-maski-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Johansen2023Social"
+    },
+    {
+      "title": "Tracing the biogeographical origin of South Asian populations using DNA SatNav",
+      "authors": [
+        "Ranajit Das",
+        "Priyanka Upadhyai"
+      ],
+      "year": 2016,
+      "doi": "10.1101/089466",
+      "url": "https://doi.org/10.1101/089466",
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://www.biorxiv.org/content/biorxiv/early/2016/11/25/089466.full.pdf"
+      ],
+      "type": "preprint",
+      "bib_key": "Das2016Tracing",
+      "local_pdf": "Das2016Tracing.pdf"
+    },
+    {
+      "title": "Report on the Stone Beads, Debitage and Raw Materials from the 2007 and 2008 Excavation Seasons at Pattanam, Kerala",
+      "authors": [
+        "Gwendolyn O. Kelly"
+      ],
+      "year": 2024,
+      "doi": "10.7264/x0p2vy06",
+      "url": "https://doi.org/10.7264/x0p2vy06",
+      "journal": "Beads Journal of the Society of Bead Researchers",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://journals.uoregon.edu/beads/article/download/6111/7959"
+      ],
+      "type": "article",
+      "bib_key": "Kelly2024Report",
+      "local_pdf": "Kelly2024Report.pdf"
+    },
+    {
+      "title": "Founder father of Indian Prehistory: Robert Bruce Foote and his contributions to Indian Prehistory",
+      "authors": [
+        "Avick Biswas",
+        "Rupa Biswas",
+        "Mandrima Biswas",
+        "Chandni Roy"
+      ],
+      "year": 2022,
+      "doi": "10.5281/zenodo.7100527",
+      "url": "https://doi.org/10.5281/zenodo.7100527",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.5281/zenodo.7100527"
+      ],
+      "type": "article",
+      "bib_key": "Biswas2022Founder"
+    },
+    {
+      "title": "Tales from Fragments: A Review of Indian Human Skeletal Studies",
+      "authors": [
+        "Veena Mushrif‐Tripathy"
+      ],
+      "year": 2019,
+      "doi": "10.11637/aba.2019.32.2.43",
+      "url": "https://doi.org/10.11637/aba.2019.32.2.43",
+      "journal": "Korean Journal of Physical Anthropology",
+      "cited_by": 0,
+      "pdf_urls": [
+        "http://e-aba.org/Synapse/Data/PDFData/2107ABA/aba-32-43.pdf"
+      ],
+      "type": "article",
+      "bib_key": "MushrifTripathy2019Tales"
+    },
+    {
+      "title": "PROTOHISTORIC CULTURAL PHASES IN TELANGANA STATE: AN OVERVIEW",
+      "authors": [
+        "P. C. Venkatasubbaiah"
+      ],
+      "year": 2022,
+      "doi": "10.47509/jhaa.2022.v02i01.02",
+      "url": "https://doi.org/10.47509/jhaa.2022.v02i01.02",
+      "journal": "JOURNAL OF HISTORY ART AND ARCHAEOLOGY",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.47509/jhaa.2022.v02i01.02"
+      ],
+      "type": "article",
+      "bib_key": "Venkatasubbaiah2022Protohisto",
+      "local_pdf": "Venkatasubbaiah2022Protohisto.pdf"
+    }
+  ]
+}

@@ -1,0 +1,778 @@
+{
+  "chapter": "gupta_empire_and_later_guptas",
+  "pdf_count": 17,
+  "bib_count": 42,
+  "refs": [
+    {
+      "title": "Abrupt weakening of the summer monsoon in northwest India 4100 yr ago",
+      "authors": [
+        "Yama Dixit",
+        "David A Hodell",
+        "Cameron A. Petrie"
+      ],
+      "year": 2014,
+      "doi": "10.1130/g35236.1",
+      "url": "https://doi.org/10.1130/g35236.1",
+      "journal": "Geology",
+      "cited_by": 415,
+      "pdf_urls": [
+        "https://pubs.geoscienceworld.org/gsa/geology/article-pdf/42/4/339/3546257/339.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Dixit2014Abrupt"
+    },
+    {
+      "title": "Introduction to Urban Science: Evidence and Theory of Cities as Complex Systems",
+      "authors": [
+        "Luís M. A. Bettencourt"
+      ],
+      "year": 2021,
+      "doi": "10.7551/mitpress/13909.001.0001",
+      "url": "https://doi.org/10.7551/mitpress/13909.001.0001",
+      "journal": "The MIT Press eBooks",
+      "cited_by": 248,
+      "pdf_urls": [
+        "https://direct.mit.edu/books/monograph/5168/bookpreview-pdf/2237604"
+      ],
+      "type": "book",
+      "bib_key": "Bettencourt2021Introducti"
+    },
+    {
+      "title": "Automated detection of archaeological mounds using machine-learning classification of multisensor and multitemporal satellite data",
+      "authors": [
+        "Héctor A. Orengo",
+        "Francesc C. Conesa",
+        "Arnau Garcia‐Molsosa",
+        "Agustín Lobo",
+        "Adam S. Green",
+        "Marco Madella",
+        "Cameron A. Petrie"
+      ],
+      "year": 2020,
+      "doi": "10.1073/pnas.2005583117",
+      "url": "https://doi.org/10.1073/pnas.2005583117",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "cited_by": 198,
+      "pdf_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7414161/pdf/",
+        "https://doi.org/10.1073/pnas.2005583117"
+      ],
+      "type": "article",
+      "bib_key": "Orengo2020Automated"
+    },
+    {
+      "title": "Adaptation to Variable Environments, Resilience to Climate Change: Investigating Land, Water and Settlement in Indus Northwest India",
+      "authors": [
+        "Cameron A. Petrie",
+        "Ravindra Nath Singh",
+        "Jennifer Bates",
+        "Yama Dixit",
+        "Charles A. I. French",
+        "David A Hodell",
+        "Penelope Jones",
+        "Carla Lancelotti",
+        "Frank Lynam",
+        "Sayantani Neogi",
+        "Arun K. Pandey",
+        "Danika Parikh",
+        "Vikas Pawar",
+        "David I. Redhouse",
+        "Dheerendra P. Singh"
+      ],
+      "year": 2017,
+      "doi": "10.1086/690112",
+      "url": "https://doi.org/10.1086/690112",
+      "journal": "Current Anthropology",
+      "cited_by": 162,
+      "pdf_urls": [
+        "https://www.repository.cam.ac.uk/bitstreams/73f1c76b-5395-465e-b62d-c4e21bd6182f/download",
+        "http://eprints.esc.cam.ac.uk/3948/1/690112.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Petrie2017Adaptation",
+      "local_pdf": "Petrie2017Adaptation.pdf"
+    },
+    {
+      "title": "Archaeology of Trade in the Western Indian Ocean, 300 BC–AD 700",
+      "authors": [
+        "Eivind Heldaas Seland"
+      ],
+      "year": 2014,
+      "doi": "10.1007/s10814-014-9075-7",
+      "url": "https://doi.org/10.1007/s10814-014-9075-7",
+      "journal": "Journal of Archaeological Research",
+      "cited_by": 155,
+      "pdf_urls": [
+        "https://link.springer.com/content/pdf/10.1007/s10814-014-9075-7.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Seland2014Archaeolog",
+      "local_pdf": "Seland2014Archaeolog.pdf"
+    },
+    {
+      "title": "Counter-intuitive influence of Himalayan river morphodynamics on Indus Civilisation urban settlements",
+      "authors": [
+        "Ajit Singh",
+        "Kristina Jørkov Thomsen",
+        "Rajiv Sinha",
+        "Jan‐Pieter Buylaert",
+        "Andrew Carter",
+        "Darren F. Mark",
+        "Philippa Jane Mason",
+        "Alexander Logan Densmore",
+        "Andrew Sean Murray",
+        "Mayank Jain",
+        "Debajyoti Paul",
+        "Sanjeev Gupta"
+      ],
+      "year": 2017,
+      "doi": "10.1038/s41467-017-01643-9",
+      "url": "https://doi.org/10.1038/s41467-017-01643-9",
+      "journal": "Nature Communications",
+      "cited_by": 149,
+      "pdf_urls": [
+        "https://www.nature.com/articles/s41467-017-01643-9.pdf",
+        "https://pure.au.dk/ws/files/120755507/s41467_017_01643_9.pdf",
+        "https://eprints.bbk.ac.uk/id/eprint/20498/1/s41467-017-01643-9.pdf",
+        "https://eprints.gla.ac.uk/149398/1/149398.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Singh2017Counter",
+      "local_pdf": "Singh2017Counter.pdf"
+    },
+    {
+      "title": "Empire’s Garden",
+      "authors": [
+        "Jayeeta Sharma"
+      ],
+      "year": 2011,
+      "doi": "10.1353/book.64093",
+      "url": "https://doi.org/10.1353/book.64093",
+      "journal": "Duke University Press eBooks",
+      "cited_by": 149,
+      "pdf_urls": [
+        "https://muse.jhu.edu/pub/4/oa_monograph/book/64093/pdf"
+      ],
+      "type": "book",
+      "bib_key": "Sharma2011Empire"
+    },
+    {
+      "title": "Hydrology and water resources management in ancient India",
+      "authors": [
+        "Pushpendra Kumar Singh",
+        "Pankaj Dey",
+        "Sharad K. Jain",
+        "Pradeep P Mujumdar"
+      ],
+      "year": 2020,
+      "doi": "10.5194/hess-24-4691-2020",
+      "url": "https://doi.org/10.5194/hess-24-4691-2020",
+      "journal": "Hydrology and earth system sciences",
+      "cited_by": 100,
+      "pdf_urls": [
+        "https://hess.copernicus.org/articles/24/4691/2020/hess-24-4691-2020.pdf",
+        "https://doi.org/10.5194/hess-2020-213"
+      ],
+      "type": "article",
+      "bib_key": "Singh2020Hydrology",
+      "local_pdf": "Singh2020Hydrology.pdf"
+    },
+    {
+      "title": "Re-Discovering Ancient Landscapes: Archaeological Survey of Mound Features from Historical Maps in Northwest India and Implications for Investigating the Large-Scale Distribution of Cultural Heritage Sites in South Asia",
+      "authors": [
+        "Adam S. Green",
+        "Héctor A. Orengo",
+        "Aftab Alam",
+        "Arnau Garcia‐Molsosa",
+        "Lillian M. Green",
+        "Francesc C. Conesa",
+        "Amit Ranjan",
+        "Ravindra Nath Singh",
+        "Cameron A. Petrie"
+      ],
+      "year": 2019,
+      "doi": "10.3390/rs11182089",
+      "url": "https://doi.org/10.3390/rs11182089",
+      "journal": "Remote Sensing",
+      "cited_by": 40,
+      "pdf_urls": [
+        "https://www.mdpi.com/2072-4292/11/18/2089/pdf?version=1568195002"
+      ],
+      "type": "article",
+      "bib_key": "Green2019Discoverin"
+    },
+    {
+      "title": "Archaeologies of Buddhist propagation in ancient India: ‘ritual’ and ‘practical’ models of religious change",
+      "authors": [
+        "Julia Shaw"
+      ],
+      "year": 2013,
+      "doi": "10.1080/00438243.2013.778132",
+      "url": "https://doi.org/10.1080/00438243.2013.778132",
+      "journal": "World Archaeology",
+      "cited_by": 39,
+      "pdf_urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/00438243.2013.778132?needAccess=true&role=button"
+      ],
+      "type": "article",
+      "bib_key": "Shaw2013Archaeolog"
+    },
+    {
+      "title": "Bricks and urbanism in the Indus Valley rise and decline",
+      "authors": [
+        "Aurangzeb Khan",
+        "Carsten Lemmen"
+      ],
+      "year": 2013,
+      "doi": "10.48550/arxiv.1303.1426",
+      "url": "https://doi.org/10.48550/arxiv.1303.1426",
+      "journal": "Helmholtz-Zentrum Geesthacht Zentrum für Materialforschung und kustenforschung (The Helmholtz Center Geesthacht)",
+      "cited_by": 36,
+      "pdf_urls": [
+        "https://arxiv.org/pdf/1303.1426",
+        "https://arxiv.org/pdf/1303.1426.pdf"
+      ],
+      "type": "preprint",
+      "bib_key": "Khan2013Bricks",
+      "local_pdf": "Khan2013Bricks.pdf"
+    },
+    {
+      "title": "A Long-Term Archaeological Reappraisal of Low-Density Urbanism: Implications for Contemporary Cities",
+      "authors": [
+        "Scott Hawken",
+        "Roland J. Fletcher"
+      ],
+      "year": 2021,
+      "doi": "10.1484/j.jua.5.123674",
+      "url": "https://doi.org/10.1484/j.jua.5.123674",
+      "journal": "Journal of Urban Archaeology",
+      "cited_by": 36,
+      "pdf_urls": [
+        "https://www.brepolsonline.net/doi/epdf/10.1484/J.JUA.5.123674"
+      ],
+      "type": "article",
+      "bib_key": "Hawken2021Long"
+    },
+    {
+      "title": "Reconstructing long-term settlement histories on complex alluvial floodplains by integrating historical map analysis and remote-sensing: an archaeological analysis of the landscape of the Indus River Basin",
+      "authors": [
+        "Arnau Garcia‐Molsosa",
+        "Héctor A. Orengo",
+        "Cameron A. Petrie"
+      ],
+      "year": 2023,
+      "doi": "10.1186/s40494-023-00985-6",
+      "url": "https://doi.org/10.1186/s40494-023-00985-6",
+      "journal": "Heritage Science",
+      "cited_by": 31,
+      "pdf_urls": [
+        "https://heritagesciencejournal.springeropen.com/counter/pdf/10.1186/s40494-023-00985-6"
+      ],
+      "type": "article",
+      "bib_key": "GarciaMolsosa2023Reconstruc"
+    },
+    {
+      "title": "Black Pepper Consumption in the Roman Empire",
+      "authors": [
+        "Matthew Adam Cobb"
+      ],
+      "year": 2018,
+      "doi": "10.1163/15685209-12341462",
+      "url": "https://doi.org/10.1163/15685209-12341462",
+      "journal": "Journal of the Economic and Social History of the Orient",
+      "cited_by": 31,
+      "pdf_urls": [
+        "https://repository.uwtsd.ac.uk/id/eprint/848/1/Cobb%2C%20Matthew%20%282018%29%20Black%20Pepper%20Consumption%20in%20the%20Roman%20Empire%20-%20revised.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Cobb2018Black",
+      "local_pdf": "Cobb2018Black.pdf"
+    },
+    {
+      "title": "Ancient dams, settlement archaeology and Buddhist propagation in central India: the hydrological background",
+      "authors": [
+        "JULIA SHAW",
+        "John V. Sutcliffe"
+      ],
+      "year": 2003,
+      "doi": "10.1623/hysj.48.2.277.44695",
+      "url": "https://doi.org/10.1623/hysj.48.2.277.44695",
+      "journal": "Hydrological Sciences Journal",
+      "cited_by": 30,
+      "pdf_urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1623/hysj.48.2.277.44695?needAccess=true&role=button"
+      ],
+      "type": "article",
+      "bib_key": "SHAW2003Ancient"
+    },
+    {
+      "title": "2. Central Asian Empires",
+      "authors": [
+        "Lauren Morris"
+      ],
+      "year": 2019,
+      "doi": "10.1515/9783110607741-004",
+      "url": "https://doi.org/10.1515/9783110607741-004",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 19,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607741-004/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Morris2019Central"
+    },
+    {
+      "title": "Buddhism in North-western India and Eastern Afghanistan, Sixth to Ninth Century AD",
+      "authors": [
+        "Giovanni Verardi"
+      ],
+      "year": 2012,
+      "doi": "10.14989/155685",
+      "url": "https://doi.org/10.14989/155685",
+      "journal": "ZINBUN",
+      "cited_by": 14,
+      "pdf_urls": [
+        "http://hdl.handle.net/2433/155685"
+      ],
+      "type": "article",
+      "bib_key": "Verardi2012Buddhism"
+    },
+    {
+      "title": "Late Holocene Climatic Events, the Main Factor of the Cultural Decline in North Central Iran During the Bronze Age",
+      "authors": [
+        "Babak Shaikh Baikloo Islam",
+        "Ahmad Chaychi Amirkhiz",
+        "Kamal Aldin Niknami"
+      ],
+      "year": 2020,
+      "doi": "10.4312/dp.47.25",
+      "url": "https://doi.org/10.4312/dp.47.25",
+      "journal": "Documenta Praehistorica",
+      "cited_by": 10,
+      "pdf_urls": [
+        "https://revije.ff.uni-lj.si/DocumentaPraehistorica/article/download/47.25/9186"
+      ],
+      "type": "article",
+      "bib_key": "Islam2020Late",
+      "local_pdf": "Islam2020Late.pdf"
+    },
+    {
+      "title": "10 Tools of Economic Connectivity in Early Historic South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2021,
+      "doi": "10.1515/9783110607642-015",
+      "url": "https://doi.org/10.1515/9783110607642-015",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607642-015/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2021Tools"
+    },
+    {
+      "title": "The Gods and the Heretics: Crisis and Ruin of Indian Buddhism",
+      "authors": [
+        "Giovanni Verardi"
+      ],
+      "year": 2018,
+      "doi": "10.5281/zenodo.6591346",
+      "url": "https://doi.org/10.5281/zenodo.6591346",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://zenodo.org/records/6591347/files/Verardi%202018.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Verardi2018Gods"
+    },
+    {
+      "title": "13 Economic Development under the Greek Kingdoms of Central Asia to the Kushan Empire: Empire, Migration, and Monasteries",
+      "authors": [
+        "Lauren Morris"
+      ],
+      "year": 2021,
+      "doi": "10.1515/9783110607642-021",
+      "url": "https://doi.org/10.1515/9783110607642-021",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 6,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607642-021/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Morris2021Economic"
+    },
+    {
+      "title": "Hidden in Plain Sight: The Unrecognized Contribution of the Survey of India in the Documentation of Ancient Settlements in Pakistan and India",
+      "authors": [
+        "Cameron A. Petrie",
+        "Junaid Abdul Jabbar",
+        "Abhayan",
+        "G. S.",
+        "Aftab Alam",
+        "Iban Berganzo‐Besga",
+        "Rosie Campbell",
+        "Francesc C. Conesa",
+        "Moazzam Durrani",
+        "Arnau Garcia‐Molsosa",
+        "Piet Gerrits",
+        "Adam S. Green",
+        "Lily M. Green",
+        "Jonas Gregório de Souza",
+        "Muhammad Hameed",
+        "Afifa Khan",
+        "Marco Madella",
+        "M. Waqar Mushtaq",
+        "Héctor A. Orengo",
+        "V. N. Prabhakar",
+        "S. V. Rajesh",
+        "David I. Redhouse",
+        "Rebecca C. Roberts",
+        "Mou Sarmah",
+        "Abdul Samad",
+        "Ravindra Nath Singh",
+        "Vikas K. Singh",
+        "Maria Suarez Moreno",
+        "Kuili Suganya",
+        "Jack Tomaney",
+        "Azadeh Vafadari",
+        "Vaneshree Vidyarthi"
+      ],
+      "year": 2025,
+      "doi": "10.1080/00934690.2025.2572881",
+      "url": "https://doi.org/10.1080/00934690.2025.2572881",
+      "journal": "Journal of Field Archaeology",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/00934690.2025.2572881?needAccess=true",
+        "https://biblio.vub.ac.be/vubirfiles/181220325/Hidden_in_Plain_Sight_The_Unrecognized_Contribution_of_the_Survey_of_India_in_the_Documentation_of_Ancient_Settlements_in_Pakistan_and_India.pdf",
+        "https://eprints.whiterose.ac.uk/id/eprint/233994/1/Hidden_in_Plain_Sight_The_Unrecognized_Contribution_of_the_Survey_of_India_in_the_Documentation_of_Ancient_Settlements_in_Pakistan_and_India.pdf",
+        "https://www.repository.cam.ac.uk/bitstreams/eabfbf24-2fa2-4e01-a3ce-4f9645f634a1/download"
+      ],
+      "type": "article",
+      "bib_key": "Petrie2025Hidden"
+    },
+    {
+      "title": "Empire and Leprosy in Colonial Bengal",
+      "authors": [
+        "Apalak Das"
+      ],
+      "year": 2024,
+      "doi": "10.4324/9781003459439",
+      "url": "https://doi.org/10.4324/9781003459439",
+      "journal": "Routledge eBooks",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://api.taylorfrancis.com/content/books/mono/download?identifierName=doi&identifierValue=10.4324/9781003459439&type=googlepdf"
+      ],
+      "type": "book",
+      "bib_key": "Das2024Empire"
+    },
+    {
+      "title": "The New Province of Eastern Bengal and Assam, 1905-1911.",
+      "authors": [
+        "Mohammad Kasim Uddin Molla"
+      ],
+      "year": 1965,
+      "doi": "10.25501/soas.00033560",
+      "url": "https://doi.org/10.25501/soas.00033560",
+      "journal": "SOAS Research Online (SOAS University of London)",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://eprints.soas.ac.uk/33560/1/11010319.pdf",
+        "https://doi.org/10.25501/SOAS.00033560"
+      ],
+      "type": "dissertation",
+      "bib_key": "Molla1965Province"
+    },
+    {
+      "title": "Geographies, histories, boundaries: The formation of a regional cultural idiom in colonial North India.",
+      "authors": [
+        "Harriet Bury"
+      ],
+      "year": 2006,
+      "doi": "10.25501/soas.00028814",
+      "url": "https://doi.org/10.25501/soas.00028814",
+      "journal": "OpenGrey (Institut de l'Information Scientifique et Technique)",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://eprints.soas.ac.uk/28814/1/10672982.pdf",
+        "http://hdl.handle.net/10068/937842"
+      ],
+      "type": "dissertation",
+      "bib_key": "Bury2006Geographie"
+    },
+    {
+      "title": "A geoarchaeological timeline of India",
+      "authors": [
+        "Deepak Kumar Jha",
+        "Sujit Dasgupta",
+        "Rajat Sanyal"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.qeh.2025.100089",
+      "url": "https://doi.org/10.1016/j.qeh.2025.100089",
+      "journal": "Quaternary Environments and Humans",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://hdl.handle.net/21.11116/0000-0012-05D4-7",
+        "https://doi.org/10.1016/j.qeh.2025.100089"
+      ],
+      "type": "article",
+      "bib_key": "Jha2025Geoarchaeo"
+    },
+    {
+      "title": "Slavery and the household in Bengal, 1770-1880.",
+      "authors": [
+        "Indrani Chatterjee"
+      ],
+      "year": 1996,
+      "doi": "10.25501/soas.00029751",
+      "url": "https://doi.org/10.25501/soas.00029751",
+      "journal": "SOAS Research Online (SOAS University of London)",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://eprints.soas.ac.uk/29751/1/10752723.pdf",
+        "https://doi.org/10.25501/SOAS.00029751"
+      ],
+      "type": "dissertation",
+      "bib_key": "Chatterjee1996Slavery"
+    },
+    {
+      "title": "Slavery and Bondage in Medieval North India: Thirteenth to Eighteenth Centuries CE",
+      "authors": [
+        "Shadab Bano"
+      ],
+      "year": 2024,
+      "doi": "10.4324/9781003546870",
+      "url": "https://doi.org/10.4324/9781003546870",
+      "journal": "Routledge eBooks",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://api.taylorfrancis.com/content/books/mono/download?identifierName=doi&identifierValue=10.4324/9781003546870&type=googlepdf"
+      ],
+      "type": "book",
+      "bib_key": "Bano2024Slavery"
+    },
+    {
+      "title": "State and society in Gujarat, c. 1200-1500",
+      "authors": [
+        "Samira Sheikh"
+      ],
+      "year": 2004,
+      "doi": "10.5287/ora-g21bdrjvo",
+      "url": "https://doi.org/10.5287/ora-g21bdrjvo",
+      "journal": "Oxford University Research Archive (ORA) (University of Oxford)",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://ora.ox.ac.uk/objects/uuid:9d9736d6-dc29-4911-833d-d30786199a3f/files/m01a00bc6b4b31a89e3b2a39943d9f719"
+      ],
+      "type": "dissertation",
+      "bib_key": "Sheikh2004State",
+      "local_pdf": "Sheikh2004State.pdf"
+    },
+    {
+      "title": "Empires, materials and entanglements: the power of material entanglements in the Gupta Political Formation",
+      "authors": [
+        "Rebecca M.H. Neill"
+      ],
+      "year": 2020,
+      "doi": "10.5525/gla.thesis.81918",
+      "url": "https://doi.org/10.5525/gla.thesis.81918",
+      "journal": "Enlighten: Theses (The University of Glasgow)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "http://theses.gla.ac.uk/81918/1/2020NeillMPhilR.pdf"
+      ],
+      "type": "dissertation",
+      "bib_key": "Neill2020Empires",
+      "local_pdf": "Neill2020Empires.pdf"
+    },
+    {
+      "title": "The Pala Kingdom: Rethinking Lordship in Early Medieval North Eastern India.",
+      "authors": [
+        "Sergio Targa"
+      ],
+      "year": 1999,
+      "doi": "10.25501/soas.00033700",
+      "url": "https://doi.org/10.25501/soas.00033700",
+      "journal": "SOAS Research Online (SOAS University of London)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://eprints.soas.ac.uk/33700/1/11010463.pdf",
+        "https://doi.org/10.25501/SOAS.00033700"
+      ],
+      "type": "dissertation",
+      "bib_key": "Targa1999Pala"
+    },
+    {
+      "title": "Historical And Archaeological Study Of Ancient Forts In Odisha",
+      "authors": [
+        "Satyanarayana Acharjaya"
+      ],
+      "year": 2026,
+      "doi": "10.55248/gengpi.07.0226.0411",
+      "url": "https://doi.org/10.55248/gengpi.07.0226.0411",
+      "journal": "International Journal of Research Publication and Reviews",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.55248/gengpi.07.0226.0411"
+      ],
+      "type": "article",
+      "bib_key": "Acharjaya2026Historical"
+    },
+    {
+      "title": "Ecological Changes in Ancient India",
+      "authors": [
+        "Rakesh"
+      ],
+      "year": 2022,
+      "doi": "10.53550/eec.2022.v28i04s.061",
+      "url": "https://doi.org/10.53550/eec.2022.v28i04s.061",
+      "journal": "Ecology Environment and Conservation",
+      "cited_by": 0,
+      "pdf_urls": [
+        "http://www.envirobiotechjournals.com/EEC/augsuppl2022/EEC-60.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Rakesh2022Ecological",
+      "local_pdf": "Rakesh2022Ecological.pdf"
+    },
+    {
+      "title": "Major Vehicles of cultural exchanges between Mathurā, Amarāvatī and Gandhara – The Role of Trade and Trade Routes, Artisans, Pilgrims and Education in spreading cultural and artistic influences from one region to another",
+      "authors": [
+        "M. Habibullah Khan Khattak"
+      ],
+      "year": 2025,
+      "doi": "10.71281/jals.v3i3.362",
+      "url": "https://doi.org/10.71281/jals.v3i3.362",
+      "journal": "Journal of Arts and Linguistics Studies",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://jals.miard.org/index.php/jals/article/download/362/343"
+      ],
+      "type": "article",
+      "bib_key": "Khattak2025Major"
+    },
+    {
+      "title": "The Columbian Exchange: A History of Disease, Food, and Ideas",
+      "authors": [
+        "Nathan Nunn",
+        "Nancy Qian"
+      ],
+      "year": 2010,
+      "doi": "10.1257/jep.24.2.163",
+      "url": "https://doi.org/10.1257/jep.24.2.163",
+      "journal": "The Journal of Economic Perspectives",
+      "cited_by": 439,
+      "pdf_urls": [],
+      "type": "article",
+      "bib_key": "Nunn2010Columbian"
+    },
+    {
+      "title": "Riverine Ecosystem Management: Science for Governing Towards a Sustainable Future",
+      "authors": [
+        "Stefan Schmutz",
+        "Jan Sendzimir"
+      ],
+      "year": 2018,
+      "doi": "10.1007/978-3-319-73250-3",
+      "url": "https://doi.org/10.1007/978-3-319-73250-3",
+      "journal": "Springer eBooks",
+      "cited_by": 356,
+      "pdf_urls": [],
+      "type": "book",
+      "bib_key": "Schmutz2018Riverine"
+    },
+    {
+      "title": "Between China and South Asia: A Middle Asian corridor of crop dispersal and agricultural innovation in the Bronze Age",
+      "authors": [
+        "Chris J. Stevens",
+        "Charlene Murphy",
+        "Rebecca C. Roberts",
+        "Leilani Lucas",
+        "Fábio Silva",
+        "Dorian Q. Fuller"
+      ],
+      "year": 2016,
+      "doi": "10.1177/0959683616650268",
+      "url": "https://doi.org/10.1177/0959683616650268",
+      "journal": "The Holocene",
+      "cited_by": 334,
+      "pdf_urls": [],
+      "type": "article",
+      "bib_key": "Stevens2016China"
+    },
+    {
+      "title": "From Waste to Resource: The Trade in Wastes and Global Recycling Economies",
+      "authors": [
+        "Nicky Gregson",
+        "Mike Crang"
+      ],
+      "year": 2015,
+      "doi": "10.1146/annurev-environ-102014-021105",
+      "url": "https://doi.org/10.1146/annurev-environ-102014-021105",
+      "journal": "Annual Review of Environment and Resources",
+      "cited_by": 243,
+      "pdf_urls": [],
+      "type": "review",
+      "bib_key": "Gregson2015Waste"
+    },
+    {
+      "title": "First human impacts and responses of aquatic systems: A review of palaeolimnological records from around the world",
+      "authors": [
+        "Nathalie Dubois",
+        "Émilie Saulnier‐Talbot",
+        "Keely Mills",
+        "Peter Gell",
+        "Rick W. Battarbee",
+        "Helen Bennion",
+        "Sakonvan Chawchai",
+        "Xuhui Dong",
+        "Pierre Francus",
+        "Roger J. Flower",
+        "Doriedson Ferreira Gomes",
+        "Irene Gregory‐Eaves",
+        "Sumedh K. Humane",
+        "Giri Kattel",
+        "Jean‐Philippe Jenny",
+        "Peter Guy Langdon",
+        "Julieta Massaferro",
+        "Suzanne McGowan",
+        "Annika Mikomägi",
+        "Nguyễn Thị Ngọc",
+        "Amila Sandaruwan Ratnayake",
+        "Michael Reid",
+        "Neil L. Rose",
+        "Jasmine E. Saros",
+        "Daniel  N. Schillereff",
+        "Monica Tolotti",
+        "Blas Lorenzo Valero-Garces"
+      ],
+      "year": 2017,
+      "doi": "10.1177/2053019617740365",
+      "url": "https://doi.org/10.1177/2053019617740365",
+      "journal": "The Anthropocene Review",
+      "cited_by": 228,
+      "pdf_urls": [],
+      "type": "article",
+      "bib_key": "Dubois2017First"
+    },
+    {
+      "title": "Of scales, networks and assemblages: the League of Nations apparatus and the scalar sovereignty of the Government of India",
+      "authors": [
+        "Stephen Legg"
+      ],
+      "year": 2009,
+      "doi": "10.1111/j.1475-5661.2009.00338.x",
+      "url": "https://doi.org/10.1111/j.1475-5661.2009.00338.x",
+      "journal": "Transactions of the Institute of British Geographers",
+      "cited_by": 206,
+      "pdf_urls": [],
+      "type": "article",
+      "bib_key": "Legg2009Scales"
+    }
+  ]
+}

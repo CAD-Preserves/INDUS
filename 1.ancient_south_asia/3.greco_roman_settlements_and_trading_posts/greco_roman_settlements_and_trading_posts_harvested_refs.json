@@ -1,0 +1,694 @@
+{
+  "chapter": "greco_roman_settlements_and_trading_posts",
+  "pdf_count": 18,
+  "bib_count": 35,
+  "refs": [
+    {
+      "title": "Archaeology of Trade in the Western Indian Ocean, 300 BC–AD 700",
+      "authors": [
+        "Eivind Heldaas Seland"
+      ],
+      "year": 2014,
+      "doi": "10.1007/s10814-014-9075-7",
+      "url": "https://doi.org/10.1007/s10814-014-9075-7",
+      "journal": "Journal of Archaeological Research",
+      "cited_by": 155,
+      "pdf_urls": [
+        "https://link.springer.com/content/pdf/10.1007/s10814-014-9075-7.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Seland2014Archaeolog",
+      "local_pdf": "Seland2014Archaeolog.pdf"
+    },
+    {
+      "title": "Networks and social cohesion in ancient Indian Ocean trade: geography, ethnicity, religion",
+      "authors": [
+        "Eivind Heldaas Seland"
+      ],
+      "year": 2013,
+      "doi": "10.1017/s1740022813000338",
+      "url": "https://doi.org/10.1017/s1740022813000338",
+      "journal": "Journal of Global History",
+      "cited_by": 95,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D32B1FF1DCA90833C02C80E7B37B166E/S1740022813000338a.pdf/div-class-title-networks-and-social-cohesion-in-ancient-indian-ocean-trade-geography-ethnicity-religion-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Seland2013Networks"
+    },
+    {
+      "title": "Rome and Mesopotamia – importers into India in the first millennium AD",
+      "authors": [
+        "Roberta Tomber"
+      ],
+      "year": 2007,
+      "doi": "10.1017/s0003598x00096058",
+      "url": "https://doi.org/10.1017/s0003598x00096058",
+      "journal": "Antiquity",
+      "cited_by": 86,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5C03182D74207F04BA23620DCB4F7B2C/S0003598X00096058a.pdf/div-class-title-rome-and-mesopotamia-importers-into-india-in-the-first-millennium-ad-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Tomber2007Rome"
+    },
+    {
+      "title": "The Meroitic Empire: Trade and Cultural Influences in an Indian Ocean Context",
+      "authors": [
+        "Randi Haaland"
+      ],
+      "year": 2014,
+      "doi": "10.1007/s10437-014-9169-0",
+      "url": "https://doi.org/10.1007/s10437-014-9169-0",
+      "journal": "African Archaeological Review",
+      "cited_by": 53,
+      "pdf_urls": [
+        "https://link.springer.com/content/pdf/10.1007/s10437-014-9169-0.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Haaland2014Meroitic",
+      "local_pdf": "Haaland2014Meroitic.pdf"
+    },
+    {
+      "title": "The Graeco-Bactrian and Indo-Greek World",
+      "authors": [
+        "Rachel Mairs"
+      ],
+      "year": 2020,
+      "doi": "10.4324/9781315108513",
+      "url": "https://doi.org/10.4324/9781315108513",
+      "journal": "Routledge eBooks",
+      "cited_by": 52,
+      "pdf_urls": [
+        "https://doi.org/10.4324/9781315108513"
+      ],
+      "type": "book",
+      "bib_key": "Mairs2020Graeco"
+    },
+    {
+      "title": "The Periplus of the Erythraean Sea : A Network Approach",
+      "authors": [
+        "Eivind Heldaas Seland"
+      ],
+      "year": 2016,
+      "doi": "10.12773/arwh.2016.4.2.191",
+      "url": "https://doi.org/10.12773/arwh.2016.4.2.191",
+      "journal": "The Asian review of World Histories",
+      "cited_by": 51,
+      "pdf_urls": [
+        "http://society.kisti.re.kr/sv/SV_svpsbs03V.do?method=download&cn1=JAKO201630932413446"
+      ],
+      "type": "article",
+      "bib_key": "Seland2016Periplus"
+    },
+    {
+      "title": "Migration, Trade and Peoples: Part 1: Indian Ocean Commerce and the Archaeology of Western India",
+      "authors": [
+        "Roberta Tomber",
+        "Lucy Blue",
+        "Shinu Anna Abraham"
+      ],
+      "year": 2009,
+      "doi": "10.5281/zenodo.253810",
+      "url": "https://doi.org/10.5281/zenodo.253810",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 38,
+      "pdf_urls": [
+        "https://zenodo.org/record/253810"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Tomber2009Migration"
+    },
+    {
+      "title": "Species identification of silks by protein mass spectrometry reveals evidence of wild silk use in antiquity",
+      "authors": [
+        "Boyoung Lee",
+        "Elisabete Pires",
+        "A. Mark Pollard",
+        "James S. O. McCullagh"
+      ],
+      "year": 2022,
+      "doi": "10.1038/s41598-022-08167-3",
+      "url": "https://doi.org/10.1038/s41598-022-08167-3",
+      "journal": "Scientific Reports",
+      "cited_by": 28,
+      "pdf_urls": [
+        "https://www.nature.com/articles/s41598-022-08167-3.pdf",
+        "https://ora.ox.ac.uk/objects/uuid:1ab0bdea-41d2-4d78-a6a4-7f647232906f/files/rw66344379"
+      ],
+      "type": "article",
+      "bib_key": "Lee2022Species",
+      "local_pdf": "Lee2022Species.pdf"
+    },
+    {
+      "title": "Beyond frontiers: Ancient Rome and the Eurasian trade networks",
+      "authors": [
+        "Marco Galli"
+      ],
+      "year": 2016,
+      "doi": "10.1016/j.euras.2016.12.001",
+      "url": "https://doi.org/10.1016/j.euras.2016.12.001",
+      "journal": "Journal of Eurasian Studies",
+      "cited_by": 22,
+      "pdf_urls": [
+        "https://iris.uniroma1.it/bitstream/11573/930683/1/Galli_Beyond_2017.pdf",
+        "https://doi.org/10.1016/j.euras.2016.12.001"
+      ],
+      "type": "article",
+      "bib_key": "Galli2016Beyond"
+    },
+    {
+      "title": "The Maritime Silk Road: Global Connectivities, Regional Nodes, Localities",
+      "authors": [
+        "Franck Billé",
+        "Sanjyot Mehendale",
+        "James Lankton"
+      ],
+      "year": 2022,
+      "doi": "10.5117/9789463722247",
+      "url": "https://doi.org/10.5117/9789463722247",
+      "journal": "Routledge eBooks",
+      "cited_by": 17,
+      "pdf_urls": [
+        "https://doi.org/10.5117/9789463722247"
+      ],
+      "type": "book",
+      "bib_key": "Bille2022Maritime"
+    },
+    {
+      "title": "Balancing the Trade: Roman Cargo Shipments to I ndia",
+      "authors": [
+        "Matthew Adam Cobb"
+      ],
+      "year": 2015,
+      "doi": "10.1111/ojoa.12055",
+      "url": "https://doi.org/10.1111/ojoa.12055",
+      "journal": "Oxford Journal of Archaeology",
+      "cited_by": 16,
+      "pdf_urls": [
+        "https://repository.uwtsd.ac.uk/id/eprint/851/1/Cobb.%20Matthew%20%282014%29%20Balancing%20the%20trade.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Cobb2015Balancing",
+      "local_pdf": "Cobb2015Balancing.pdf"
+    },
+    {
+      "title": "Elusive Traces: Baobabs and the African Diaspora in South Asia",
+      "authors": [
+        "Haripriya Rangan",
+        "Karen L. Bell"
+      ],
+      "year": 2015,
+      "doi": "10.3197/096734015x14183179969827",
+      "url": "https://doi.org/10.3197/096734015x14183179969827",
+      "journal": "Environment and History",
+      "cited_by": 16,
+      "pdf_urls": [
+        "http://hdl.handle.net/11343/115372"
+      ],
+      "type": "article",
+      "bib_key": "Rangan2015Elusive"
+    },
+    {
+      "title": "4 Roman Policy on the Red Sea in the Second Century ce",
+      "authors": [
+        "Dario Nappo"
+      ],
+      "year": 2015,
+      "doi": "10.1163/9789004289536_006",
+      "url": "https://doi.org/10.1163/9789004289536_006",
+      "journal": "BRILL eBooks",
+      "cited_by": 15,
+      "pdf_urls": [
+        "https://brill.com/downloadpdf/book/edcoll/9789004289536/B9789004289536_006.pdf",
+        "https://iris.unito.it/bitstream/2318/1508592/5/pdfjoiner-2.pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Nappo2015Roman"
+    },
+    {
+      "title": "Stoneyards and Artists in Gandhara The Buddhist Stupa of Saidu Sharif I, Swat (c. 50 CE)",
+      "authors": [
+        "Luca M. Olivieri"
+      ],
+      "year": 2022,
+      "doi": "10.30687/978-88-6969-578-0",
+      "url": "https://doi.org/10.30687/978-88-6969-578-0",
+      "journal": "Marco Polo",
+      "cited_by": 14,
+      "pdf_urls": [
+        "http://ecf.unive.it/it/edizioni4/libri/978-88-6969-577-3/table"
+      ],
+      "type": "book",
+      "bib_key": "Olivieri2022Stoneyards"
+    },
+    {
+      "title": "Buddhism in North-western India and Eastern Afghanistan, Sixth to Ninth Century AD",
+      "authors": [
+        "Giovanni Verardi"
+      ],
+      "year": 2012,
+      "doi": "10.14989/155685",
+      "url": "https://doi.org/10.14989/155685",
+      "journal": "ZINBUN",
+      "cited_by": 14,
+      "pdf_urls": [
+        "http://hdl.handle.net/2433/155685"
+      ],
+      "type": "article",
+      "bib_key": "Verardi2012Buddhism"
+    },
+    {
+      "title": "Graeco-Roman Merchants in the Indian Ocean: Revealing a Multicultural Trade",
+      "authors": [
+        "Bram Fauconnier"
+      ],
+      "year": 2025,
+      "doi": "10.1163/9789004752160_006",
+      "url": "https://doi.org/10.1163/9789004752160_006",
+      "journal": "Manohar Publishers & Distributors eBooks",
+      "cited_by": 11,
+      "pdf_urls": [
+        "https://biblio.ugent.be/publication/8631396/file/8631397"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Fauconnier2025Graeco",
+      "local_pdf": "Fauconnier2025Graeco.pdf"
+    },
+    {
+      "title": "Southeast Asia and the Mediterranean World at the Turn of the First Millennium ce : Networks, Commodities and Cultural Reception",
+      "authors": [
+        "Krisztina Hoppál",
+        "Bérénice Bellina",
+        "Laure Dussubieux"
+      ],
+      "year": 2023,
+      "doi": "10.1017/s0959774323000264",
+      "url": "https://doi.org/10.1017/s0959774323000264",
+      "journal": "Cambridge Archaeological Journal",
+      "cited_by": 11,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1F34EB90DD00A9F1045137BA977D2531/S0959774323000264a.pdf/div-class-title-southeast-asia-and-the-mediterranean-world-at-the-turn-of-the-first-millennium-span-class-sc-ce-span-networks-commodities-and-cultural-reception-div.pdf",
+        "http://real.mtak.hu/171384/1/southeast-asia-and-the-mediterranean-world-at-the-turn-of-the-first-millennium-ce-networks-commodities-and-cultural-reception.pdf",
+        "https://hal.science/hal-04225867v1/file/Hoppal%26Bellina%26Dussubieux_2023.pdf",
+        "https://edit.elte.hu/xmlui/bitstream/10831/107793/1/34144179.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Hoppal2023Southeast",
+      "local_pdf": "Hoppal2023Southeast.pdf"
+    },
+    {
+      "title": "Sur quelques vestiges et indices nouveaux de l’hellénisme dans les arts entre la Bactriane et le Gandhāra (130 av. J.-C.- 100 apr. J.-C. environ)",
+      "authors": [
+        "Henri‐Paul Francfort"
+      ],
+      "year": 2020,
+      "doi": "10.3406/jds.2020.6422",
+      "url": "https://doi.org/10.3406/jds.2020.6422",
+      "journal": "Journal des savants",
+      "cited_by": 11,
+      "pdf_urls": [
+        "https://halshs.archives-ouvertes.fr/halshs-03060008/document"
+      ],
+      "type": "article",
+      "bib_key": "Francfort2020Quelques"
+    },
+    {
+      "title": "Recent Developments in the Archaeology of Long-Distance Connections Across the Ancient Indian Ocean",
+      "authors": [
+        "Shinu Anna Abraham"
+      ],
+      "year": 2023,
+      "doi": "10.1146/annurev-anthro-101819-110124",
+      "url": "https://doi.org/10.1146/annurev-anthro-101819-110124",
+      "journal": "Annual Review of Anthropology",
+      "cited_by": 10,
+      "pdf_urls": [
+        "https://www.annualreviews.org/doi/pdf/10.1146/annurev-anthro-101819-110124"
+      ],
+      "type": "review",
+      "bib_key": "Abraham2023Recent"
+    },
+    {
+      "title": "Lehi’s Trail: From the Valley of Lemuel to Nephi’s Harbor",
+      "authors": [
+        "Richard Wellington",
+        "George Potter"
+      ],
+      "year": 2006,
+      "doi": "10.5406/jbookmormstud.15.2.0026",
+      "url": "https://doi.org/10.5406/jbookmormstud.15.2.0026",
+      "journal": "Journal of Book of Mormon Studies",
+      "cited_by": 9,
+      "pdf_urls": [
+        "https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=1402&context=jbms"
+      ],
+      "type": "article",
+      "bib_key": "Wellington2006Lehi"
+    },
+    {
+      "title": "Greek, Latin, Sanskrit and Tamil: The Meaning of the Word Ἐρυθρὰν in Erythraean Sea",
+      "authors": [
+        "D Pugazhendhi"
+      ],
+      "year": 2022,
+      "doi": "10.30958/ajp.9-1-3",
+      "url": "https://doi.org/10.30958/ajp.9-1-3",
+      "journal": "Athens Journal of Philology",
+      "cited_by": 8,
+      "pdf_urls": [
+        "https://doi.org/10.30958/ajp.9-1-3"
+      ],
+      "type": "article",
+      "bib_key": "Pugazhendhi2022Greek"
+    },
+    {
+      "title": "The Maritime Silk Road: Global Connectivities, Regional Nodes, Localities",
+      "authors": [
+        "Anonymous"
+      ],
+      "year": 2022,
+      "doi": "10.1515/9789048552429",
+      "url": "https://doi.org/10.1515/9789048552429",
+      "journal": "Amsterdam University Press eBooks",
+      "cited_by": 8,
+      "pdf_urls": [
+        "https://www.degruyterbrill.com/document/doi/10.1515/9789048552429/pdf"
+      ],
+      "type": "book",
+      "bib_key": "Anonymous2022Maritime"
+    },
+    {
+      "title": "TRADE ROUTES OF EARLY TAMILAKAM - A STUDY OF THE ARCHAEOLOGICAL SOURCES",
+      "authors": [
+        "Vikas Kumar Verma"
+      ],
+      "year": 2022,
+      "doi": "10.47509/jhaa.2022.v02i01.07",
+      "url": "https://doi.org/10.47509/jhaa.2022.v02i01.07",
+      "journal": "JOURNAL OF HISTORY ART AND ARCHAEOLOGY",
+      "cited_by": 6,
+      "pdf_urls": [
+        "https://doi.org/10.47509/jhaa.2022.v02i01.07"
+      ],
+      "type": "article",
+      "bib_key": "Verma2022Trade",
+      "local_pdf": "Verma2022Trade.pdf"
+    },
+    {
+      "title": "Indian merchants abroad: Integrating the Indian ocean world during the early first millennium CE",
+      "authors": [
+        "Matthew Adam Cobb"
+      ],
+      "year": 2023,
+      "doi": "10.1017/s1740022823000153",
+      "url": "https://doi.org/10.1017/s1740022823000153",
+      "journal": "Journal of Global History",
+      "cited_by": 6,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/07C260E3C025C0203EA0E25A25242E69/S1740022823000153a.pdf/div-class-title-indian-merchants-abroad-integrating-the-indian-ocean-world-during-the-early-first-millennium-ce-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Cobb2023Indian"
+    },
+    {
+      "title": "EROS AT JUNNAR: RECONSIDERING A PIECE OF MEDITERRANEAN ART",
+      "authors": [
+        "Matthew Adam Cobb",
+        "Fiona Mitchell"
+      ],
+      "year": 2019,
+      "doi": "10.1017/s0017383519000044",
+      "url": "https://doi.org/10.1017/s0017383519000044",
+      "journal": "Greece and Rome",
+      "cited_by": 6,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5BDB5C96407C1BF0D99CD3CF3235BA6C/S0017383519000044a.pdf/div-class-title-eros-at-junnar-reconsidering-a-piece-of-mediterranean-art-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Cobb2019Eros"
+    },
+    {
+      "title": "13 Economic Development under the Greek Kingdoms of Central Asia to the Kushan Empire: Empire, Migration, and Monasteries",
+      "authors": [
+        "Lauren Morris"
+      ],
+      "year": 2021,
+      "doi": "10.1515/9783110607642-021",
+      "url": "https://doi.org/10.1515/9783110607642-021",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 6,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607642-021/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Morris2021Economic"
+    },
+    {
+      "title": "The Stone Bead Industry of Southern India",
+      "authors": [
+        "Peter Francis Jr."
+      ],
+      "year": 2000,
+      "doi": "10.7264/z3jrpe10",
+      "url": "https://doi.org/10.7264/z3jrpe10",
+      "journal": "Beads Journal of the Society of Bead Researchers",
+      "cited_by": 6,
+      "pdf_urls": [
+        "https://surface.syr.edu/beads/vol12/iss1/8"
+      ],
+      "type": "article",
+      "bib_key": "Jr2000Stone"
+    },
+    {
+      "title": "Behind gold for pepper: The players and the game of Indo-Mediterranean trade",
+      "authors": [
+        "Jeremy A. Simmons"
+      ],
+      "year": 2023,
+      "doi": "10.1017/s1740022823000165",
+      "url": "https://doi.org/10.1017/s1740022823000165",
+      "journal": "Journal of Global History",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5DB9F1396903019D9F0133C7AC0D2098/S1740022823000165a.pdf/div-class-title-behind-gold-for-pepper-the-players-and-the-game-of-indo-mediterranean-trade-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Simmons2023Behind"
+    },
+    {
+      "title": "9 Tools of Economic Activity from the Greek Kingdoms of Central Asia to the Kushan Empire",
+      "authors": [
+        "Lauren Morris"
+      ],
+      "year": 2021,
+      "doi": "10.1515/9783110607642-014",
+      "url": "https://doi.org/10.1515/9783110607642-014",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607642-014/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Morris2021Tools"
+    },
+    {
+      "title": "A morfogênese espacial da antiga Báctria: interações e paradigmas em uma paisagem fractal",
+      "authors": [
+        "Cibele Elisa Viegas Aldrovandi"
+      ],
+      "year": 2010,
+      "doi": "10.11606/issn.2448-1750.revmae.2010.89920",
+      "url": "https://doi.org/10.11606/issn.2448-1750.revmae.2010.89920",
+      "journal": "Revista do Museu de Arqueologia e Etnologia",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://www.revistas.usp.br/revmae/article/download/89920/92717"
+      ],
+      "type": "article",
+      "bib_key": "Aldrovandi2010Morfog",
+      "local_pdf": "Aldrovandi2010Morfog.pdf"
+    },
+    {
+      "title": "4 Economic Actors under the Greek Kingdoms of Central Asia to the Kushan Empire",
+      "authors": [
+        "Lauren Morris"
+      ],
+      "year": 2021,
+      "doi": "10.1515/9783110607642-007",
+      "url": "https://doi.org/10.1515/9783110607642-007",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607642-007/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Morris2021Economicb"
+    },
+    {
+      "title": "Frankincense and Myrrh of Ancient South Arabia",
+      "authors": [
+        "Hiroshi Ogino"
+      ],
+      "year": 1967,
+      "doi": "10.5356/orient1960.3.21",
+      "url": "https://doi.org/10.5356/orient1960.3.21",
+      "journal": "Orient",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://www.jstage.jst.go.jp/article/orient1960/3/0/3_0_21/_pdf"
+      ],
+      "type": "article",
+      "bib_key": "Ogino1967Frankincen",
+      "local_pdf": "Ogino1967Frankincen.pdf"
+    },
+    {
+      "title": "Entre mers—Outre-mer",
+      "authors": [
+        "Nikolas Jaspert",
+        "Sebastian Kolditz",
+        "Quack, Joachim Friedrich",
+        "von Lieven, Alexandra",
+        "Jördens, Andrea",
+        "Schulz, Raimund",
+        "Mauntel, Christoph",
+        "da Fonseca, Luís Adão",
+        "Dharampal-Frick, Gita",
+        "Chakravarti, Ranabir",
+        "Dartmann, Christoph",
+        "Iván Armenteros Martínez",
+        "König, Daniel G.",
+        "Richter, Susan"
+      ],
+      "year": 2018,
+      "doi": "10.17885/heiup.355.492",
+      "url": "https://doi.org/10.17885/heiup.355.492",
+      "journal": "Directory of Open access Books (OAPEN Foundation)",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://library.oapen.org/bitstream/20.500.12657/28346/1/355-68-82312-1-10-20180912.pdf",
+        "http://library.oapen.org/bitstream/20.500.12657/28346/1/355-68-82312-1-10-20180912.pdf",
+        "https://kops.uni-konstanz.de/server/api/core/bitstreams/de3a18b5-1eed-40d7-82d2-62bba0937067/content"
+      ],
+      "type": "article",
+      "bib_key": "Jaspert2018Entre"
+    },
+    {
+      "title": "Did Romans Have Direct Maritime Trade Contacts with Odisha on the Eastern Indian Littoral?",
+      "authors": [
+        "Sila Tripati",
+        "Rudra Prasad Behera"
+      ],
+      "year": 2019,
+      "doi": "10.18520/cs/v116/i8/1391-1397",
+      "url": "https://doi.org/10.18520/cs/v116/i8/1391-1397",
+      "journal": "Current Science",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://doi.org/10.18520/cs/v116/i8/1391-1397"
+      ],
+      "type": "article",
+      "bib_key": "Tripati2019Romans",
+      "local_pdf": "Tripati2019Romans.pdf"
+    },
+    {
+      "title": "Numismatics of ‘the Other’",
+      "authors": [
+        "Shailendra Bhandare"
+      ],
+      "year": 2017,
+      "doi": "10.4324/9781351252768-4",
+      "url": "https://doi.org/10.4324/9781351252768-4",
+      "journal": "Routledge eBooks",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://ora.ox.ac.uk/objects/uuid:726021e4-585e-496f-80ad-d3ca15a32d96/files/m70e555249796262305864c88c5bc63d5"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Bhandare2017Numismatic",
+      "local_pdf": "Bhandare2017Numismatic.pdf"
+    },
+    {
+      "title": "4 Archaeological Evidence of Shipping and Shipbuilding Along The Maritime Silk Road",
+      "authors": [
+        "Jun Kimura"
+      ],
+      "year": 2022,
+      "doi": "10.1515/9789048552429-006",
+      "url": "https://doi.org/10.1515/9789048552429-006",
+      "journal": "Amsterdam University Press eBooks",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9789048552429-006/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Kimura2022Archaeolog"
+    },
+    {
+      "title": "2. Buddhism in the West? Buddhist Indian Sailors on Socotra (Yemen) and the Role of Trade Contacts in the Spread of Buddhism",
+      "authors": [
+        "Ingo Strauch"
+      ],
+      "year": 2019,
+      "doi": "10.1515/9783110413083-002",
+      "url": "https://doi.org/10.1515/9783110413083-002",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110413083-002/pdf",
+        "https://iris.unil.ch/bitstreams/608e6b75-ff0e-4a25-80db-ce979f696711/download"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Strauch2019Buddhism"
+    },
+    {
+      "title": "Ritual Deposits and Foundation of Cities in Indo-Greek Gandhāra",
+      "authors": [
+        "Elisa Iori"
+      ],
+      "year": 2021,
+      "doi": "10.1515/urbrel.17262513",
+      "url": "https://doi.org/10.1515/urbrel.17262513",
+      "journal": "Scholarly Repository",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://doi.org/10.1515/urbrel.17262513"
+      ],
+      "type": "dataset",
+      "bib_key": "Iori2021Ritual"
+    },
+    {
+      "title": "Barikot Beads and Gandharan Art Ornaments: A Critical Study of Adornment Practices during the Kushana Period of Pakistan",
+      "authors": [
+        "Mubariz Ahmed Rabbani"
+      ],
+      "year": 2025,
+      "doi": "10.7264/9e3pe489",
+      "url": "https://doi.org/10.7264/9e3pe489",
+      "journal": "Beads Journal of the Society of Bead Researchers",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://journals.uoregon.edu/beads/article/download/6389/8145"
+      ],
+      "type": "article",
+      "bib_key": "Rabbani2025Barikot",
+      "local_pdf": "Rabbani2025Barikot.pdf"
+    },
+    {
+      "title": "Sailing the Indian Ocean in Ancient Times",
+      "authors": [
+        "Jean-Marie Kowalski"
+      ],
+      "year": 2019,
+      "doi": "10.4000/angles.800",
+      "url": "https://doi.org/10.4000/angles.800",
+      "journal": "Angles",
+      "cited_by": 2,
+      "pdf_urls": [
+        "http://journals.openedition.org/angles/pdf/800"
+      ],
+      "type": "article",
+      "bib_key": "Kowalski2019Sailing"
+    }
+  ]
+}

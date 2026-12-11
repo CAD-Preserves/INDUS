@@ -1,0 +1,20 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_by": "coordinator",
+  "figures": [
+    {
+      "file": "fig1_nanda_empire_spatial.png",
+      "notes": "Optically verified Lambert Azimuthal Equal-Area spatial map across n=7.558 enriched settlements with crisp vector submasks, non-overlapping in-bounds callouts (Patna (212.764), Ujjain (62.087), Varanasi (60.125)), and clean below-spine legend.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    },
+    {
+      "file": "fig2_nanda_empire_demography.png",
+      "notes": "Optically verified 2-panel demographic trajectory and Zipf rank-size hierarchy across n=7.558 settlements (alpha=0,85, R^2=0,96) with human log ticks and zero legend occlusion.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    }
+  ]
+}

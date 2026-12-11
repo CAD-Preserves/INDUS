@@ -1,0 +1,565 @@
+{
+  "chapter": "sri_lanka_and_maldives_until_british_rule",
+  "pdf_count": 17,
+  "bib_count": 35,
+  "refs": [
+    {
+      "title": "Ethnic Conflict and Reconciliation in Sri Lanka",
+      "authors": [
+        "Chelvadurai Manogaran"
+      ],
+      "year": 1987,
+      "doi": "10.1515/9780824844981",
+      "url": "https://doi.org/10.1515/9780824844981",
+      "journal": "University of Hawaii Press eBooks",
+      "cited_by": 138,
+      "pdf_urls": [
+        "https://scholarspace.manoa.hawaii.edu/bitstreams/4f3811e7-1962-495d-bad0-12f31e6754d9/download"
+      ],
+      "type": "book",
+      "bib_key": "Manogaran1987Ethnic"
+    },
+    {
+      "title": "Current status of Asian Elephants in Sri Lanka",
+      "authors": [
+        "Prithiviraj Fernando",
+        "J. Jayewardene",
+        "Tharaka Prasad",
+        "W. Hendavitharana",
+        "Jennifer Pastorini"
+      ],
+      "year": 2011,
+      "doi": "10.5167/uzh-59037",
+      "url": "https://doi.org/10.5167/uzh-59037",
+      "journal": "Zurich Open Repository and Archive (University of Zurich)",
+      "cited_by": 98,
+      "pdf_urls": [
+        "https://www.zora.uzh.ch/handle/20.500.14742/69687"
+      ],
+      "type": "article",
+      "bib_key": "Fernando2011Current"
+    },
+    {
+      "title": "Ancient Water Management and Governance in the Dry Zone of Sri Lanka Until Abandonment, and the Influence of Colonial Politics during Reclamation",
+      "authors": [
+        "Nuwan Abeywardana",
+        "Wiebke Bebermeier",
+        "Brigitta Schütt"
+      ],
+      "year": 2018,
+      "doi": "10.3390/w10121746",
+      "url": "https://doi.org/10.3390/w10121746",
+      "journal": "Water",
+      "cited_by": 44,
+      "pdf_urls": [
+        "https://www.mdpi.com/2073-4441/10/12/1746/pdf?version=1545356479"
+      ],
+      "type": "article",
+      "bib_key": "Abeywardana2018Ancient"
+    },
+    {
+      "title": "A Long-Term Archaeological Reappraisal of Low-Density Urbanism: Implications for Contemporary Cities",
+      "authors": [
+        "Scott Hawken",
+        "Roland J. Fletcher"
+      ],
+      "year": 2021,
+      "doi": "10.1484/j.jua.5.123674",
+      "url": "https://doi.org/10.1484/j.jua.5.123674",
+      "journal": "Journal of Urban Archaeology",
+      "cited_by": 36,
+      "pdf_urls": [
+        "https://www.brepolsonline.net/doi/epdf/10.1484/J.JUA.5.123674"
+      ],
+      "type": "article",
+      "bib_key": "Hawken2021Long"
+    },
+    {
+      "title": "Eco-engineering for Water: From Soft to Hard and Back",
+      "authors": [
+        "Kelly Shannon"
+      ],
+      "year": 2012,
+      "doi": "10.1007/978-94-007-5341-9_8",
+      "url": "https://doi.org/10.1007/978-94-007-5341-9_8",
+      "journal": "Future city",
+      "cited_by": 36,
+      "pdf_urls": [
+        "https://lirias.kuleuven.be/retrieve/13e6cba5-ff59-45ab-916b-ad0c8774e73a"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Shannon2012Engineerin"
+    },
+    {
+      "title": "Historical water resources in South Asia: the hydrological background",
+      "authors": [
+        "John V. Sutcliffe",
+        "Julia Shaw",
+        "Emma Brown"
+      ],
+      "year": 2011,
+      "doi": "10.1080/02626667.2011.587425",
+      "url": "https://doi.org/10.1080/02626667.2011.587425",
+      "journal": "Hydrological Sciences Journal",
+      "cited_by": 20,
+      "pdf_urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/02626667.2011.587425?needAccess=true&role=button",
+        "https://eprints.hrwallingford.com/819/1/HRPP478-Historical_water_resources_in_South_Asia.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Sutcliffe2011Historical",
+      "local_pdf": "Sutcliffe2011Historical.pdf"
+    },
+    {
+      "title": "Human-elephant conflict in the Sri Lankan dry zone: investigating social and geographical drivers through field-based methods",
+      "authors": [
+        "Sören Köpke",
+        "Sisira Saddhamangala Withanachchi",
+        "Ruwan Pathiranage",
+        "Chandana Rohana Withanachchi",
+        "Deepika U. Gamage",
+        "Thushantha S. Nissanka",
+        "Chinthana C. Warapitiya",
+        "Banu M. Nissanka",
+        "Nirangani N. Ranasinghe",
+        "Chathurika D. Senarathna",
+        "Hansani R. Dissanayake",
+        "E. N. C. Perera",
+        "Christian Schleyer",
+        "Andreas Thiel"
+      ],
+      "year": 2023,
+      "doi": "10.1007/s10708-023-10913-7",
+      "url": "https://doi.org/10.1007/s10708-023-10913-7",
+      "journal": "GeoJournal",
+      "cited_by": 19,
+      "pdf_urls": [
+        "https://link.springer.com/content/pdf/10.1007/s10708-023-10913-7.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Kopke2023Human",
+      "local_pdf": "Kopke2023Human.pdf"
+    },
+    {
+      "title": "Evolution of the dry zone water harvesting and management systems in Sri Lanka during the Anuradhapura Kingdom; a study based on ancient chronicles and lithic inscriptions",
+      "authors": [
+        "Nuwan Abeywardana",
+        "H.M.T.G.A. Pitawala",
+        "Brigitta Schütt",
+        "Wiebke Bebermeier"
+      ],
+      "year": 2019,
+      "doi": "10.1007/s12685-019-00230-7",
+      "url": "https://doi.org/10.1007/s12685-019-00230-7",
+      "journal": "Water History",
+      "cited_by": 18,
+      "pdf_urls": [
+        "https://link.springer.com/content/pdf/10.1007/s12685-019-00230-7.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Abeywardana2019Evolution",
+      "local_pdf": "Abeywardana2019Evolution.pdf"
+    },
+    {
+      "title": "Domestication of water: Management of water resources in the dry zone of Sri Lanka as living cultural heritage",
+      "authors": [
+        "Wiebke Bebermeier",
+        "Nuwan Abeywardana",
+        "Maija Susarina",
+        "Brigitta Schütt"
+      ],
+      "year": 2023,
+      "doi": "10.1002/wat2.1642",
+      "url": "https://doi.org/10.1002/wat2.1642",
+      "journal": "Wiley Interdisciplinary Reviews Water",
+      "cited_by": 17,
+      "pdf_urls": [
+        "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wat2.1642",
+        "https://refubium.fu-berlin.de/bitstream/fub188/38179/2/WIREs%20Water%20-%202023%20-%20Bebermeier.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Bebermeier2023Domesticat"
+    },
+    {
+      "title": "Traditional Water Governance Practices for Flood Mitigation in Ancient Sri Lanka",
+      "authors": [
+        "Vindya Hewawasam",
+        "Kenichi Matsui"
+      ],
+      "year": 2022,
+      "doi": "10.3390/cli10050069",
+      "url": "https://doi.org/10.3390/cli10050069",
+      "journal": "Climate",
+      "cited_by": 15,
+      "pdf_urls": [
+        "https://www.mdpi.com/2225-1154/10/5/69/pdf?version=1652922629"
+      ],
+      "type": "article",
+      "bib_key": "Hewawasam2022Traditiona"
+    },
+    {
+      "title": "The lure of land: Peasant politics, frontier colonization and the cunning state in Sri Lanka",
+      "authors": [
+        "Thiruni Kelegama",
+        "Benedikt Korf"
+      ],
+      "year": 2023,
+      "doi": "10.1017/s0026749x22000506",
+      "url": "https://doi.org/10.1017/s0026749x22000506",
+      "journal": "Modern Asian Studies",
+      "cited_by": 8,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/16906A5ABDD53B95ADC6595F9E90591E/S0026749X22000506a.pdf/div-class-title-the-lure-of-land-peasant-politics-frontier-colonization-and-the-cunning-state-in-sri-lanka-div.pdf",
+        "https://ora.ox.ac.uk/objects/uuid:31ea4b10-259a-4937-b503-85bb681aa65a/files/rzs25x921t"
+      ],
+      "type": "article",
+      "bib_key": "Kelegama2023Lure",
+      "local_pdf": "Kelegama2023Lure.pdf"
+    },
+    {
+      "title": "Religion, Power, and National Identity: The Dual Role of Islam in the History and Modernization of the Maldives",
+      "authors": [
+        "Jiayu Cui",
+        "Tao Li"
+      ],
+      "year": 2025,
+      "doi": "10.3390/rel16020201",
+      "url": "https://doi.org/10.3390/rel16020201",
+      "journal": "Religions",
+      "cited_by": 8,
+      "pdf_urls": [
+        "https://www.mdpi.com/2077-1444/16/2/201/pdf?version=1739000605"
+      ],
+      "type": "article",
+      "bib_key": "Cui2025Religion"
+    },
+    {
+      "title": "Sri Lanka and the Indian Ocean contacts: internal networks and external connections",
+      "authors": [
+        "Wijerathne Bohingamuwa"
+      ],
+      "year": 2017,
+      "doi": "10.5287/ora-1z1zvpej0",
+      "url": "https://doi.org/10.5287/ora-1z1zvpej0",
+      "journal": "Oxford University Research Archive (ORA) (University of Oxford)",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://ora.ox.ac.uk/objects/uuid:0a4d5520-7bcb-458a-8935-83a131cedb95/files/mc96353587f957d92dee057b7a5e59697"
+      ],
+      "type": "dissertation",
+      "bib_key": "Bohingamuwa2017Lanka",
+      "local_pdf": "Bohingamuwa2017Lanka.pdf"
+    },
+    {
+      "title": "The Maldives Heritage Survey",
+      "authors": [
+        "R. Michael Feener",
+        "Patrick Daly",
+        "Michael David Frachetti",
+        "Ibrahim Mujah",
+        "Maida Irawani",
+        "Jovial Pally Taran",
+        "Ahmad Zaki",
+        "Fathimath Maasa",
+        "Mohamed Shamran",
+        "Multia Zahara",
+        "Mariyam Isha Azees",
+        "Krisztina Baranyai",
+        "Paula Levick",
+        "Hala Bakheit",
+        "Jessica Rahardjo",
+        "Gabriel Clark"
+      ],
+      "year": 2021,
+      "doi": "10.15184/aqy.2021.45",
+      "url": "https://doi.org/10.15184/aqy.2021.45",
+      "journal": "Antiquity",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/15F61521DF052F7FEA4CA8AEEEA554FC/S0003598X21000454a.pdf/div-class-title-the-maldives-heritage-survey-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Feener2021Maldives"
+    },
+    {
+      "title": "A Novel Framework for Reimagining Agricultural Heritage Tourism: Ancient Irrigation Systems in South Asia",
+      "authors": [
+        "Daminda Sumanapala",
+        "Isabelle D. Wolf"
+      ],
+      "year": 2026,
+      "doi": "10.3390/land15040678",
+      "url": "https://doi.org/10.3390/land15040678",
+      "journal": "Land",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://openresearch-repository.anu.edu.au/bitstreams/c7e2553e-720c-460f-bb3a-3ba653aa6798/download",
+        "https://doi.org/10.3390/land15040678"
+      ],
+      "type": "article",
+      "bib_key": "Sumanapala2026Novel",
+      "local_pdf": "Sumanapala2026Novel.pdf"
+    },
+    {
+      "title": "The tank systems in the dry zone Sri Lanka: evolution, management and traditional knowledge",
+      "authors": [
+        "Nuwan Abhayawardana"
+      ],
+      "year": 2019,
+      "doi": "10.17169/refubium-25766",
+      "url": "https://doi.org/10.17169/refubium-25766",
+      "journal": "Scholarly Repository",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://refubium.fu-berlin.de/handle/fub188/26008"
+      ],
+      "type": "dissertation",
+      "bib_key": "Abhayawardana2019Tank"
+    },
+    {
+      "title": "Megalithic Cemeteries and Land Use in the Yān Oya River Basin of Sri Lanka",
+      "authors": [
+        "Ranjith Bandara Dissanayake"
+      ],
+      "year": 2022,
+      "doi": "10.29173/anlk655",
+      "url": "https://doi.org/10.29173/anlk655",
+      "journal": "Ancient Lanka",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://mrujs.mtroyal.ca/index.php/anlk/article/download/655/466"
+      ],
+      "type": "article",
+      "bib_key": "Dissanayake2022Megalithic",
+      "local_pdf": "Dissanayake2022Megalithic.pdf"
+    },
+    {
+      "title": "An Analysis of World Heritage Sites in Sri Lanka (The Religion, Politics, and Culture of South Asia / 特集：南アジアの宗教・政治・文化 )",
+      "authors": [
+        "Jahnvi Dameron-Nandan"
+      ],
+      "year": 2003,
+      "doi": "10.69341/2005222",
+      "url": "https://doi.org/10.69341/2005222",
+      "journal": "Institutional Repositories DataBase (IRDB)",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://sophia.repo.nii.ac.jp/record/2005222/files/200000079942_000123000_117.pdf"
+      ],
+      "type": "article",
+      "bib_key": "DameronNandan2003World",
+      "local_pdf": "DameronNandan2003World.pdf"
+    },
+    {
+      "title": "From village to state, and back again: cycles of de-urbanization and adaptation in Early Historic and Medieval Sri Lanka",
+      "authors": [
+        "Robin A. E. Coningham",
+        "Christopher Davis",
+        "Prishanta Gunawardhana",
+        "Mark Manuel"
+      ],
+      "year": 2025,
+      "doi": "10.1080/00438243.2026.2664414",
+      "url": "https://doi.org/10.1080/00438243.2026.2664414",
+      "journal": "World Archaeology",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://durham-repository.worktribe.com/preview/5424162/5275385VoR.pdf",
+        "https://durham-repository.worktribe.com/file/5275385/1/Published%20Journal%20Article%20%28Advance%20Online%20Version%29",
+        "https://doi.org/10.1080/00438243.2026.2664414"
+      ],
+      "type": "article",
+      "bib_key": "Coningham2025Village"
+    },
+    {
+      "title": "Written Artefacts from the Maldives: 1,500 Years of Mixing Languages and Scripts",
+      "authors": [
+        "Jost Gippert"
+      ],
+      "year": 2024,
+      "doi": "10.1515/9783111380544-002",
+      "url": "https://doi.org/10.1515/9783111380544-002",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783111380544-002/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Gippert2024Written"
+    },
+    {
+      "title": "An Archaeological Study on the Naga Symbol Associated With Tanks in the Historical Period of Sri Lanka",
+      "authors": [
+        "Uduwila Uparathana"
+      ],
+      "year": 2026,
+      "doi": "10.47772/ijriss.2026.10100085",
+      "url": "https://doi.org/10.47772/ijriss.2026.10100085",
+      "journal": "International Journal of Research and Innovation in Social Science",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss1-pg1075-1081-202601_pdf.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Uparathana2026Archaeolog"
+    },
+    {
+      "title": "Hydraulic Function and Energy Dissipation of the Ancient Sri Lankan Bisokotuwa: A Computational Fluid Dynamics Study",
+      "authors": [
+        "A.W.G Muditha",
+        "G. B. Sakura",
+        "G.  M. P. C. Jayawardana"
+      ],
+      "year": 2026,
+      "doi": "10.2139/ssrn.7518772",
+      "url": "https://doi.org/10.2139/ssrn.7518772",
+      "journal": "SSRN Electronic Journal",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://papers.ssrn.com/sol3/Delivery.cfm/0bd64cb0-2d2d-4e5a-9366-0e9f7ebd2f66-MECA.pdf?abstractid=7518772&mirid=1"
+      ],
+      "type": "preprint",
+      "bib_key": "Muditha2026Hydraulic"
+    },
+    {
+      "title": "Multi-Proxy reconstruction of South Asian Monsoon variability in Sri Lanka",
+      "authors": [
+        "Henadheera Arachchige"
+      ],
+      "year": 2021,
+      "doi": "10.22032/dbt.49414",
+      "url": "https://doi.org/10.22032/dbt.49414",
+      "journal": "Common Library Network (Der Gemeinsame Bibliotheksverbund)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.22032/dbt.49414"
+      ],
+      "type": "dissertation",
+      "bib_key": "Arachchige2021Multi"
+    },
+    {
+      "title": "Pastoral care of refugees according to the teaching of the Catholic Church with particular reference to the Sri Lankan Tamil refugees in Tamil Nadu, India",
+      "authors": [
+        "David Kumar Anthony"
+      ],
+      "year": 2010,
+      "doi": "10.20381/ruor-13271",
+      "url": "https://doi.org/10.20381/ruor-13271",
+      "journal": "uO Research (University of Ottawa)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.20381/ruor-13271"
+      ],
+      "type": "dissertation",
+      "bib_key": "Anthony2010Pastoral"
+    },
+    {
+      "title": "スリランカにおけるコミュニティの回復力の強化から洪水による損失・損害を最小限にする研究",
+      "authors": [
+        "Vindya Hewawasam"
+      ],
+      "year": 2022,
+      "doi": "10.15068/0002005379",
+      "url": "https://doi.org/10.15068/0002005379",
+      "journal": "Institutional Repositories DataBase (IRDB)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://tsukuba.repo.nii.ac.jp/record/2005379/files/DA010315.pdf"
+      ],
+      "type": "dissertation",
+      "bib_key": "Hewawasam2022",
+      "local_pdf": "Hewawasam2022.pdf"
+    },
+    {
+      "title": "Chinese Ceramic Exchange in the Maldives and the Indian Ocean, AD 900-1900",
+      "authors": [
+        "Ran Zhang"
+      ],
+      "year": 2023,
+      "doi": "10.2307/jj.5329289.14",
+      "url": "https://doi.org/10.2307/jj.5329289.14",
+      "journal": "Archaeopress Publishing Ltd eBooks",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://durham-repository.worktribe.com/preview/1649096/37291.pdf",
+        "https://durham-repository.worktribe.com/file/1649071/1/Accepted%20Book%20Chapter",
+        "https://doi.org/10.32028/9781803274041"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Zhang2023Chinese"
+    },
+    {
+      "title": "The spatial narrative of Island Cultural Landscapes: A Case of Lakshadweep Group of Islands, India",
+      "authors": [
+        "Safiya MD",
+        "Ram Sateesh Pasupuleti"
+      ],
+      "year": 2023,
+      "doi": "10.38027/iccaua2023en0263",
+      "url": "https://doi.org/10.38027/iccaua2023en0263",
+      "journal": "Proceedings of the international conference of contemporary affairs in architecture and urbanism-ICCAUA.",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://journal.iccaua.com/jiccaua/article/download/173/171"
+      ],
+      "type": "conference-paper",
+      "bib_key": "MD2023Spatial"
+    },
+    {
+      "bib_key": "Green2025Indian",
+      "title": "Indian Ocean History for the Age of Non-Alignment: The ‘Moorish Connection’ of North Africa and Sri Lanka",
+      "doi": "10.26443/jiows.v8i2.184",
+      "local_pdf": "Green2025Indian.pdf",
+      "year": 2025
+    },
+    {
+      "bib_key": "Clark2008Islands",
+      "title": "Islands of Inquiry: Colonisation, seafaring and the archaeology of maritime landscapes",
+      "doi": "10.22459/ta29.06.2008",
+      "local_pdf": "Clark2008Islands.pdf",
+      "year": 2008
+    },
+    {
+      "bib_key": "Laksiri2026Lankan",
+      "title": "Sri Lankan ethnic cuisine on YouTube: a computational netnographic study of food-neophobic and food-neophilic audience reactions and the digital transmission of culinary heritage",
+      "doi": "10.1186/s42779-026-00333-6",
+      "local_pdf": "Laksiri2026Lankan.pdf",
+      "year": 2026
+    },
+    {
+      "bib_key": "Zahir2018Reformist",
+      "title": "Reformist Islam and the rise of a political third model in the Maldives: Elite discourses and societal viewpoints",
+      "doi": "10.26182/5c359002c904f",
+      "local_pdf": "Zahir2018Reformist.pdf",
+      "year": 2018
+    },
+    {
+      "bib_key": "Blackwell1996Incorporat",
+      "title": "Incorporating Asia in the General Education Curriculum",
+      "doi": "10.65959/eaa.43",
+      "local_pdf": "Blackwell1996Incorporat.pdf",
+      "year": 1996
+    },
+    {
+      "bib_key": "Eager2014Using",
+      "title": "Using commensals as proxies for historical inference in the Indian ocean: genetic and zooarchaeological perspectives",
+      "doi": "10.5287/ora-daj5eogzd",
+      "local_pdf": "Eager2014Using.pdf",
+      "year": 2014
+    },
+    {
+      "bib_key": "Rakesh2020What",
+      "title": "WHAT WAS INDIA IN THE SEVENTEENTH CENTURY: A STUDY OF MEDIEVAL HISTORIOGRAPHY",
+      "doi": "10.53555/jcr.v7:i1.13126",
+      "local_pdf": "Rakesh2020What.pdf",
+      "year": 2020
+    },
+    {
+      "bib_key": "Stosic2023Geopolitic",
+      "title": "Geopolitical Dimension of the Old and the Modern Silk Road",
+      "doi": "10.58648/inciss.1261184",
+      "local_pdf": "Stosic2023Geopolitic.pdf",
+      "year": 2023
+    }
+  ]
+}

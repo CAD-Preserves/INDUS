@@ -1,0 +1,231 @@
+{
+  // Operation Viscount Protocol 8.0_harbinger_vlm — Project INDUS Curated 3-Tier Sub-Administrative Plate Manifest
+  // Strict Precedence: Tier 1 (hgis_vector) -> Tier 2 (svg_vector) -> Tier 3 (raster_traced, last resort only)
+  // Regional Scope: South Asia (IND, PAK, BGD, NPL, BTN, LKA, MDV; excludes AFG owned by SARAY; allows NWFP 1901+)
+  schema_version: "8.0_harbinger_vlm",
+  version: "1.0",
+  region: "INDUS",
+  tier_precedence_policy: "hgis_vector -> svg_vector -> raster_traced (Harbinger v3.2 last resort)",
+  plates: [
+    // =========================================================================
+    // TIER 1: Primary Academic HGIS & OpenHistoricalMap Vector Sources
+    // =========================================================================
+    {
+      plate_id: "ohm_indus_admin_vectors",
+      acquisition_tier: "hgis_vector",
+      era: "1760..2026",
+      years_covered: "1760..2026 (British India Provinces incl. NWFP 1901+, Princely States, Portuguese India, Ceylon Provinces 1833+)",
+      title: "OpenHistoricalMap South Asia Multi-Era Administrative Vector Archive (293 Polygonised Admin-3/4/6 Relations)",
+      source_file: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/ohm_cache/ohm_indus_polygons.geojson",
+      tier_justification: "Tier 1 OpenHistoricalMap vector archive for South Asia covering Punjab Province (1849-1947), North-West Frontier Province (1901-1955), Bengal Presidency (1912-1947), Assam Province (1912-1950), Bihar and Orissa (1912-1936), Bihar & Orissa (1936-1947), Central Provinces & Berar (1861-1950), Madras Presidency/Province (1799-1947), Sind (1936-1948), Baluchistan Province (1876-1955), Ajmer-Merwara, Coorg, major Princely States (Hyderabad, Jammu & Kashmir, Baroda, Gwalior, Travancore, Kutch, Rajputana Agency, Bahawalpur, Khairpur, Kalat, Manipur, Tripura, Sikkim), Portuguese enclaves, and Ceylon 1833+ provinces."
+    },
+    {
+      plate_id: "south_asia_modern_census_hgis",
+      acquisition_tier: "hgis_vector",
+      era: "1950..2026",
+      years_covered: "1950..2026 (India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives)",
+      title: "DataMeet India 2001/2011 Census District Shapefiles, Harvard Dataverse Lineage Dissolution (1951-2000), and geoBoundaries South Asia ADM1/ADM2",
+      source_file: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/dm_2011_Dist.shp",
+      tier_justification: "Tier 1 official census and academic HGIS vectors (DataMeet dm_2001_Dist.shp & dm_2011_Dist.shp dissolved historically via Harvard Dataverse India State Story dv_dist_prolif_1951_2024.xlsx across 1951-2000; geoBoundaries PAK/BGD/LKA/NPL/BTN/MDV ADM1/ADM2) paired with official decennial censuses of India (1871-2011 + NCP projections), Pakistan (1951-2023), Bangladesh (1951-2022), Sri Lanka (1871-2024), Nepal (1911-2021), Bhutan (2005-2017), and Maldives."
+    },
+    {
+      plate_id: "atlas_defacto_outer_fallback",
+      acquisition_tier: "hgis_vector",
+      era: "-600..1940",
+      years_covered: "-600..1940 (strictly z=1 outer polity fallback only; zero atlas_dejure)",
+      title: "SVEA atlas_defacto South Asia Outer Polity Fallback Pool (z=1 Only)",
+      source_file: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/parsed/atlas_sa_cache.pkl",
+      tier_justification: "Tier 1 outer polity fallback strictly restricted to z=1 beneath Tier 1 OHM, Tier 2 Wikimedia SVG, and Tier 3 Harbinger v3.2 sub-administrative plates, with atlas_dejure completely purged to eliminate all 39 legacy dual-atlas overlays and 1800-1820 umbrella Princely States duplication."
+    },
+
+    // =========================================================================
+    // TIER 2: Authoritative Historical Wikimedia SVGs (svg_vector_extractor.py)
+    // =========================================================================
+    {
+      plate_id: "kanauj_triangle_800_svg",
+      acquisition_tier: "svg_vector",
+      year: 800,
+      era: "800..900",
+      years_covered: [800, 900],
+      title: "Tripartite Struggle / Kannauj Triangle c. 750-900 (Gurjara-Pratihara, Pala, and Rashtrakuta Empires)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Indian_Kanauj_triangle_map.svg",
+      svg_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/kanauj_triangle_800_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/kanauj_triangle_800_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_kanauj_triangle_800_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG with explicit vector polygons (group 'extent') delineating the Gurjara-Pratihara, Pala, and Rashtrakuta imperial realms of the 8th-9th century Tripartite Struggle across northern, eastern, and Deccan South Asia."
+    },
+    {
+      plate_id: "chola_mandalams_11c_svg",
+      acquisition_tier: "svg_vector",
+      year: 1100,
+      era: "1000..1200",
+      years_covered: [1000, 1100, 1200],
+      title: "Chola Imperial Mandalams & Chera Chieftaincies c. 11th Century (Chola-mandalam, Jayangondachola-mandalam, Rajaraja-pandi-mandalam, Mummudichola-mandalam, Gangapadi, Nulambapadi, Tadigaipadi, Kongu, Marayapadi)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Chera_kingdom,_chieftaincies,_and_Chola_mandalams_c._11th_century_(zoom).svg",
+      svg_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/chola_mandalams_11c_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/chola_mandalams_11c_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_chola_mandalams_11c_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG (3000x2650) with dedicated Inkscape 'Mandalam borders', 'Mandalam colours', 'Chiefdom borders', and 'Chiefdom colours' vector layers depicting all imperial Chola mandalams and medieval Kerala chieftaincies across Tamilakam, Karnataka, and northern Sri Lanka."
+    },
+    {
+      plate_id: "india_1525_joppen_svg",
+      acquisition_tier: "svg_vector",
+      year: 1500,
+      era: "1500",
+      years_covered: [1500],
+      title: "South Asia c. 1500-1525 (Lodi Delhi Sultanate, 5 Deccan Taraf Successor Sultanates, Vijayanagara Empire, Gajapati Orissa, Bengal, Gujarat, Malwa, Khandesh, Rajputana, Gondwana, Sind, Multan, Kashmir, Ceylon)",
+      source_url: "https://commons.wikimedia.org/wiki/File:India_in_1525_Joppen-es.svg",
+      svg_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/india_1525_joppen_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/india_1525_joppen_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_india_1525_joppen_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG based on Charles Joppen's Historical Atlas of India with 16 explicit filled vector territory polygons in layer 'territorios' mapping all five Deccan taraf successor sultanates (Ahmadnagar, Berar, Bidar, Bijapur, Golconda), Vijayanagara, Lodi Delhi, Bengal, Orissa, Gujarat, Malwa, Khandesh, Rajputana, Gondwana, Sind, Multan, Kashmir, and Ceylon."
+    },
+    {
+      plate_id: "india_1605_mughal_subahs_svg",
+      acquisition_tier: "svg_vector",
+      year: 1600,
+      era: "1600..1730",
+      years_covered: [1600, 1700, 1710, 1720, 1730],
+      title: "South Asia in 1605 (Mughal Empire Outer Extent + Independent Deccan Sultanates: Ahmadnagar, Bidar, Bijapur, Golconda + Vijayanagara Chandragiri, Nayakas/Poligars, Portuguese Goa)",
+      source_url: "https://commons.wikimedia.org/wiki/File:India_in_1605-es.svg",
+      svg_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/india_1605_mughal_subahs_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/india_1605_mughal_subahs_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_india_1605_mughal_subahs_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG with explicit 'territorios' vector polygons depicting the 1605 Mughal outer boundary plus independent Deccan sultanates (Ahmadnagar, Bidar, Bijapur, Golconda), Vijayanagara (Chandragiri), Nayakas/Poligars, and Portuguese Goa; internal 15-22 Mughal Subah divisions are traced from Tier 3 Schwartzberg Plate 082a (schwartzberg_082a_mughal_1605, all 16 Ain-i-Akbari Subahs with explicit drawn Subah borders) and Schwartzberg Plate 083c (schwartzberg_083c_mughal_1707, Aurangzeb Deccan Subahs 1686-1707) and composited inside the 1605/1700 Mughal extent during pipeline build."
+    },
+    {
+      plate_id: "india_1760_maratha_svg",
+      acquisition_tier: "svg_vector",
+      year: 1760,
+      era: "1740..1770",
+      years_covered: [1740, 1750, 1760, 1770],
+      title: "South Asia in 1760 (Maratha Confederacy, Awadh, Bengal-Bihar-Orissa, Rajputana, Lahore, Multan, Sind, Hyderabad, Mysore, Carnatic, Travancore, Cochin, Ceylon)",
+      source_url: "https://commons.wikimedia.org/wiki/File:India_1760-es.svg",
+      svg_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/india_1760_maratha_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/india_1760_maratha_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_india_1760_maratha_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG with 43 clean vector paths in layer 'territorios' depicting post-Mughal regional successor polities (Awadh, Bengal/Bihar/Orissa, Rajputana, Lahore, Multan, Sind, Hyderabad, Mysore, Carnatic, Travancore, Cochin, Maratha Confederacy, Ceylon) for 1740-1770."
+    },
+    {
+      plate_id: "india_1805_joppen_svg",
+      acquisition_tier: "svg_vector",
+      year: 1800,
+      era: "1780..1820",
+      years_covered: [1780, 1790, 1800, 1810, 1820],
+      title: "South Asia in 1805 after Charles Joppen (EIC Presidencies, Maratha Confederacy, Sikh Empire, Bahawalpur, Sind, Rajputana, Awadh, Nepal, Hyderabad, Mysore, Travancore, Ceylon)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Joppen1907India1805a-21-es.svg",
+      svg_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/india_1805_joppen_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/india_1805_joppen_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_india_1805_joppen_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG after Joppen (1907) with 40 clean vector paths in layers 'territorios' and 'territorios2' replacing the flawed 1800-1820 atlas_dejure umbrella 'Princely States' blob with distinct historical polities and EIC presidencies."
+    },
+
+    // =========================================================================
+    // TIER 3: Harbinger v3.2 Raster-Traced Historical Atlas Plates (Last Resort)
+    // =========================================================================
+    {
+      plate_id: "maurya_250bce_joppen",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: -300,
+      era: "-300..-200",
+      years_covered: [-300, -200],
+      title: "Mauryan Empire c. 250 BCE (Joppen / Justus Perthes Gotha: Uttarapatha / Ceded by Seleucus, Kashmir, Mauryan Heartland, Kalinga, Andhra, Chola, Chera, Pandya, Satiyaputra)",
+      source_url: "https://commons.wikimedia.org/wiki/File:India_250_BC.jpg",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/maurya_250bce_joppen.jpg",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_maurya_250bce_joppen.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (0 Mauryan administrative relations) and Tier 2 Wikimedia SVGs (Mauryas map.svg has a single monolithic blue empire path145826 and ImperioDeChandragupta*.svg lack internal divisions); Harbinger v3.2 tracing required on the graticuled Joppen / Justus Perthes 250 BCE plate."
+    },
+    {
+      plate_id: "joppen_350ce_gupta",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 400,
+      era: "400..500",
+      years_covered: [400, 500],
+      title: "Gupta-Vakataka India c. 350-500 CE (Joppen / Justus Perthes Gotha: Gupta Core/Madhyadesha-Magadha, Samatata, Kamarupa, Nepal, Kashmir, Madraka-Yaudheya, Arjunayana, Sindh, Saurashtra, Malwa/Western Satraps, Vakataka/Devarashtra, Mahakosala/Kalinga, Pallavas, Chola, Pandya, Chera)",
+      source_url: "https://commons.wikimedia.org/wiki/File:India_in_350_CE_Joppen.jpg",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/joppen_350ce_gupta.jpg",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_joppen_350ce_gupta.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (0 Gupta administrative relations) and Tier 2 Wikimedia SVGs (Empire Gupta.svg and South Asia historical AD375/450 EN.svg lack internal Gupta provincial/tributary boundaries); Harbinger v3.2 tracing required on the 2630x3845 graticuled Joppen 350 CE plate."
+    },
+    {
+      plate_id: "delhi_sultanate_1340_iqtas",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1300,
+      era: "1300..1400",
+      years_covered: [1300, 1400],
+      title: "Delhi Sultanate Tughluq Iqtas & Regional Provinces c. 1340 (Lahore-Multan/Punjab, Delhi-Doab, Bengal/Lakhnauti, Gujarat, Malwa, Deccan/Daulatabad, Telingana/Warangal + Rajputana, Sind, Kashmir, Gondwana, Orissa, Vijayanagara, Travancore, Ceylon)",
+      source_url: "https://commons.wikimedia.org/wiki/File:C._1340_India.jpg",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/delhi_sultanate_1340_iqtas.jpg",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_delhi_sultanate_1340_iqtas.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (0 Delhi Sultanate relations) and Tier 2 Wikimedia SVGs (Delhi Sultanate under Khalji dynasty.svg and Sultanat von Delhi Tughluq-Dynastie-es.svg omit internal iqta dividers); Harbinger v3.2 tracing required on the graticuled c. 1340 Kingdom of Delhi red-border plate cross-referenced with Schwartzberg Plate 075a."
+    },
+    {
+      plate_id: "schwartzberg_082a_mughal_1605",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1595,
+      era: "1595..1730",
+      years_covered: [1600, 1700, 1710, 1720, 1730],
+      title: "Schwartzberg Plate VI.A.1a (082a): Territorial Organization and Revenue Assessment of the Mughal Empire 1595/1605 (Ain-i-Akbari) — All 16 Explicitly Bounded Mughal Subahs (Kabul, Kashmir, Lahor, Multan, Tatta, Dehli, Agra, Awadh, Allahabad, Bihar, Bangala/Orisa, Ajmer, Malwa, Gujarat, Dandes/Khandes, Barar, Ahmadnagar + Vassals)",
+      source_url: "https://dsal.uchicago.edu/iiif/schwartzberg/082_a.tif/full/2400,/0/default.jpg",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/schwartzberg_082a_mughal_1605.jpg",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_schwartzberg_082a_mughal_1605.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (0 Mughal Subah polygons), Tier 2 Wikimedia SVGs (India_in_1605-es.svg, Mughal1700.svg, and Moghol-es.svg lack internal Subah boundaries), and Schwartzberg Plate 083c (omits northern internal Subah borders); Harbinger v3.2 tracing on DSAL Schwartzberg Plate 082a (2400x2244 modern conic projection) provides all 16 explicitly bounded Ain-i-Akbari Subahs with printed black Subah borders."
+    },
+    {
+      plate_id: "schwartzberg_083c_mughal_1707",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1700,
+      era: "1700..1730",
+      years_covered: [1700, 1710, 1720, 1730],
+      title: "Schwartzberg Plate VI.A.2c (083c): Aurangzeb Mughal Deccan Subahs 1605-1707 (Ahmadnagar/Aurangabad, Bidar/Telingana, Bijapur, Golconda/Hyderabad, Sira/Karnatak, Berar, Khandesh) completing all 21-22 Mughal Subahs",
+      source_url: "https://dsal.uchicago.edu/iiif/schwartzberg/083_c.tif/full/max/0/default.jpg",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/schwartzberg_083c_mughal_1707.jpg",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_schwartzberg_083c_mughal_1707.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (0 Mughal Subah relations) and Tier 2 Wikimedia SVGs (Mughal1700.svg, MughalEmpire1700.svg, and Moghol-es.svg lack internal Subah divisions, while India_in_1605-es.svg predates Aurangzeb's Deccan Subahs); Harbinger v3.2 tracing required on DSAL Schwartzberg Plate 083c (2399x2600) to deliver all 21-22 Aurangzeb Subahs for 1700-1730."
+    },
+    {
+      plate_id: "maratha_confederacy_1760_subas",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1750,
+      era: "1740..1810",
+      years_covered: [1740, 1750, 1760, 1770, 1780, 1790, 1800, 1810],
+      title: "Maratha Confederacy Subas / Five Houses at Peak c. 1760 (Peshwa, Gaekwad, Holkar, Scindia, Bhonsale + Rajput States, Awadh, Bengal, Nizam, Mysore, Thatta, Cutch)",
+      source_url: "https://commons.wikimedia.org/wiki/File:States_of_the_Maratha_Confederacy_at_peak_1760.png",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/maratha_confederacy_1760_subas.png",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_maratha_confederacy_1760_subas.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (only Nagpur Kingdom polygon exists, omitting Peshwa/Gaekwad/Holkar/Scindia splits) and Tier 2 Wikimedia SVGs (India_1760-es.svg, Maratha_Confederacy.svg, and Map_of_the_Maratha_Empire_1760.svg collapse the Maratha Confederacy into a single unsplit block); Harbinger v3.2 tracing required on States_of_the_Maratha_Confederacy_at_peak_1760.png."
+    },
+    {
+      plate_id: "schwartzberg_097a_admin_1857",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1850,
+      era: "1830..1860",
+      years_covered: [1830, 1840, 1850, 1860],
+      title: "Schwartzberg Plate VII.C.1a (097a): South Asia Administrative Divisions 1857 (British Presidencies/Provinces: Punjab, North-Western Provinces, Oudh, Bengal, Assam, Nagpur, Bombay, Sind, Madras, Coorg, Ceylon + Major Named Princely States)",
+      source_url: "https://dsal.uchicago.edu/iiif/schwartzberg/097_a.tif/full/2400,/0/default.jpg",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/schwartzberg_097a_admin_1857.jpg",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_schwartzberg_097a_admin_1857.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (lacks 1857 North-Western Provinces, Oudh, Bengal Presidency, Bombay Presidency, and Rajputana/Central India state splits) and Tier 2 Wikimedia SVGs (British_India-es.svg omits detailed 1857 princely divisions and district lines); Harbinger v3.2 tracing required on DSAL Schwartzberg Plate 097a (2400x2402)."
+    },
+    {
+      plate_id: "british_india_1920_divisions",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1920,
+      era: "1870..1940",
+      years_covered: [1870, 1880, 1890, 1900, 1910, 1920, 1930, 1940],
+      title: "Political Divisions of the Indian Empire c. 1920 (All British Provinces incl. NWFP 1901+, United Provinces, Bombay, Sind, Punjab, Delhi, Bengal, Assam, Bihar & Orissa, Central Provinces & Berar, Madras, Baluchistan + All Named Princely States)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Political_Divisions_of_the_Indian_Empire_over_British_India_and_Indian_states_1920.png",
+      image_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/raw_sources/plates/british_india_1920_divisions.png",
+      geojson_path: "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/traced_british_india_1920_divisions.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (omits United Provinces of Agra & Oudh, Bombay Presidency, Mysore State, Central India Agency, and Western India States) and Tier 2 Wikimedia SVGs (British_Raj.svg collapses all British provinces into one unsplit red polygon); Harbinger v3.2 tracing required on the 1621x1401 clean line-art 1920 Indian Empire divisions plate to complement Tier 1 OHM without modern 2011 state borders."
+    }
+  ]
+}

@@ -1,0 +1,688 @@
+{
+  "chapter": "british_india_plassey_to_1857",
+  "pdf_count": 18,
+  "bib_count": 35,
+  "refs": [
+    {
+      "title": "Governing Gender and Sexuality in Colonial India",
+      "authors": [
+        "Jessica Hinchy"
+      ],
+      "year": 2019,
+      "doi": "10.1017/9781108592208",
+      "url": "https://doi.org/10.1017/9781108592208",
+      "journal": "Cambridge University Press eBooks",
+      "cited_by": 246,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1E3C6C60CC72BEDBBF1FD1559F83C505/9781108492553c1_27-43.pdf/hijra_panic.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Hinchy2019Governing"
+    },
+    {
+      "title": "How India Clothed the World: The World of South Asian Textiles, 1500-1850",
+      "authors": [
+        "Giorgio Riello",
+        "Tirthankar Roy"
+      ],
+      "year": 2009,
+      "doi": "10.1163/ej.9789004176539.i-490",
+      "url": "https://doi.org/10.1163/ej.9789004176539.i-490",
+      "journal": "BRILL eBooks",
+      "cited_by": 129,
+      "pdf_urls": [
+        "https://brill.com/downloadpdf/title/16895.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Riello2009India"
+    },
+    {
+      "title": "Contagion and Enclaves: Tropical Medicine in Colonial India",
+      "authors": [
+        "Nandini Bhattacharya"
+      ],
+      "year": 2012,
+      "doi": "10.2307/j.ctt5vjf2j",
+      "url": "https://doi.org/10.2307/j.ctt5vjf2j",
+      "journal": "Liverpool University Press eBooks",
+      "cited_by": 96,
+      "pdf_urls": [
+        "http://library.oapen.org/bitstream/20.500.12657/31668/1/626353.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Bhattacharya2012Contagion"
+    },
+    {
+      "title": "Indian Peasant Uprisings",
+      "authors": [
+        "Kathleen M. Gough"
+      ],
+      "year": 1976,
+      "doi": "10.1080/14672715.1976.10404413",
+      "url": "https://doi.org/10.1080/14672715.1976.10404413",
+      "journal": "Bulletin of Concerned Asian Scholars",
+      "cited_by": 76,
+      "pdf_urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/14672715.1976.10404413?needAccess=true"
+      ],
+      "type": "article",
+      "bib_key": "Gough1976Indian"
+    },
+    {
+      "title": "Colonial Biopolitics and the Great Bengal Famine of 1943",
+      "authors": [
+        "Senjuti Mallik"
+      ],
+      "year": 2022,
+      "doi": "10.1007/s10708-022-10803-4",
+      "url": "https://doi.org/10.1007/s10708-022-10803-4",
+      "journal": "GeoJournal",
+      "cited_by": 57,
+      "pdf_urls": [
+        "https://link.springer.com/content/pdf/10.1007/s10708-022-10803-4.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Mallik2022Colonial"
+    },
+    {
+      "title": "GLOBALISATION, FACTOR PRICES, AND POVERTY IN COLONIAL INDIA",
+      "authors": [
+        "Tirthankar Roy"
+      ],
+      "year": 2007,
+      "doi": "10.1111/j.1467-8446.2006.00197.x",
+      "url": "https://doi.org/10.1111/j.1467-8446.2006.00197.x",
+      "journal": "Asia‐Pacific Economic History Review",
+      "cited_by": 56,
+      "pdf_urls": [
+        "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1467-8446.2006.00197.x"
+      ],
+      "type": "article",
+      "bib_key": "Roy2007Globalisat"
+    },
+    {
+      "title": "British Colonial Institutions and Economic Development in India",
+      "authors": [
+        "Shilpi Kapur",
+        "Sukkoo Kim"
+      ],
+      "year": 2006,
+      "doi": "10.3386/w12613",
+      "url": "https://doi.org/10.3386/w12613",
+      "journal": "National Bureau of Economic Research",
+      "cited_by": 51,
+      "pdf_urls": [
+        "https://doi.org/10.3386/w12613",
+        "http://www.nber.org/papers/w12613.pdf",
+        "http://papers.nber.org/papers/w12613.pdf"
+      ],
+      "type": "report",
+      "bib_key": "Kapur2006British",
+      "local_pdf": "Kapur2006British.pdf"
+    },
+    {
+      "title": "The Politics of Climate Change and Uncertainty in India",
+      "authors": [
+        "Lyla Mehta",
+        "Hans Nicolai Adam",
+        "Shilpi Srivastava"
+      ],
+      "year": 2021,
+      "doi": "10.4324/9781003257585",
+      "url": "https://doi.org/10.4324/9781003257585",
+      "journal": "Routledge eBooks",
+      "cited_by": 46,
+      "pdf_urls": [
+        "https://doi.org/10.4324/9781003257585"
+      ],
+      "type": "book",
+      "bib_key": "Mehta2021Politics"
+    },
+    {
+      "title": "Soldiers, surgeons and the campaigns to combat sexually transmitted diseases in colonial India, 1805–1860",
+      "authors": [
+        "Douglas M. Peers"
+      ],
+      "year": 1998,
+      "doi": "10.1017/s0025727300063651",
+      "url": "https://doi.org/10.1017/s0025727300063651",
+      "journal": "Medical History",
+      "cited_by": 37,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/085284DF5745F7DDC4DE0FFB1A6C2560/S0025727300063651a.pdf/div-class-title-soldiers-surgeons-and-the-campaigns-to-combat-sexually-transmitted-diseases-in-colonial-india-1805-1860-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Peers1998Soldiers"
+    },
+    {
+      "title": "Geography or politics? Regional inequality in colonial India",
+      "authors": [
+        "Tirthankar Roy"
+      ],
+      "year": 2014,
+      "doi": "10.1093/ereh/heu009",
+      "url": "https://doi.org/10.1093/ereh/heu009",
+      "journal": "European Review of Economic History",
+      "cited_by": 17,
+      "pdf_urls": [
+        "https://academic.oup.com/ereh/article-pdf/18/3/324/1335252/heu009.pdf",
+        "https://researchonline.lse.ac.uk/id/eprint/88845/1/Roy_Geography-or-Politics_Accepted.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Roy2014Geography",
+      "local_pdf": "Roy2014Geography.pdf"
+    },
+    {
+      "title": "Conquest and Conflict: The Colonial Roots of Maoist Violence in India",
+      "authors": [
+        "Ajay Verghese",
+        "Emmanuel Teitelbaum"
+      ],
+      "year": 2019,
+      "doi": "10.1177/0032329218823120",
+      "url": "https://doi.org/10.1177/0032329218823120",
+      "journal": "Politics & Society",
+      "cited_by": 17,
+      "pdf_urls": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/0032329218823120"
+      ],
+      "type": "article",
+      "bib_key": "Verghese2019Conquest"
+    },
+    {
+      "title": "State Capacity and the Economic History of Colonial India",
+      "authors": [
+        "Tirthankar Roy"
+      ],
+      "year": 2018,
+      "doi": "10.1111/aehr.12166",
+      "url": "https://doi.org/10.1111/aehr.12166",
+      "journal": "Asia‐Pacific Economic History Review",
+      "cited_by": 15,
+      "pdf_urls": [
+        "http://eprints.lse.ac.uk/100723/3/Roy_State_Capacity_Copy_edit.pdf",
+        "https://researchonline.lse.ac.uk/id/eprint/100723/3/Roy_State_Capacity_Copy_edit.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Roy2018State",
+      "local_pdf": "Roy2018State.pdf"
+    },
+    {
+      "title": "Measuring Colonial Extraction: The East India Company’s Rule and the Drain of Wealth (1757–1858)",
+      "authors": [
+        "Pilar Nogués-Marco"
+      ],
+      "year": 2021,
+      "doi": "10.1353/cap.2021.0004",
+      "url": "https://doi.org/10.1353/cap.2021.0004",
+      "journal": "Capitalism",
+      "cited_by": 15,
+      "pdf_urls": [
+        "https://muse.jhu.edu/pub/56/article/781336"
+      ],
+      "type": "article",
+      "bib_key": "NoguesMarco2021Measuring"
+    },
+    {
+      "title": "The prison-handicraft complex: Convict labour in colonial India",
+      "authors": [
+        "Anand A. Yang"
+      ],
+      "year": 2023,
+      "doi": "10.1017/s0026749x22000324",
+      "url": "https://doi.org/10.1017/s0026749x22000324",
+      "journal": "Modern Asian Studies",
+      "cited_by": 14,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4C93614A83C10BE2104A4E8554E46CD3/S0026749X22000324a.pdf/div-class-title-the-prison-handicraft-complex-convict-labour-in-colonial-india-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Yang2023Prison"
+    },
+    {
+      "title": "British Humanitarian Political Economy and Famine in India, 1838–1842",
+      "authors": [
+        "Andrea Major"
+      ],
+      "year": 2020,
+      "doi": "10.1017/jbr.2019.293",
+      "url": "https://doi.org/10.1017/jbr.2019.293",
+      "journal": "Journal of British Studies",
+      "cited_by": 13,
+      "pdf_urls": [
+        "http://eprints.whiterose.ac.uk/148482/3/Beggars%20in%20their%20Native%20Land%20-%20JBS4.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Major2020British",
+      "local_pdf": "Major2020British.pdf"
+    },
+    {
+      "title": "A Comparative Study of Zamindari, Raiyatwari and Mahalwari Land Revenue Settlements: The Colonial Mechanisms of Surplus Extraction in 19 th Century British India",
+      "authors": [
+        "Firoj High Sarwar"
+      ],
+      "year": 2012,
+      "doi": "10.9790/0837-0241626",
+      "url": "https://doi.org/10.9790/0837-0241626",
+      "journal": "IOSR Journal of Humanities and Social Science",
+      "cited_by": 13,
+      "pdf_urls": [
+        "https://doi.org/10.9790/0837-0241626"
+      ],
+      "type": "article",
+      "bib_key": "Sarwar2012Comparativ",
+      "local_pdf": "Sarwar2012Comparativ.pdf"
+    },
+    {
+      "title": "On Colonialism and the Indian Economy",
+      "authors": [
+        "Amiya Kumar Bagchi"
+      ],
+      "year": 2015,
+      "doi": "10.25003/ras.05.02.0010",
+      "url": "https://doi.org/10.25003/ras.05.02.0010",
+      "journal": "Review of Agrarian Studies",
+      "cited_by": 13,
+      "pdf_urls": [
+        "https://ageconsearch.umn.edu/record/308442/files/Colonialism%20and%20the%20Indian%20Economy.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Bagchi2015Colonialis",
+      "local_pdf": "Bagchi2015Colonialis.pdf"
+    },
+    {
+      "title": "Adivasi Insurgencies and Power in Colonial India",
+      "authors": [
+        "Sutapa Chattopadhyay"
+      ],
+      "year": 2015,
+      "doi": "10.14288/acme.v11i1.918",
+      "url": "https://doi.org/10.14288/acme.v11i1.918",
+      "journal": "ACME",
+      "cited_by": 9,
+      "pdf_urls": [
+        "https://acme-journal.org/index.php/acme/article/download/918/772"
+      ],
+      "type": "article",
+      "bib_key": "Chattopadhyay2015Adivasi",
+      "local_pdf": "Chattopadhyay2015Adivasi.pdf"
+    },
+    {
+      "title": "A colonial haunting : prostitution and the politics of sex trafficking in British India, 1917-1939",
+      "authors": [
+        "Sandy F. Chang"
+      ],
+      "year": 2012,
+      "doi": "10.14288/1.0073067",
+      "url": "https://doi.org/10.14288/1.0073067",
+      "journal": "cIRcle (University of British Columbia)",
+      "cited_by": 8,
+      "pdf_urls": [
+        "http://hdl.handle.net/2429/43064"
+      ],
+      "type": "dissertation",
+      "bib_key": "Chang2012Colonial"
+    },
+    {
+      "title": "Railway and Famines in British India",
+      "authors": [
+        "Hareet Kumar Meena"
+      ],
+      "year": 2016,
+      "doi": "10.14456/sujsha.2016.4",
+      "url": "https://doi.org/10.14456/sujsha.2016.4",
+      "journal": "Humanities, Arts and Social Sciences Studies",
+      "cited_by": 8,
+      "pdf_urls": [
+        "https://so02.tci-thaijo.org/index.php/hasss/article/download/56804/47255"
+      ],
+      "type": "article",
+      "bib_key": "Meena2016Railway",
+      "local_pdf": "Meena2016Railway.pdf"
+    },
+    {
+      "title": "Sustainable Development in India: Groundwater Irrigation, Energy Use, and Food Production",
+      "authors": [
+        "Koichi Fujita",
+        "Tsukasa Mizushima"
+      ],
+      "year": 2020,
+      "doi": "10.4324/9781003036074",
+      "url": "https://doi.org/10.4324/9781003036074",
+      "journal": "Routledge eBooks",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://library.oapen.org/bitstream/20.500.12657/52578/1/9781000177275.pdf",
+        "https://library.oapen.org/bitstream/20.500.12657/102218/1/9781000177275.pdf",
+        "https://doi.org/10.4324/9781003036074"
+      ],
+      "type": "book",
+      "bib_key": "Fujita2020Sustainabl"
+    },
+    {
+      "title": "The Ḥadīth in Christian-Muslim discourse in British India, 1857-1888 /",
+      "authors": [
+        "Alan M. Guenther"
+      ],
+      "year": 1997,
+      "doi": "10.82308/32480",
+      "url": "https://doi.org/10.82308/32480",
+      "journal": "Scholarly Repository",
+      "cited_by": 7,
+      "pdf_urls": [
+        "http://www.collectionscanada.ca/obj/s4/f2/dsk1/tape11/PQDD_0005/MQ43881.pdf",
+        "https://escholarship.mcgill.ca/concern/theses/zg64tn92w"
+      ],
+      "type": "dissertation",
+      "bib_key": "Guenther1997Christian"
+    },
+    {
+      "title": "‘The Perilous Territory of Not Belonging’: Exile and Empire in Sir James Mackintosh’s Letters from early nineteenth-century Bombay",
+      "authors": [
+        "Onni Gust"
+      ],
+      "year": 2018,
+      "doi": "10.1093/hwj/dby013",
+      "url": "https://doi.org/10.1093/hwj/dby013",
+      "journal": "History Workshop Journal",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://academic.oup.com/hwj/article-pdf/doi/10.1093/hwj/dby013/25813405/dby013.pdf",
+        "https://nottingham-repository.worktribe.com/file/936790/1/HWJ%20Perilous%20Territory%20-%20pdf%20proofs.pdf"
+      ],
+      "type": "conference-paper",
+      "bib_key": "Gust2018Perilous"
+    },
+    {
+      "title": "Sustainable Development in India",
+      "authors": [
+        "Noorjahan Bava"
+      ],
+      "year": 2017,
+      "doi": "10.4324/9781315087535-11",
+      "url": "https://doi.org/10.4324/9781315087535-11",
+      "journal": "Routledge eBooks",
+      "cited_by": 6,
+      "pdf_urls": [
+        "https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.4324/9781315087535-11&type=chapterpdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Bava2017Sustainabl"
+    },
+    {
+      "title": "British colonial expansion with Indian diaspora: the pattern of Indian overseas migration",
+      "authors": [
+        "Jia Haitao"
+      ],
+      "year": 2020,
+      "doi": "10.38154/cjas.27",
+      "url": "https://doi.org/10.38154/cjas.27",
+      "journal": "Cappadocia Journal of Area Studies (CJAS) Cappadocia University",
+      "cited_by": 6,
+      "pdf_urls": [
+        "https://cjas.kapadokya.edu.tr/index.php/cjas/article/download/13/14"
+      ],
+      "type": "article",
+      "bib_key": "Haitao2020British"
+    },
+    {
+      "title": "For a New Periodization of Indian History: The History of India as Part of the History of the World",
+      "authors": [
+        "Michelguglielmo Torri"
+      ],
+      "year": 2014,
+      "doi": "10.1177/0257643014520737",
+      "url": "https://doi.org/10.1177/0257643014520737",
+      "journal": "Studies in History",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://iris.unito.it/bitstream/2318/145772/1/Michelguglielmo%20Torri%2c%20For%20a%20New%20Periodization%20of%20Indian%20History_The%20History%20of%20India%20as%20Part%20of%20the%20History%20of%20the%20World%20-%20Studies%20in%20History%202014.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Torri2014Periodizat"
+    },
+    {
+      "title": "Enfranchisement, Political Participation and Political Competition: Evidence from Colonial India",
+      "authors": [
+        "Guilhem Cassan",
+        "Lakshmi Iyer",
+        "Rinchan Ali Mirza"
+      ],
+      "year": 2020,
+      "doi": "10.1017/s0022050725000038",
+      "url": "https://doi.org/10.1017/s0022050725000038",
+      "journal": "The Journal of Economic History",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://docs.iza.org/dp13476.pdf",
+        "https://kar.kent.ac.uk/105131/1/Mirza_Enfranchisement%20Political%20Participation_AAM.pdf",
+        "https://doi.org/10.2139/ssrn.3654913"
+      ],
+      "type": "article",
+      "bib_key": "Cassan2020Enfranchis",
+      "local_pdf": "Cassan2020Enfranchis.pdf"
+    },
+    {
+      "title": "A Review on Genesis, Growth and Development of Bengal Artisanal Silk Industry in India",
+      "authors": [
+        "Chandan Roy"
+      ],
+      "year": 2022,
+      "doi": "10.55544/ijrah.2.4.54",
+      "url": "https://doi.org/10.55544/ijrah.2.4.54",
+      "journal": "Integrated Journal for Research in Arts and Humanities",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.ijrah.com/index.php/ijrah/article/download/54/38",
+        "https://mpra.ub.uni-muenchen.de/116881/1/MPRA_paper_116881.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Roy2022Review",
+      "local_pdf": "Roy2022Review.pdf"
+    },
+    {
+      "title": "Commodified Land, Dangerous Water: Colonial Perceptions of Riverine Bengal",
+      "authors": [
+        "Kuntala Lahiri‐Dutt"
+      ],
+      "year": 2014,
+      "doi": "10.5282/rcc/6333",
+      "url": "https://doi.org/10.5282/rcc/6333",
+      "journal": "ANU Open Research (Australian National University)",
+      "cited_by": 4,
+      "pdf_urls": [
+        "http://hdl.handle.net/1885/56623"
+      ],
+      "type": "article",
+      "bib_key": "LahiriDutt2014Commodifie"
+    },
+    {
+      "title": "Trained Army Nurses in Colonial India: Early Experiences and Challenges",
+      "authors": [
+        "P George",
+        "John Bosco Lourdusamy"
+      ],
+      "year": 2023,
+      "doi": "10.1017/mdh.2023.31",
+      "url": "https://doi.org/10.1017/mdh.2023.31",
+      "journal": "Medical History",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B8F616B63BB7254A33302466A3D7AF04/S0025727323000315a.pdf/div-class-title-trained-army-nurses-in-colonial-india-early-experiences-and-challenges-div.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10616692/pdf/S0025727323000315a.pdf"
+      ],
+      "type": "article",
+      "bib_key": "George2023Trained"
+    },
+    {
+      "title": "The Political Origins of Colonial Land Policy: Evidence From British India and French Algeria",
+      "authors": [
+        "Adria K. Lawrence",
+        "Fahad M. Sajid"
+      ],
+      "year": 2024,
+      "doi": "10.1177/00104140241252093",
+      "url": "https://doi.org/10.1177/00104140241252093",
+      "journal": "Comparative Political Studies",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/00104140241252093?download=true"
+      ],
+      "type": "article",
+      "bib_key": "Lawrence2024Political"
+    },
+    {
+      "title": "Poverty and power: Survival of the poorest in three villages of West Bengal, India.",
+      "authors": [
+        "Beck, Anthony"
+      ],
+      "year": 1991,
+      "doi": "10.25501/soas.00029212",
+      "url": "https://doi.org/10.25501/soas.00029212",
+      "journal": "SOAS Research Online (SOAS University of London)",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://eprints.soas.ac.uk/29212/1/10731307.pdf",
+        "https://doi.org/10.25501/SOAS.00029212"
+      ],
+      "type": "dissertation",
+      "bib_key": "Anthony1991Poverty"
+    },
+    {
+      "title": "Employment, Poverty and Rights in India",
+      "authors": [
+        "Dayabati Roy"
+      ],
+      "year": 2018,
+      "doi": "10.4324/9781351065429",
+      "url": "https://doi.org/10.4324/9781351065429",
+      "journal": "Routledge eBooks",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://api.taylorfrancis.com/content/books/oa-mono/download?identifierName=doi&identifierValue=10.4324/9781351065429&type=webpdf"
+      ],
+      "type": "book",
+      "bib_key": "Roy2018Employment"
+    },
+    {
+      "title": "Famine at birth: long-term health effects of the 1974–75 Bangladesh famine",
+      "authors": [
+        "Shaikh Eskander",
+        "Edward B. Barbier"
+      ],
+      "year": 2024,
+      "doi": "10.1017/s1355770x24000305",
+      "url": "https://doi.org/10.1017/s1355770x24000305",
+      "journal": "Environment and Development Economics",
+      "cited_by": 3,
+      "pdf_urls": [
+        "http://eprints.lse.ac.uk/126622/1/famine_at_birth_EDE_AAM_version.pdf",
+        "https://researchonline.lse.ac.uk/id/eprint/126622/1/famine_at_birth_EDE_AAM_version.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Eskander2024Famine",
+      "local_pdf": "Eskander2024Famine.pdf"
+    },
+    {
+      "title": "Deindustrialization in 18th and 19th Century India: Mughal Decline, Climate Shocks and British Industrial Ascent",
+      "authors": [
+        "David Lawrence Clingingsmith",
+        "Jeffrey Gale Williamson"
+      ],
+      "year": 2017,
+      "doi": "10.31235/osf.io/jy7u8",
+      "url": "https://doi.org/10.31235/osf.io/jy7u8",
+      "journal": "SocArXiv (OSF Preprints)",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://doi.org/10.31235/osf.io/jy7u8"
+      ],
+      "type": "preprint",
+      "bib_key": "Clingingsmith2017Deindustri"
+    },
+    {
+      "title": "A colonial counter economy: tobacco production on Española, 1500-1870",
+      "authors": [
+        "Michiel Baud"
+      ],
+      "year": 1991,
+      "doi": "10.1163/13822373-90002015",
+      "url": "https://doi.org/10.1163/13822373-90002015",
+      "journal": "New West Indian Guide / Nieuwe West-Indische Gids",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://brill.com/downloadpdf/journals/nwig/65/1-2/article-p27_2.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Baud1991Colonial"
+    },
+    {
+      "title": "The experience of four famines in the NWPandO (1837-8, 1860-1, 1868-9, 1896-7)",
+      "authors": [
+        "Seema. Srivastava",
+        "Srivastava, Seema"
+      ],
+      "year": 2005,
+      "doi": "10.5287/ora-9ob2mken9",
+      "url": "https://doi.org/10.5287/ora-9ob2mken9",
+      "journal": "Oxford University Research Archive (ORA) (University of Oxford)",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://ora.ox.ac.uk/objects/uuid:431f85b3-e454-4faa-9718-4c49cee32460/files/m71b80352b972c86747a7a64c00af818a"
+      ],
+      "type": "dissertation",
+      "bib_key": "Srivastava2005Experience",
+      "local_pdf": "Srivastava2005Experience.pdf"
+    },
+    {
+      "title": "Useful & Reliable: Technological Transformation in Colonial India",
+      "authors": [
+        "Tirthankar Roy"
+      ],
+      "year": 2021,
+      "doi": "10.1353/tech.2021.0055",
+      "url": "https://doi.org/10.1353/tech.2021.0055",
+      "journal": "Technology and Culture",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://researchonline.lse.ac.uk/id/eprint/113442/1/Roy_Technology_and_Culture_post_copyedited_version_March_2021.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Roy2021Useful",
+      "local_pdf": "Roy2021Useful.pdf"
+    },
+    {
+      "title": "Prison Reform in Nineteenth-Century British-India",
+      "authors": [
+        "Joannah Kate Clark"
+      ],
+      "year": 2015,
+      "doi": "10.26021/4036",
+      "url": "https://doi.org/10.26021/4036",
+      "journal": "UC Research Repository  (University of Canterbury)",
+      "cited_by": 2,
+      "pdf_urls": [
+        "http://hdl.handle.net/10092/10695"
+      ],
+      "type": "dissertation",
+      "bib_key": "Clark2015Prison"
+    },
+    {
+      "title": "A new dispensation in Islam : the Ahmadiyya and the law in Colonial India, 1872 to 1939",
+      "authors": [
+        "Shazia Ahmad"
+      ],
+      "year": 2015,
+      "doi": "10.25501/soas.00020372",
+      "url": "https://doi.org/10.25501/soas.00020372",
+      "journal": "SOAS Research Online (SOAS University of London)",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://soas-repository.worktribe.com/file/329499/1/Ahmad_4098.pdf",
+        "https://eprints.soas.ac.uk/20372/1/Ahmad_4098.pdf"
+      ],
+      "type": "dissertation",
+      "bib_key": "Ahmad2015Dispensati"
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "chapter": "nanda_empire",
+  "pdf_count": 12,
+  "bib_count": 28,
+  "refs": [
+    {
+      "title": "Hydrology and water resources management in ancient India",
+      "authors": [
+        "Pushpendra Kumar Singh",
+        "Pankaj Dey",
+        "Sharad K. Jain",
+        "Pradeep P Mujumdar"
+      ],
+      "year": 2020,
+      "doi": "10.5194/hess-24-4691-2020",
+      "url": "https://doi.org/10.5194/hess-24-4691-2020",
+      "journal": "Hydrology and earth system sciences",
+      "cited_by": 100,
+      "pdf_urls": [
+        "https://hess.copernicus.org/articles/24/4691/2020/hess-24-4691-2020.pdf",
+        "https://doi.org/10.5194/hess-2020-213"
+      ],
+      "type": "article",
+      "bib_key": "Singh2020Hydrology",
+      "local_pdf": "Singh2020Hydrology.pdf"
+    },
+    {
+      "title": "Proceedings of the Asiatic Society of Bengal 1895.",
+      "authors": [
+        "The Asiatic Society Of Bengal"
+      ],
+      "year": 2020,
+      "doi": "10.5281/zenodo.3373328",
+      "url": "https://doi.org/10.5281/zenodo.3373328",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 32,
+      "pdf_urls": [
+        "https://zenodo.org/record/3373329"
+      ],
+      "type": "book",
+      "bib_key": "Bengal2020Proceeding"
+    },
+    {
+      "title": "Indian Archaeology 1963-64 -- A Review",
+      "authors": [
+        "Ghosh, A."
+      ],
+      "year": 1967,
+      "doi": "10.5281/zenodo.3416857",
+      "url": "https://doi.org/10.5281/zenodo.3416857",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 12,
+      "pdf_urls": [
+        "https://zenodo.org/record/3416858"
+      ],
+      "type": "review",
+      "bib_key": "A1967Indian"
+    },
+    {
+      "title": "Handbook of Ancient Afro-Eurasian Economies: Volume 1: Contexts",
+      "authors": [
+        "Sitta von Reden",
+        "Mamta Dwivedi",
+        "Lara Fabian",
+        "Kathrin Leese-Messing",
+        "Lauren Morris",
+        "Eli J. S. Weaverdyck"
+      ],
+      "year": 2019,
+      "doi": "10.1515/9783110607741",
+      "url": "https://doi.org/10.1515/9783110607741",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 10,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607741/pdf"
+      ],
+      "type": "book",
+      "bib_key": "Reden2019Handbook"
+    },
+    {
+      "title": "Of rags and riches : Indian Buddhist patronage networks in the Early Historic Period",
+      "authors": [
+        "Matthew D. Milligan"
+      ],
+      "year": 2016,
+      "doi": "10.15781/t2xp6v506",
+      "url": "https://doi.org/10.15781/t2xp6v506",
+      "journal": "Texas ScholarWorks (Texas Digital Library)",
+      "cited_by": 8,
+      "pdf_urls": [
+        "https://doi.org/10.15781/t2xp6v506"
+      ],
+      "type": "dissertation",
+      "bib_key": "Milligan2016Rags"
+    },
+    {
+      "title": "Religions and Trade: Religious Formation, Transformation and Cross-Cultural Exchange between East and West",
+      "authors": [
+        "Peter Wick",
+        "Volker Rabens"
+      ],
+      "year": 2013,
+      "doi": "10.1163/9789004255302",
+      "url": "https://doi.org/10.1163/9789004255302",
+      "journal": "BRILL eBooks",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://brill.com/downloadpdf/display/title/24347.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Wick2013Religions"
+    },
+    {
+      "title": "What can International Law Learn from Indian Mythology, Hinduism and History?",
+      "authors": [
+        "Alakh Niranjan Singh",
+        "Prabhakar Singh"
+      ],
+      "year": 2009,
+      "doi": "10.14330/jeail.2009.2.1.10",
+      "url": "https://doi.org/10.14330/jeail.2009.2.1.10",
+      "journal": "Journal of East Asia and International Law",
+      "cited_by": 7,
+      "pdf_urls": [
+        "http://journal.yiil.org/home/pdf/publications/2009_2_1_pdf/jeail_v2n1_10.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Singh2009What",
+      "local_pdf": "Singh2009What.pdf"
+    },
+    {
+      "title": "10 Tools of Economic Connectivity in Early Historic South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2021,
+      "doi": "10.1515/9783110607642-015",
+      "url": "https://doi.org/10.1515/9783110607642-015",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607642-015/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2021Tools"
+    },
+    {
+      "title": "Names in India: History, Colonialism, Renaming, Contemporary Issues",
+      "authors": [
+        "Sheila M. Embleton"
+      ],
+      "year": 2023,
+      "doi": "10.4467/k7501.45/22.23.18048",
+      "url": "https://doi.org/10.4467/k7501.45/22.23.18048",
+      "journal": "Wydawnictwo Uniwersytetu Jagiellońskiego eBooks",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://wuj.pl/plik-do-pobrania/138"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Embleton2023Names",
+      "local_pdf": "Embleton2023Names.pdf"
+    },
+    {
+      "title": "3. Early Historic South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2019,
+      "doi": "10.1515/9783110607741-005",
+      "url": "https://doi.org/10.1515/9783110607741-005",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607741-005/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2019Early"
+    },
+    {
+      "title": "14 Political, Corporate, and Ritual Economic Processes of Early Historic South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2021,
+      "doi": "10.1515/9783110607642-022",
+      "url": "https://doi.org/10.1515/9783110607642-022",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607642-022/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2021Political"
+    },
+    {
+      "title": "Giriyaka Hilltop Buddhist Monastic Complex (Rajgir): Understanding Antiquarian Remains and Physical Spaces",
+      "authors": [
+        "Anand Mohan Singh"
+      ],
+      "year": 2021,
+      "doi": "10.5334/aa.251",
+      "url": "https://doi.org/10.5334/aa.251",
+      "journal": "Ancient Asia",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://doi.org/10.5334/aa.251"
+      ],
+      "type": "article",
+      "bib_key": "Singh2021Giriyaka"
+    },
+    {
+      "title": "Numismatics of ‘the Other’",
+      "authors": [
+        "Shailendra Bhandare"
+      ],
+      "year": 2017,
+      "doi": "10.4324/9781351252768-4",
+      "url": "https://doi.org/10.4324/9781351252768-4",
+      "journal": "Routledge eBooks",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://ora.ox.ac.uk/objects/uuid:726021e4-585e-496f-80ad-d3ca15a32d96/files/m70e555249796262305864c88c5bc63d5"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Bhandare2017Numismatic",
+      "local_pdf": "Bhandare2017Numismatic.pdf"
+    },
+    {
+      "title": "Buddhism and society in the Indic North and Northwest",
+      "authors": [
+        "Henry Albery"
+      ],
+      "year": 2017,
+      "doi": "10.5282/edoc.26560",
+      "url": "https://doi.org/10.5282/edoc.26560",
+      "journal": "Elektronische Hochschulschriften der LMU München (Ludwig-Maximilians-Universität München)",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://edoc.ub.uni-muenchen.de/26560/1/Albery_Henry.pdf"
+      ],
+      "type": "dissertation",
+      "bib_key": "Albery2017Buddhism",
+      "local_pdf": "Albery2017Buddhism.pdf"
+    },
+    {
+      "title": "Religious Motivation and the Origins of Buddhism",
+      "authors": [
+        "Torkel Brekke"
+      ],
+      "year": 2005,
+      "doi": "10.4324/9780203994832",
+      "url": "https://doi.org/10.4324/9780203994832",
+      "journal": "Routledge eBooks",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://library.oapen.org/bitstream/20.500.12657/101286/1/9781135788506.pdf",
+        "https://api.taylorfrancis.com/content/books/oa-mono/download?identifierName=doi&identifierValue=10.4324/9780203994832&type=webpdf"
+      ],
+      "type": "book",
+      "bib_key": "Brekke2005Religious"
+    },
+    {
+      "title": "A geoarchaeological timeline of India",
+      "authors": [
+        "Deepak Kumar Jha",
+        "Sujit Dasgupta",
+        "Rajat Sanyal"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.qeh.2025.100089",
+      "url": "https://doi.org/10.1016/j.qeh.2025.100089",
+      "journal": "Quaternary Environments and Humans",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://hdl.handle.net/21.11116/0000-0012-05D4-7",
+        "https://doi.org/10.1016/j.qeh.2025.100089"
+      ],
+      "type": "article",
+      "bib_key": "Jha2025Geoarchaeo"
+    },
+    {
+      "title": "Numismatic Journey of Indian Currency System During Ancient India: An Overview",
+      "authors": [
+        "Santosh Kumar"
+      ],
+      "year": 2025,
+      "doi": "10.55544/ijrah.5.2.10",
+      "url": "https://doi.org/10.55544/ijrah.5.2.10",
+      "journal": "Integrated Journal for Research in Arts and Humanities",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://ijrah.com/index.php/ijrah/article/download/709/890"
+      ],
+      "type": "article",
+      "bib_key": "Kumar2025Numismatic"
+    },
+    {
+      "title": "Cultural Heritage in Bangladesh",
+      "authors": [
+        "Suman Barua"
+      ],
+      "year": 2018,
+      "doi": "10.33422/6mah.2018.11.22",
+      "url": "https://doi.org/10.33422/6mah.2018.11.22",
+      "journal": "Scholarly Repository",
+      "cited_by": 1,
+      "pdf_urls": [
+        "http://www.dpublication.com/wp-content/uploads/2018/12/MAH-6-174.pdf"
+      ],
+      "type": "conference-paper",
+      "bib_key": "Barua2018Cultural"
+    },
+    {
+      "title": "Empires, materials and entanglements: the power of material entanglements in the Gupta Political Formation",
+      "authors": [
+        "Rebecca M.H. Neill"
+      ],
+      "year": 2020,
+      "doi": "10.5525/gla.thesis.81918",
+      "url": "https://doi.org/10.5525/gla.thesis.81918",
+      "journal": "Enlighten: Theses (The University of Glasgow)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "http://theses.gla.ac.uk/81918/1/2020NeillMPhilR.pdf"
+      ],
+      "type": "dissertation",
+      "bib_key": "Neill2020Empires",
+      "local_pdf": "Neill2020Empires.pdf"
+    },
+    {
+      "title": "CHAPTER 4 Classical Pluralism",
+      "authors": [
+        "Jimmy Teng"
+      ],
+      "year": 2014,
+      "doi": "10.2478/9788376560595.c4",
+      "url": "https://doi.org/10.2478/9788376560595.c4",
+      "journal": "Scholarly Repository",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.2478/9788376560595.c4/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Teng2014Chapter"
+    },
+    {
+      "title": "Exploring the Past; History Behind Archaeology of the World",
+      "authors": [
+        "Rajwinder Kaur"
+      ],
+      "year": 2025,
+      "doi": "10.52783/cana.v32.5630",
+      "url": "https://doi.org/10.52783/cana.v32.5630",
+      "journal": "Communications on Applied Nonlinear Analysis",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://internationalpubls.com/index.php/cana/article/download/5630/3175"
+      ],
+      "type": "article",
+      "bib_key": "Kaur2025Exploring"
+    },
+    {
+      "title": "Unmasking Hegemony: Interrogating Power and Inequality in Ancient Nepalese Oligarchic Republics",
+      "authors": [
+        "Peshal Kumar Niraula",
+        "Neel Kumar Chetri"
+      ],
+      "year": 2026,
+      "doi": "10.62047/css.2026.03.31.55",
+      "url": "https://doi.org/10.62047/css.2026.03.31.55",
+      "journal": "Contemporary Social Sciences",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.62047/css.2026.03.31.55"
+      ],
+      "type": "article",
+      "bib_key": "Niraula2026Unmasking"
+    },
+    {
+      "bib_key": "Kathryn2013Which",
+      "title": "“That which was missing”: the archaeology of castration",
+      "doi": "10.5287/ora-g7knmdy8e",
+      "local_pdf": "Kathryn2013Which.pdf",
+      "year": 2013
+    },
+    {
+      "bib_key": "Asghar2025Historical",
+      "title": "The Historical Evolution of Mewati Muslim community in India and Pakistan",
+      "doi": "10.63544/ijss.v4i3.218",
+      "local_pdf": "Asghar2025Historical.pdf",
+      "year": 2025
+    },
+    {
+      "bib_key": "Padwe2026Acquired",
+      "title": "Acquired Immunity to Malaria: Implications for the Production and Maintenance of Ethnic Difference in Mainland Southeast Asia",
+      "doi": "10.21203/rs.3.rs-9321886/v1",
+      "local_pdf": "Padwe2026Acquired.pdf",
+      "year": 2026
+    },
+    {
+      "bib_key": "Bomela2019Gender",
+      "title": "Gender struggles in contemporary South Africa: examining african women’s traditional spiritual roles in isiXhosa culture.",
+      "doi": "10.29086/10413/22872",
+      "local_pdf": "Bomela2019Gender.pdf",
+      "year": 2019
+    },
+    {
+      "bib_key": "Joshi2010Origin",
+      "title": "On the Origin of the Neo Indo-Aryan Pahādī Language of Utarakhand and Western Nepal Himalaya",
+      "doi": "10.2478/v10122-010-0013-y",
+      "local_pdf": "Joshi2010Origin.pdf",
+      "year": 2010
+    },
+    {
+      "bib_key": "Roughgarden2026Human",
+      "title": "Human Homosexuality, Transsexuality and Evolution: A Critical Appraisal",
+      "doi": "10.32942/x2396x",
+      "local_pdf": "Roughgarden2026Human.pdf",
+      "year": 2026
+    }
+  ]
+}

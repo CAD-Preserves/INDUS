@@ -1,0 +1,464 @@
+{
+  "chapter": "tamil_nadu_and_kerala_until_mughal_empire",
+  "pdf_count": 7,
+  "bib_count": 28,
+  "refs": [
+    {
+      "title": "India in the Persianate Age",
+      "authors": [
+        "Richard M. Eaton"
+      ],
+      "year": 2019,
+      "doi": "10.1525/9780520974234",
+      "url": "https://doi.org/10.1525/9780520974234",
+      "journal": "University of California Press eBooks",
+      "cited_by": 154,
+      "pdf_urls": [
+        "https://zenodo.org/record/5119357"
+      ],
+      "type": "book",
+      "bib_key": "Eaton2019India"
+    },
+    {
+      "title": "The Heirs of Vijayanagara. Court Politics in Early Modern South India",
+      "authors": [
+        "Lennart Bes"
+      ],
+      "year": 2022,
+      "doi": "10.24415/9789087283711",
+      "url": "https://doi.org/10.24415/9789087283711",
+      "journal": "Leiden University Press eBooks",
+      "cited_by": 39,
+      "pdf_urls": [
+        "https://library.oapen.org/bitstream/20.500.12657/52934/1/9789087283711_Bes.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Bes2022Heirs"
+    },
+    {
+      "title": "Forms of Knowledge in Early Modern Asia: Explorations in the Intellectual History of India and Tibet, 1500–1800",
+      "authors": [
+        "Sumit Guha",
+        "Velcheru Narayana Rao",
+        "David Dean Shulman",
+        "Sunjay Subrahmanyam"
+      ],
+      "year": 2011,
+      "doi": "10.2307/j.ctv11cw6b7",
+      "url": "https://doi.org/10.2307/j.ctv11cw6b7",
+      "journal": "Duke University Press eBooks",
+      "cited_by": 33,
+      "pdf_urls": [
+        "https://doi.org/10.2307/j.ctv11cw6b7",
+        "https://doi.org/10.1215/9780822393580"
+      ],
+      "type": "book",
+      "bib_key": "Guha2011Forms"
+    },
+    {
+      "title": "‘Elections can wait!’ The politics of constructing a ‘Hindu atmosphere’ in Kerala, South India",
+      "authors": [
+        "Dayal Paleri",
+        "R. Santhosh"
+      ],
+      "year": 2023,
+      "doi": "10.1017/s0026749x23000197",
+      "url": "https://doi.org/10.1017/s0026749x23000197",
+      "journal": "Modern Asian Studies",
+      "cited_by": 13,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/030A4571374E3B1159BC7B9CC2A5FDF9/S0026749X23000197a.pdf/div-class-title-elections-can-wait-the-politics-of-constructing-a-hindu-atmosphere-in-kerala-south-india-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Paleri2023Elections"
+    },
+    {
+      "title": "Hindu Temples and Development of Localities in Tamil Nadu (South India)",
+      "authors": [
+        "Pierre-Yves Trouillet"
+      ],
+      "year": 2017,
+      "doi": "10.1007/978-81-322-3616-0_12",
+      "url": "https://doi.org/10.1007/978-81-322-3616-0_12",
+      "journal": "Exploring urban change in South Asia",
+      "cited_by": 9,
+      "pdf_urls": [
+        "https://hal.science/hal-01535659"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Trouillet2017Hindu"
+    },
+    {
+      "title": "River Cities in Asia: Waterways in Urban Development and History",
+      "authors": [
+        "Padawangi, Rita",
+        "Rabé, Paul ca. 20./21. Jh.",
+        "Adrian Perkasa"
+      ],
+      "year": 2022,
+      "doi": "10.1515/9789048553372",
+      "url": "https://doi.org/10.1515/9789048553372",
+      "journal": "Amsterdam University Press eBooks",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://www.degruyterbrill.com/document/doi/10.1515/9789048553372/pdf"
+      ],
+      "type": "book",
+      "bib_key": "Rita2022River"
+    },
+    {
+      "title": "Encounters of Indic-Abrahamic Religions with Matriliny in Premodern Southern India",
+      "authors": [
+        "Mahmood Kooria"
+      ],
+      "year": 2022,
+      "doi": "10.46586/er.11.2020.9458",
+      "url": "https://doi.org/10.46586/er.11.2020.9458",
+      "journal": "Entangled Religions",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://er.ceres.rub.de/index.php/ER/article/download/9458/8994"
+      ],
+      "type": "article",
+      "bib_key": "Kooria2022Encounters"
+    },
+    {
+      "title": "Recovering the Stream",
+      "authors": [
+        "Youngah Guahk"
+      ],
+      "year": 2022,
+      "doi": "10.2307/j.ctv31nzkv6.11",
+      "url": "https://doi.org/10.2307/j.ctv31nzkv6.11",
+      "journal": "Amsterdam University Press eBooks",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://library.oapen.org/bitstream/handle/20.500.12657/59199/9789048553372.pdf?sequence=1&isAllowed=y",
+        "https://doi.org/10.5117/9789463721851_ch08"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Guahk2022Recovering"
+    },
+    {
+      "title": "Art and Architecture: North India and South India",
+      "authors": [
+        "Vinod Kumar"
+      ],
+      "year": 2024,
+      "doi": "10.56397/saa.2024.06.27",
+      "url": "https://doi.org/10.56397/saa.2024.06.27",
+      "journal": "Studies in Art and Architecture",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://www.pioneerpublisher.com/SAA/article/download/849/774"
+      ],
+      "type": "article",
+      "bib_key": "Kumar2024Architectu",
+      "local_pdf": "Kumar2024Architectu.pdf"
+    },
+    {
+      "title": "Goddesses, Saints and Kings: Turkic influence in South India",
+      "authors": [
+        "Zameer Careem"
+      ],
+      "year": 2024,
+      "doi": "10.26650/iuturkiyat.1467566",
+      "url": "https://doi.org/10.26650/iuturkiyat.1467566",
+      "journal": "Türkiyat Mecmuası / Journal of Turkology",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://dergipark.org.tr/tr/download/article-file/3858917"
+      ],
+      "type": "article",
+      "bib_key": "Careem2024Goddesses",
+      "local_pdf": "Careem2024Goddesses.pdf"
+    },
+    {
+      "title": "The power of peasant poets: Writing rural histories in South India (sixteenth to eighteenth centuries)",
+      "authors": [
+        "S. Gunasekaran"
+      ],
+      "year": 2026,
+      "doi": "10.1177/00194646251411681",
+      "url": "https://doi.org/10.1177/00194646251411681",
+      "journal": "The Indian Economic & Social History Review",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://journals.sagepub.com/doi/pdf/10.1177/00194646251411681?download=true"
+      ],
+      "type": "article",
+      "bib_key": "Gunasekaran2026Power"
+    },
+    {
+      "title": "Bibliography of India History up to 1750",
+      "authors": [
+        "Hermann Kulke"
+      ],
+      "year": 2009,
+      "doi": "10.11588/xarep.00000780",
+      "url": "https://doi.org/10.11588/xarep.00000780",
+      "journal": "CrossAsia-Repository (Universität Heidelberg)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "http://crossasia-repository.ub.uni-heidelberg.de/780/1/Bibliographie_30_06_05_drei.pdf"
+      ],
+      "type": "paratext",
+      "bib_key": "Kulke2009Bibliograp"
+    },
+    {
+      "title": "North-East Indian Monsoon Rainfall Variability over Southeastern Peninsular India",
+      "authors": [
+        "Jothiganesh Shanmugasundaram"
+      ],
+      "year": 2017,
+      "doi": "10.33915/etd.6616",
+      "url": "https://doi.org/10.33915/etd.6616",
+      "journal": "The Research Repository @ WVU (West Virginia University)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://researchrepository.wvu.edu/cgi/viewcontent.cgi?article=7657&context=etd"
+      ],
+      "type": "dissertation",
+      "bib_key": "Shanmugasundaram2017North"
+    },
+    {
+      "title": "Historical Significance of Muziris Heritage Project of Kerala",
+      "authors": [
+        "Mridula Venugopal. S"
+      ],
+      "year": 2021,
+      "doi": "10.30845/ijhss.v11n10p10",
+      "url": "https://doi.org/10.30845/ijhss.v11n10p10",
+      "journal": "International Journal of Humanities and Social Science",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://ijhss.thebrpi.org/journals/Vol_11_No_10_October_2021/10.pdf"
+      ],
+      "type": "article",
+      "bib_key": "S2021Historical",
+      "local_pdf": "S2021Historical.pdf"
+    },
+    {
+      "title": "Epigraphs of Hassan-Alur: Insights into Hoysala Socio-Cultural History",
+      "authors": [
+        "Krishne Gowda KN"
+      ],
+      "year": 2026,
+      "doi": "10.22271/27069109.2026.v8.i9a.867",
+      "url": "https://doi.org/10.22271/27069109.2026.v8.i9a.867",
+      "journal": "International Journal of History",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.historyjournal.net/article/867/8-8-31-948.pdf"
+      ],
+      "type": "article",
+      "bib_key": "KN2026Epigraphs"
+    },
+    {
+      "title": "Rural Violence and Warfare in Medieval South India: The Evidence of Hero-Stones",
+      "authors": [
+        "Daud Ali"
+      ],
+      "year": 2025,
+      "doi": "10.12797/cis.27.2025.01.01",
+      "url": "https://doi.org/10.12797/cis.27.2025.01.01",
+      "journal": "Cracow Indological Studies",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://journals.akademicka.pl/cis/article/download/6609/6229"
+      ],
+      "type": "article",
+      "bib_key": "Ali2025Rural",
+      "local_pdf": "Ali2025Rural.pdf"
+    },
+    {
+      "title": "Handmade literacy: Technology, caste, and craft in pre-colonial South Asia",
+      "authors": [
+        "Eric Moses Gurevitch"
+      ],
+      "year": 2026,
+      "doi": "10.1017/s0026749x25101789",
+      "url": "https://doi.org/10.1017/s0026749x25101789",
+      "journal": "Modern Asian Studies",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2E93716B81A1B83AF233FF29C6A37141/S0026749X25101789a.pdf/div-class-title-handmade-literacy-technology-caste-and-craft-in-pre-colonial-south-asia-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Gurevitch2026Handmade"
+    },
+    {
+      "title": "Water Management Systems from Ancient to Pre-Modern India: A Historical Overview",
+      "authors": [
+        "Rakesh Mandal"
+      ],
+      "year": 2026,
+      "doi": "10.29032/ijhsss.vol.12.issue.02w.256",
+      "url": "https://doi.org/10.29032/ijhsss.vol.12.issue.02w.256",
+      "journal": "International Journal of Humanities & social Science studies (IJHSSS)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.ijhsss.com/pluginAppObj/pluginAppObj_476_21/download.php?action=download"
+      ],
+      "type": "article",
+      "bib_key": "Mandal2026Water",
+      "local_pdf": "Mandal2026Water.pdf"
+    },
+    {
+      "title": "Inheritance, Consent, and Ownership: Women’s Role in Land Transactions in 13th Century Tamil Nadu",
+      "authors": [
+        "RamadeviSekhar"
+      ],
+      "year": 2026,
+      "doi": "10.54646/kej.2026.09",
+      "url": "https://doi.org/10.54646/kej.2026.09",
+      "journal": "Scholarly Repository",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.54646/kej.2026.09"
+      ],
+      "type": "article",
+      "bib_key": "RamadeviSekhar2026Inheritanc",
+      "local_pdf": "RamadeviSekhar2026Inheritanc.pdf"
+    },
+    {
+      "title": "Agriculture and land tenure systems under the later Cholas: An economic and social perspective",
+      "authors": [
+        "S Mala",
+        "N. Marisamy"
+      ],
+      "year": 2025,
+      "doi": "10.33545/26647699.2025.v7.i2c.215",
+      "url": "https://doi.org/10.33545/26647699.2025.v7.i2c.215",
+      "journal": "International Journal of Humanities and Arts",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.humanitiesjournals.net/archives/2025/vol7issue2/PartC/7-2-51-320.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Mala2025Agricultur"
+    },
+    {
+      "title": "Memories Of Valor: The Hero Stones of Kurnool, Kadapa, Krishna, Guntur, And Prakasam",
+      "authors": [
+        "G. Lenin Babu",
+        "Gomathi Gowda",
+        "Vishweshwari Tiwari"
+      ],
+      "year": 2024,
+      "doi": "10.53555/lpi.v44i3.2488",
+      "url": "https://doi.org/10.53555/lpi.v44i3.2488",
+      "journal": "Library Progress (International)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://bpasjournals.com/library-science/index.php/journal/article/download/2488/1625"
+      ],
+      "type": "article",
+      "bib_key": "Babu2024Memories"
+    },
+    {
+      "title": "Cholas and Irrigation System",
+      "authors": [
+        "C. SHOBA"
+      ],
+      "year": 2022,
+      "doi": "10.5281/zenodo.7503100",
+      "url": "https://doi.org/10.5281/zenodo.7503100",
+      "journal": "Scholarly Repository",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://zenodo.org/record/7503101"
+      ],
+      "type": "book",
+      "bib_key": "SHOBA2022Cholas"
+    },
+    {
+      "title": "Introduction",
+      "authors": [
+        "Lennart Bes"
+      ],
+      "year": 2022,
+      "doi": "10.24415/9789400604162-005",
+      "url": "https://doi.org/10.24415/9789400604162-005",
+      "journal": "Leiden University Press eBooks",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.degruyterbrill.com/document/doi/10.24415/9789400604162-005/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Bes2022Introducti"
+    },
+    {
+      "title": "Conclusions: Philology as Politics, Philology as Science",
+      "authors": [
+        "Whitney M. Cox"
+      ],
+      "year": 2016,
+      "doi": "10.1163/9789004332331_007",
+      "url": "https://doi.org/10.1163/9789004332331_007",
+      "journal": "BRILL eBooks",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://brill.com/downloadpdf/book/9789004332331/B9789004332331_007.pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Cox2016Conclusion"
+    },
+    {
+      "title": "Sources and Literature",
+      "authors": [
+        "Lennart Bes"
+      ],
+      "year": 2022,
+      "doi": "10.24415/9789400604162-014",
+      "url": "https://doi.org/10.24415/9789400604162-014",
+      "journal": "Leiden University Press eBooks",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.degruyterbrill.com/document/doi/10.24415/9789400604162-014/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Bes2022Sources"
+    },
+    {
+      "title": "Claiming Sovereignty on the Edge of the Imperial Kingdom: the Pālas of Kāmarūpa and the Candras of Vaṅga",
+      "authors": [
+        "Jae-Eun Shin"
+      ],
+      "year": 2024,
+      "doi": "10.13173/9783447122306.071",
+      "url": "https://doi.org/10.13173/9783447122306.071",
+      "journal": "Asien- und Afrika-Studien der Humboldt-Universität zu Berlin.",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://hal.science/hal-04755842/document",
+        "https://doi.org/10.13173/9783447122306.071"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Shin2024Claiming"
+    },
+    {
+      "title": "Forts in Kurnool Regional of Andhradesa: With Particular Reference to Vijayanagar Empire History in Southern Asia",
+      "authors": [
+        "Jollu Rakesh"
+      ],
+      "year": 2022,
+      "doi": "10.5281/zenodo.7204169",
+      "url": "https://doi.org/10.5281/zenodo.7204169",
+      "journal": "International Journal of Research in Engineering Science and Management",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://journal.ijresm.com/index.php/index/article/view/2335"
+      ],
+      "type": "article",
+      "bib_key": "Rakesh2022Forts"
+    },
+    {
+      "bib_key": "Larby2009Theses",
+      "title": "Theses in Progress in Commonwealth Studies 2011",
+      "doi": "10.83170/london.34833438",
+      "local_pdf": "Larby2009Theses.pdf",
+      "year": 2009
+    }
+  ]
+}

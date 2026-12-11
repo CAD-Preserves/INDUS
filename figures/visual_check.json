@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_by": "coordinator",
+  "figures": [
+    {
+      "file": "fig1_indus_macro_zones.png",
+      "notes": "Optically inspected full Lambert Azimuthal Equal-Area map of all seven INDUS sovereign states (4,38M km^2) with major river networks, ten non-overlapping city callouts (Delhi, Mumbai, Kolkata, Chennai, Karachi, Lahore, Dhaka, Colombo, Kathmandu, Thimphu), clear Maldives inset with all atoll dots below the title box, and four-column legend cleanly below the spine.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    },
+    {
+      "file": "fig2_indus_kriging_diagnostics.png",
+      "notes": "Optically inspected 4-panel kriging diagnostics: Panel A plots 816 multi-repository archaeological catchments on a log plasma colorbar separated cleanly from Panel B's Matern nu=3/2 semivariogram y-axis label; Panel C displays Mature Harappan kriged intensity across Sindh, Punjab, Haryana and Gujarat; Panel D displays the 1600 AD Mughal-era dasymetric surface with crisp Indo-Gangetic, Bengal and coastal ridges and zero border cliffs.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    },
+    {
+      "file": "fig3_indus_long_run_trajectories.png",
+      "notes": "Optically inspected 2-panel long-run trajectory figure: Panel A compares the INDUS synthesis against McEvedy and Jones (1978) on a human-formatted log y-axis (100k to 100M+) from 10000 BC to 1857 AD with clean rotated x-ticks; Panel B plots the modern stacked area expansion (1881-2026) reaching ~1,95B across India, Pakistan, Bangladesh, and Sri Lanka/Nepal/Bhutan/Maldives with zero legend occlusion.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    },
+    {
+      "file": "fig4_indus_urban_hierarchy.png",
+      "notes": "Optically inspected 2-panel modern urban hierarchy figure: Panel A shows the South Asian rank-size distribution across n=41.599 contemporary geocoded settlements with a core urban Zipf fit (alpha=0,92, R^2=1,00) and human log ticks; Panel B cleanly ranks the twelve largest INDUS agglomerations from Dhaka (23,80M), Mumbai (22,35M), Delhi (19,86M), Karachi (19,65M) and Kolkata (17,08M) down to Surat (5,58M) with zero duplicate entries or bar-label clipping.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    }
+  ]
+}

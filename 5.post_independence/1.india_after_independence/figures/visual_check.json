@@ -1,0 +1,20 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_by": "coordinator",
+  "figures": [
+    {
+      "file": "fig1_india_after_independence_spatial.png",
+      "notes": "Optically verified Lambert Azimuthal Equal-Area spatial map across n=28.538 enriched settlements with crisp vector submasks, non-overlapping in-bounds callouts (Mumbai (22.347.507), Delhi (19.862.991), Kolkata (17.078.693)), and clean below-spine legend.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    },
+    {
+      "file": "fig2_india_after_independence_demography.png",
+      "notes": "Optically verified 2-panel demographic trajectory and Zipf rank-size hierarchy across n=28.538 settlements (alpha=1,00, R^2=0,99) with human log ticks and zero legend occlusion.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    }
+  ]
+}

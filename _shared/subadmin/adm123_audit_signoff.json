@@ -1,0 +1,394 @@
+{
+  "approved_at": "2026-12-07T04:28:44.258Z",
+  "auditor_conv_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+  "auditor_role": "viscount_adm123_auditor",
+  "layers_verified": [
+    {
+      "adm_level": 1,
+      "layer_id": "indus_medieval_polities_1000_1555",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1000.png"
+      ],
+      "recorded_at": "2026-12-07T00:37:36.303Z",
+      "source": "Schwartzberg Historical Atlas of South Asia Plates V.A-V.D; Joppen Historical Atlas",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "indus_mughal_subahs_1595_1707",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1595.png",
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1700.png"
+      ],
+      "recorded_at": "2026-12-07T00:37:36.498Z",
+      "source": "Ain-i-Akbari (1595); Schwartzberg Plates 082a/083c; OpenHistoricalMap",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "indus_maratha_colonial_adm1_1760_1947",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1900.png"
+      ],
+      "recorded_at": "2026-12-07T00:37:36.856Z",
+      "source": "British India HGIS (neonhydroxide/hgis); Imperial Gazetteer of India (1909/1931); Census of India 1872-1941",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "indus_modern_states_1947_2026",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1971.png",
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T00:37:37.080Z",
+      "source": "Census of India 1951-2011; PBS Pakistan; BBS Bangladesh; DCS Sri Lanka; NSO Nepal; NSB Bhutan; MBS Maldives",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "indus_eic_collectorates_1765_1872",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/INDUS_adm2_1850.png"
+      ],
+      "recorded_at": "2026-12-07T00:37:37.242Z",
+      "source": "British India HGIS Collectorates & Regulation Districts; Imperial Gazetteer of India",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "indus_raj_districts_1872_1947",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/INDUS_adm2_1900.png"
+      ],
+      "recorded_at": "2026-12-07T00:37:37.370Z",
+      "source": "Harvard Dataverse ISDED British India District Evolution (1872-1951); Census of India T20/TS",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "indus_post1947_districts_1947_2026",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/INDUS_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/INDUS_adm2_1971.png",
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/INDUS_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/INDUS_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T00:37:38.017Z",
+      "source": "DataMeet India (2001, 2011) & Harvard Dataverse District Proliferation; PBS Pakistan Districts; BBS Zilas; DCS Sri Lanka; NSO Nepal",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "indus_bgd_upazilas_1984_2026",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm3/INDUS_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm3/INDUS_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T00:37:38.225Z",
+      "source": "geoBoundaries Bangladesh ADM3 Upazilas; BBS Census 1991-2022",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "indus_pak_tehsils_1998_2026",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm3/INDUS_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm3/INDUS_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T00:37:38.446Z",
+      "source": "geoBoundaries Pakistan ADM3 Tehsils; PBS Census 1998 & 2017",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "indus_ind_subdistricts_2001_2026",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm3/INDUS_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T00:37:38.791Z",
+      "source": "geoBoundaries India ADM3 Sub-Districts; Census of India 2011 Sub-Districts (Saket / PCA)",
+      "tier": "hgis_vector"
+    }
+  ],
+  "protocol_version": "9.0_adm123_swarm",
+  "region": "INDUS",
+  "round": 2,
+  "status": "APPROVED",
+  "summary_notes": [
+    {
+      "note": "Round 2 INDUS visual & data audit PASSED across ADM1/ADM2/ADM3: Round 1 fixes verified (Rajasthan 1948-03-25 transition, New Jammu & Kashmir placeholder removed, SAME geometry inheritance restoring Deccan/Princely India, sealed composite seam slivers and coastal pinholes, 1900-2024 census coverage 71%-99%). E_audit errors=0 (10289 entities, 16 qa_maps, 2 legacy defacto_hgis edge cutoffs), audit_areal_masks errors=0, G_audit RAST=129/102/43."
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "visual_audits": [
+    {
+      "audited_at": "2026-12-07T04:24:25.640Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_medieval_polities_1000_1555",
+      "notes": "Round 2 ADM1 1000: 85 medieval polities across Indus/Ganges/Deccan/Sri Lanka, Chola/Pandya/Chalukya/Ghaznavid boundaries sealed cleanly.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:25.728Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_mughal_subahs_1595_1707",
+      "notes": "Round 2 ADM1 1595: 91 polities with Gondwana, Bijapur, Golconda, Ahmadnagar, Nayakas, Kotte and Maldives restored via SAME geometry inheritance.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1595.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:25.820Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_mughal_subahs_1595_1707",
+      "notes": "Round 2 ADM1 raster QA 1605: continuous subah/Deccan coverage without spurious holes across Bengal, Agra, Lahore and Bijapur.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/qa_adm1_1605.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:25.911Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_mughal_subahs_1595_1707",
+      "notes": "Round 2 ADM1 1700: 80 late-Mughal/Maratha/Carnatic polities rendered with continuous Deccan and Sind coverage.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1700.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:26.000Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_maratha_colonial_adm1_1760_1947",
+      "notes": "Round 2 ADM1 1850: 49 units restoring Princely India (J&K, Rajputana, Central India, Kathiawar, Kalat, Bahawalpur, Mysore, Travancore) and Punjab 12.7M.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:26.097Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_maratha_colonial_adm1_1760_1947",
+      "notes": "Round 2 ADM1 1900: 55 provinces/agencies (41 enum) including NWP 47.2M, Hyderabad 11.2M, Rajputana, Central India 5.6M, Ceylon provinces and Maldives 72k.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:26.191Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_maratha_colonial_adm1_1760_1947",
+      "notes": "Round 2 ADM1 raster QA 1900: credible log-density gradient across Bengal, Gangetic plains, Deccan and Ceylon with Princely States intact.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/qa_adm1_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:26.278Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_modern_states_1947_2026",
+      "notes": "Round 2 ADM1 1950: 62 post-Partition units (54 enum) with Ajmer separated from Rajasthan 15.1M, Bilaspur 126k, Azad Kashmir 886k and East Bengal.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:26.370Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_modern_states_1947_2026",
+      "notes": "Round 2 ADM1 raster QA 1950: 56 raster units (54 enum, 2 null in Gilgit/Hunza-Nagar), sealing Saurashtra, Kutch, PEPSU, Vindhya Pradesh and Rajasthan.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/qa_adm1_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:26.461Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_modern_states_1947_2026",
+      "notes": "Round 2 ADM1 1971: 84 states/divisions/zones including Nepal 14 Zones, Mysore 29.3M, East/West Pakistan and Sri Lanka with clean 99% census coverage.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_1971.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:26.554Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_modern_states_1947_2026",
+      "notes": "Round 2 ADM1 2000: 100 units (77 enum, null=0 in raster) sealing North Western Province, Daman and Diu, and Dadra and Nagar Haveli without seams.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:26.644Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_modern_states_1947_2026",
+      "notes": "Round 2 ADM1 raster QA 2000: 77 raster units, enum=77, null=0, pop=1.255B with smooth log-density across all South Asian states.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/qa_adm1_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:26.732Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_modern_states_1947_2026",
+      "notes": "Round 2 ADM1 2024: 108 contemporary ADM1 divisions across IND/PAK/BGD/LKA/NPL/BTN/MDV including Ladakh 302k, Karnali 1.7M and Gasa 5k.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/INDUS_adm1_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:26.819Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_modern_states_1947_2026",
+      "notes": "Round 2 ADM1 raster QA 2024: clean contemporary state/province log-density across India, Pakistan, Bangladesh, Sri Lanka, Nepal and Bhutan.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm1/qa_adm1_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:51.060Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_eic_collectorates_1765_1872",
+      "notes": "Round 2 ADM2 1850: 161 collectorates/districts across Punjab, NWP, Bombay, Madras, Bengal, Nepal and Travancore with 37% ADM2 coverage.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/INDUS_adm2_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:51.165Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_eic_collectorates_1765_1872",
+      "notes": "Round 2 ADM2 raster QA 1850: continuous collectorate boundaries rendered across British Presidencies, Punjab and Deccan.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/qa_adm2_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:51.269Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_raj_districts_1872_1947",
+      "notes": "Round 2 ADM2 1900: 398 districts (283 enum) including Ceylon Anuradhapura 64k, Ratnapura 133k, Bikaner 606k, Sheopur 122k and Mahbubnagar 857k.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/INDUS_adm2_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:51.374Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_raj_districts_1872_1947",
+      "notes": "Round 2 ADM2 raster QA 1900: sealed district grid across British India, Princely agencies and Ceylon without coastal pinholes.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/qa_adm2_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:51.478Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_post1947_districts_1947_2026",
+      "notes": "Round 2 ADM2 1950: 448 districts (405 enum) covering Ladakh 117k, Gilgit, Malakand 90k, Kalat 286k, Ratnapura 386k and Indian/Pakistani districts.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/INDUS_adm2_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:51.582Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_post1947_districts_1947_2026",
+      "notes": "Round 2 ADM2 raster QA 1950: continuous 98% domain district raster coverage across India, West/East Pakistan, Nepal and Ceylon.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/qa_adm2_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:51.678Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_post1947_districts_1947_2026",
+      "notes": "Round 2 ADM2 1971: 511 districts (501 enum) including Nepal Mustang 13k, Sri Lanka Monaragala 299k, Lahore and Calcutta/24 Parganas.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/INDUS_adm2_1971.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:51.782Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_post1947_districts_1947_2026",
+      "notes": "Round 2 ADM2 raster QA 1970: 492 raster units (478 enum, 14 null in frontier/NEFA), smooth log-density 559.1M total.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/qa_adm2_1970.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:51.869Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_post1947_districts_1947_2026",
+      "notes": "Round 2 ADM2 2000: 757 districts (752 enum, Joypurhat Zila sealed) spanning India, Pakistan, Bangladesh, Nepal and Sri Lanka.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/INDUS_adm2_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:51.957Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_post1947_districts_1947_2026",
+      "notes": "Round 2 ADM2 raster QA 2000: 752 raster units, enum=752, null=0, 1.151B total population without seam slivers or pinholes.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/qa_adm2_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:52.045Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_post1947_districts_1947_2026",
+      "notes": "Round 2 ADM2 2024: 909 districts (904 enum) including Lahaul and Spiti 31k, Dhaka, Karachi, Lahore, Ahmedabad and Bangalore.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/INDUS_adm2_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:52.132Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_post1947_districts_1947_2026",
+      "notes": "Round 2 ADM2 raster QA 2024: 904 raster units, enum=904, null=0, 1.813B total with clean Gangetic and coastal density.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm2/qa_adm2_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:52.228Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_bgd_upazilas_1984_2026",
+      "notes": "Round 2 ADM3 BGD 2000: Bangladesh upazilas populated and sealed (Thakurgaon Sadar 496k, Phulpur 267k, Shyamnagar 309k, Domar and Nageshwari fixed).",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm3/INDUS_adm3_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:52.323Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_bgd_upazilas_1984_2026",
+      "notes": "Round 2 ADM3 raster QA 2000: 1031 raster units covering Bangladesh upazilas and Pakistan tehsils with parent_unit_name links.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm3/qa_adm3_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:52.415Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_bgd_upazilas_1984_2026",
+      "notes": "Round 2 ADM3 BGD 2024: Bangladesh upazilas cleanly merged in ADM3 mosaic (e.g. Maheshpur 265k) with parent zila mapping.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm3/INDUS_adm3_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:52.505Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_pak_tehsils_1998_2026",
+      "notes": "Round 2 ADM3 PAK 2000: 1097 ADM3 units (901 enum) covering Pakistan tehsils including Dalbadin 65k, Mashabrum 24k and Jhal Jhao Sub 35k.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm3/INDUS_adm3_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:52.596Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_pak_tehsils_1998_2026",
+      "notes": "Round 2 ADM3 PAK 2024: Pakistan/GB/AJK tehsils integrated cleanly (Dalbadin 163k, Takht E Nasrati, Kandhkot) with parent district mapping.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm3/INDUS_adm3_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:52.682Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_ind_subdistricts_2001_2026",
+      "notes": "Round 2 ADM3 IND 2024: 7914 ADM3 units (6468 enum); removed New Jammu & Kashmir placeholder, restored Leh 128k, Chungthang 10k, Sawa Circle 4k.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm3/INDUS_adm3_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:24:52.769Z",
+      "auditor_id": "a7f732c8-5332-4971-8252-ef92afb89f4a",
+      "layer_id": "indus_ind_subdistricts_2001_2026",
+      "notes": "Round 2 ADM3 raster QA 2024: 7672 raster units across India subdistricts, Bangladesh upazilas and Pakistan tehsils with clean log-density.",
+      "png": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png",
+      "status": "PASS"
+    }
+  ],
+  "worker_conv_id": "0741b78c-abeb-4498-b0ad-0818b8da5f85"
+}

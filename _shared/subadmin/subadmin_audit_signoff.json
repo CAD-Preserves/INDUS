@@ -1,0 +1,931 @@
+{
+  "aligned_plates": [
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9667,
+      "land_water_iou": 0.9894,
+      "max_jacobian_anisotropy": 1,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1605_mughal_subahs_svg\\calib_india_1605_mughal_subahs_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "india_1605_mughal_subahs_svg",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1605_mughal_subahs_svg\\gcp_report_india_1605_mughal_subahs_svg.json",
+      "rms_px": 1.397,
+      "verified_at": "2026-12-03T11:40:06.535Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1605_mughal_subahs_svg\\gcp_report_india_1605_mughal_subahs_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.8653
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9667,
+      "land_water_iou": 0.9893,
+      "max_jacobian_anisotropy": 1,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1525_joppen_svg\\calib_india_1525_joppen_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "india_1525_joppen_svg",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1525_joppen_svg\\gcp_report_india_1525_joppen_svg.json",
+      "rms_px": 1.397,
+      "verified_at": "2026-12-03T11:40:06.724Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1525_joppen_svg\\gcp_report_india_1525_joppen_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.8653
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9413,
+      "land_water_iou": 0.9409,
+      "max_jacobian_anisotropy": 1.1351,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\chola_mandalams_11c_svg\\calib_chola_mandalams_11c_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "chola_mandalams_11c_svg",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\chola_mandalams_11c_svg\\gcp_report_chola_mandalams_11c_svg.json",
+      "rms_px": 2.271,
+      "verified_at": "2026-12-03T11:40:06.878Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\chola_mandalams_11c_svg\\gcp_report_chola_mandalams_11c_svg.json.water_params.json",
+      "worst_tile_median_px": 2.236,
+      "worst_tile_recall_3px": 0.7692
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9505,
+      "land_water_iou": 0.9881,
+      "max_jacobian_anisotropy": 1.163,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\kanauj_triangle_800_svg\\calib_kanauj_triangle_800_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "kanauj_triangle_800_svg",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\kanauj_triangle_800_svg\\gcp_report_kanauj_triangle_800_svg.json",
+      "rms_px": 0.644,
+      "verified_at": "2026-12-03T11:41:26.394Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\kanauj_triangle_800_svg\\gcp_report_kanauj_triangle_800_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.8677
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9679,
+      "land_water_iou": 0.9909,
+      "max_jacobian_anisotropy": 1,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1760_maratha_svg\\calib_india_1760_maratha_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "india_1760_maratha_svg",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1760_maratha_svg\\gcp_report_india_1760_maratha_svg.json",
+      "rms_px": 0.84,
+      "verified_at": "2026-12-03T11:41:26.517Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1760_maratha_svg\\gcp_report_india_1760_maratha_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.8313
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9165,
+      "land_water_iou": 0.9842,
+      "max_jacobian_anisotropy": 1,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1805_joppen_svg\\calib_india_1805_joppen_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "india_1805_joppen_svg",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1805_joppen_svg\\gcp_report_india_1805_joppen_svg.json",
+      "rms_px": 0.925,
+      "verified_at": "2026-12-03T11:41:26.620Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1805_joppen_svg\\gcp_report_india_1805_joppen_svg.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.7241
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.97,
+      "land_water_iou": 0.9777,
+      "max_jacobian_anisotropy": 1.1612,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_097a_admin_1857\\calib_schwartzberg_097a_admin_1857.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "schwartzberg_097a_admin_1857",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_097a_admin_1857\\gcp_report_schwartzberg_097a_admin_1857.json",
+      "rms_px": 0.534,
+      "verified_at": "2026-12-03T11:46:39.601Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_097a_admin_1857\\gcp_report_schwartzberg_097a_admin_1857.json.water_params.json",
+      "worst_tile_median_px": 2,
+      "worst_tile_recall_3px": 0.8182
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8169,
+      "land_water_iou": 0.9544,
+      "max_jacobian_anisotropy": 1.3116,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maratha_confederacy_1760_subas\\calib_maratha_confederacy_1760_subas.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "maratha_confederacy_1760_subas",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maratha_confederacy_1760_subas\\gcp_report_maratha_confederacy_1760_subas.json",
+      "rms_px": 0.583,
+      "verified_at": "2026-12-03T11:46:39.718Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maratha_confederacy_1760_subas\\gcp_report_maratha_confederacy_1760_subas.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.7345
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9328,
+      "land_water_iou": 0.9809,
+      "max_jacobian_anisotropy": 1.1893,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_083c_mughal_1707\\calib_schwartzberg_083c_mughal_1707.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "schwartzberg_083c_mughal_1707",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_083c_mughal_1707\\gcp_report_schwartzberg_083c_mughal_1707.json",
+      "rms_px": 0.586,
+      "verified_at": "2026-12-03T11:49:36.001Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_083c_mughal_1707\\gcp_report_schwartzberg_083c_mughal_1707.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.7071
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8575,
+      "land_water_iou": 0.9692,
+      "max_jacobian_anisotropy": 1.1773,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\joppen_350ce_gupta\\calib_joppen_350ce_gupta.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "joppen_350ce_gupta",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\joppen_350ce_gupta\\gcp_report_joppen_350ce_gupta.json",
+      "rms_px": 0.367,
+      "verified_at": "2026-12-03T12:07:12.735Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\joppen_350ce_gupta\\gcp_report_joppen_350ce_gupta.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.7087
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9352,
+      "land_water_iou": 0.9854,
+      "max_jacobian_anisotropy": 1.2268,
+      "overlay_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maurya_250bce_joppen\\calib_maurya_250bce_joppen.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "maurya_250bce_joppen",
+      "report_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maurya_250bce_joppen\\gcp_report_maurya_250bce_joppen.json",
+      "rms_px": 0.986,
+      "verified_at": "2026-12-03T12:48:09.592Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maurya_250bce_joppen\\gcp_report_maurya_250bce_joppen.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.7323
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8983,
+      "land_water_iou": 0.9713,
+      "max_jacobian_anisotropy": 1.1446,
+      "overlay_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\delhi_sultanate_1340_iqtas\\calib_delhi_sultanate_1340_iqtas.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "delhi_sultanate_1340_iqtas",
+      "report_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\delhi_sultanate_1340_iqtas\\gcp_report_delhi_sultanate_1340_iqtas.json",
+      "rms_px": 1.851,
+      "verified_at": "2026-12-03T12:48:09.670Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\delhi_sultanate_1340_iqtas\\gcp_report_delhi_sultanate_1340_iqtas.json.water_params.json",
+      "worst_tile_median_px": 2,
+      "worst_tile_recall_3px": 0.7545
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9645,
+      "land_water_iou": 0.9854,
+      "max_jacobian_anisotropy": 1.0992,
+      "overlay_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\british_india_1920_divisions/calib_british_india_1920_divisions.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "british_india_1920_divisions",
+      "report_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\british_india_1920_divisions/gcp_report_british_india_1920_divisions.json",
+      "rms_px": 1.54,
+      "verified_at": "2026-12-03T12:50:20.687Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\british_india_1920_divisions\\gcp_report_british_india_1920_divisions.json.water_params.json",
+      "worst_tile_median_px": 2,
+      "worst_tile_recall_3px": 0.7778
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9176,
+      "land_water_iou": 0.9755,
+      "max_jacobian_anisotropy": 1.1364,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_082a_mughal_1605\\calib_schwartzberg_082a_mughal_1605.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "schwartzberg_082a_mughal_1605",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_082a_mughal_1605\\gcp_report_schwartzberg_082a_mughal_1605.json",
+      "rms_px": 0.644,
+      "verified_at": "2026-12-03T14:18:57.890Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_082a_mughal_1605\\gcp_report_schwartzberg_082a_mughal_1605.json.water_params.json",
+      "worst_tile_median_px": 1.707,
+      "worst_tile_recall_3px": 0.6106
+    }
+  ],
+  "approved_at": "2026-12-03T16:13:30.425Z",
+  "auditor_conv_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+  "auditor_role": "viscount_subadmin_auditor",
+  "inspected_blind_overlays": [
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\kanauj_triangle_800_svg\\kanauj_triangle_800_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\kanauj_triangle_800_svg\\kanauj_triangle_800_svg_zoom_crops.png",
+      "notes": "Inspected calib (LOO=0.64px, IoU=98.8%), blind_blend and Zoom 1-4: Rashtrakuta, Gurjara-Pratihara and Pala curved SVG extents lock cleanly across Kanauj, Nalanda, Chandelas, Narmada/Tapi, Ellora and Manyakheta with simplify_tol_deg=0.0, zero holes and zero pixelation.",
+      "plate_id": "kanauj_triangle_800_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1525_joppen_svg\\india_1525_joppen_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1525_joppen_svg\\india_1525_joppen_svg_zoom_crops.png",
+      "notes": "Inspected calib (LOO=1.40px, IoU=98.9%), blind_blend and Zoom 1-4: all 16 filled SVG territories including five Deccan taraf sultanates (Ahmadnagar, Berar, Bidar, Bijapur, Golconda), Vijayanagara, Lodi Delhi, Malwa, Khandesh, Gujarat, Rajputana, Gondwana, Orissa, Bengal and Kashmir align dead-center along Tapti, Bhima, Tungabhadra and Chambal with zero holes or simplification.",
+      "plate_id": "india_1525_joppen_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1805_joppen_svg\\india_1805_joppen_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1805_joppen_svg\\india_1805_joppen_svg_zoom_crops.png",
+      "notes": "Inspected calib (LOO=0.92px, IoU=98.4%), blind_blend and Zoom 1-4: all 22 Joppen 1805 polities including EIC Presidencies, Maratha Confederacy, Gwalior (Scindia), Indore (Holkar), Baroda (Gaekwad), Alwar, Bharatpur, Rampur, Oudh, Nepal, Cooch Behar, Sikh Empire, Sind, Bahawalpur, Rajputana, Hyderabad, Kurnool, Mysore, Cochin, Travancore and Goa track dashed borders dead-center with simplify_tol_deg=0.0 and zero interior voids.",
+      "plate_id": "india_1805_joppen_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\chola_mandalams_11c_svg\\chola_mandalams_11c_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\chola_mandalams_11c_svg\\chola_mandalams_11c_svg_zoom_crops.png",
+      "notes": "Inspected calib (LOO=2.27px, IoU=94.1%), blind_blend and Zoom 1-4: all 19 divisions including 9 Chola mandalams (Marayapadi, Jayangondachola, Nulambapadi, Tadigaipadi, Gangapadi, Kongu, Chola, Rajaraja-pandi, Mummudichola), Ratta Padi, Chera Kingdom and 8 organic checkered Kerala chieftaincies lock sub-pixel at hr_scale=11 with simplify_tol_deg=0.0 and zero unsplit patterned borders.",
+      "plate_id": "chola_mandalams_11c_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1760_maratha_svg\\india_1760_maratha_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1760_maratha_svg\\india_1760_maratha_svg_zoom_crops.png",
+      "notes": "Inspected calib (LOO=0.84px, IoU=99.1%), blind_blend and Zoom 1-4: all 7 shaded 1760 SVG realms (Durrani Punjab/Multan/Sind, Maratha Confederacy, Awadh, Bengal Subah with Calcutta dot cleanly east of Hooghly border, Hyderabad/Carnatic, Mysore and Travancore) track dashed Lucknow, Benares, Patna, Plassey and Cuttack borders dead-center with simplify_tol_deg=0.0 and zero interior holes.",
+      "plate_id": "india_1760_maratha_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1605_mughal_subahs_svg\\india_1605_mughal_subahs_svg_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1605_mughal_subahs_svg\\india_1605_mughal_subahs_svg_zoom_crops.png",
+      "notes": "Round 2 verified on blind_blend and Zoom 1-4: Bidar Sultanate enclosed diamond polygon between Ahmadnagar, Bijapur and Golconda along Bhima river SW of Bidar is cleanly restored with zero interior voids; all 8 units (Mughal 1605 Core, Ahmadnagar, Bidar, Bijapur, Golconda, Vijayanagara Chandragiri, Nayakas/Poligars, Portuguese Goa) align dead-center at simplify_tol_deg=0.0, and plate_manifest.json5 accurately documents internal Subah compositing from schwartzberg_083c_mughal_1707.",
+      "plate_id": "india_1605_mughal_subahs_svg"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maratha_confederacy_1760_subas\\maratha_confederacy_1760_subas_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maratha_confederacy_1760_subas\\maratha_confederacy_1760_subas_zoom_crops.png",
+      "notes": "Round 2 verified on blind_blend and Zoom 1-4: stray purple Bengal triangle on Maratha Bundelkhand/Bhonsale border removed; Assam/Eastern Himalayan Frontier split cleanly from Bengal Subah along E-W black line; Multan/Upper Indus lobe split cleanly from Thatta (Sind); all 20 polities incl. all 5 Maratha houses (Scindia, Holkar, Bhonsale, Gaekwad, Peshwa), Bhopal, Bundelkhand, Nizam, Mysore, Rajput States, Awadh and Cutch align cleanly at simplify_tol_deg=0.0 with zero holes.",
+      "plate_id": "maratha_confederacy_1760_subas"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\british_india_1920_divisions\\british_india_1920_divisions_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\british_india_1920_divisions\\british_india_1920_divisions_zoom_crops.png",
+      "notes": "Round 2 verified on calib (LOO=1.54px, IoU=98.5%, 38.5N bbox), blind_blend and Zoom 1-4: full Jammu and Kashmir (up to Mintaka/Aksai Chin) and NWFP (Chitral/Swat/Waziristan) completely intact with zero top truncation; all 38 major provinces and princely states cleanly separated (Sind, Kutch, Kathiawar, Baroda, Bombay, Travancore, Cochin, Madras, Bahawalpur, Punjab States, Punjab, Assam, Manipur, Bengal, Tripura, Cooch Behar, British Baluchistan, Baluchistan States, Sironj and Banswara-Jhalawar enclaves); UP/Rajputana border hole fixed and all Nicobar Islands included at simplify_tol_deg=0.0.",
+      "plate_id": "british_india_1920_divisions"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\delhi_sultanate_1340_iqtas\\delhi_sultanate_1340_iqtas_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\delhi_sultanate_1340_iqtas\\delhi_sultanate_1340_iqtas_zoom_crops.png",
+      "notes": "Round 2 verified on blind_blend and Zoom 1-4: HSV crimson-ink isolation completely eliminated all black hachure/text shredding and 20-60px drift; continuous crimson Tughluq boundary locks sub-pixel around Peshawar/Attok/Kangra/Multan/Uch, Mewar/Chitor/Malwa/Ujjain/Mandu, Gujarat/Kathiawar/Cambay/Ahmadabad (zero voids), Deccan/Daulatabad and Telingana/Warangal (zero Khandesh/Berar bleed), and Bihar/Bengal/Lakhnauti/Chittagong at simplify_tol_deg=0.0, with unbordered non-Delhi realms cleanly left unassigned for atlas_defacto.",
+      "plate_id": "delhi_sultanate_1340_iqtas"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_097a_admin_1857\\schwartzberg_097a_admin_1857_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_097a_admin_1857\\schwartzberg_097a_admin_1857_zoom_crops.png",
+      "notes": "Inspected calib (LOO=0.53px, IoU=97.8%), blind_blend and Zoom 1-4: all 31 authentic 1857 Schwartzberg 097a administrative divisions (Jammu and Kashmir, Punjab, Cis-Sutlej/Hill States, Bahawalpur, Sind, Khairpur, Cutch, Kathiawar/Baroda/Gujarat, Rajputana, North-Western Provinces, Oudh, Central India, Bhopal, Saugor/Nerbudda/Nagpur, Bombay, Berar, Hyderabad, Chota Nagpur/Orissa, Bastar/Jeypore, Bengal, Assam/Cachar, Manipur, Hill Tipperah, Nepal, Sikkim, Bhutan, Madras, Mysore, Coorg, Travancore/Cochin, Ceylon) lock dead-center with simplify_tol_deg=0.0, zero holes and Burma cleanly excluded.",
+      "plate_id": "schwartzberg_097a_admin_1857"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\joppen_350ce_gupta\\joppen_350ce_gupta_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\joppen_350ce_gupta\\joppen_350ce_gupta_zoom_crops.png",
+      "notes": "Round 2 verified on blind_blend and Zoom 1-4: all 4 Round 1 defects cleanly resolved—Kingdom of Kashmir locks dead-center along western/northern 35-36N peak/eastern Ladakh dotted borders (Zoom 1/4); Madraka/Yaudheya, Protected Frontier Tribes (incl. Arjunayana), and Gupta Empire track exact dotted borders with zero south/west bleed (Zoom 2-3); Western Satraps restores full Sindh, Cutch, Surashtra/Junagarh/Valabhi, Malwa/Ujjain and Abhira strictly north of Narbada/Cambay; Gupta Empire tracks cleanly east of 90E without graticule chop and separates Samatata cleanly at simplify_tol_deg=0.0.",
+      "plate_id": "joppen_350ce_gupta"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maurya_250bce_joppen\\maurya_250bce_joppen_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maurya_250bce_joppen\\maurya_250bce_joppen_zoom_crops.png",
+      "notes": "Round 2 verified on blind_blend and Zoom 1-4: all 4 Round 1 defects cleanly resolved—Kashmir (Mauryan Province) locks dead-center along full yellow dotted perimeter (western edge, Srinagar, northern rim and eastern Ladakh ear) with zero 75E snapping or white-mountain tongue (Zoom 1/2/4); Ceded by Seleukus Nikator tracks exact NE dotted border past NIKATOR and Indus to Arabian Sea (Zoom 2-4); Southern Tamil Kingdoms tracks horizontal 13N dotted border above CHOLA all the way to east coast; Empire of Asoka restores full eastern Bengal/Chittagong tip at simplify_tol_deg=0.0 with zero holes.",
+      "plate_id": "maurya_250bce_joppen"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_083c_mughal_1707\\schwartzberg_083c_mughal_1707_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_083c_mughal_1707\\schwartzberg_083c_mughal_1707_zoom_crops.png",
+      "notes": "Inspected calib (LOO=0.59px, IoU=98.1%), blind_blend and Zoom 1-4: all 8 Schwartzberg 083c territories (Mughal Core 1605-1707, Gondwana/Eastern Tribal Chiefdoms, Subah Ahmadnagar/Aurangabad, Subah Bidar/Telingana, Subah Bijapur, Subah Golconda/Haidarabad, Subah Sira/Karnatak and Independent Southern Kingdoms) lock dead-center along black Deccan and red Mughal borders across heavy pink stippling with simplify_tol_deg=0.0, hr_scale=5 and zero holes.",
+      "plate_id": "schwartzberg_083c_mughal_1707"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_082a_mughal_1605\\schwartzberg_082a_mughal_1605_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_082a_mughal_1605\\schwartzberg_082a_mughal_1605_zoom_crops.png",
+      "notes": "Inspected calib (LOO=0.64px, IoU=97.5%), blind_blend and Zoom 1-4: all 18 Ain-i-Akbari Mughal Subahs (Kabul, Kashmir, Lahor, Multan, Tatta, Dehli, Ajmer, Agra, Awadh, Allahabad, Bihar, Bangala, Orisa, Gujarat, Malwa, Dandes/Khandesh, Barar, Ahmadnagar) plus 5 vassal states (Kangra, Mewar, Orchha, Jharkhand, Tippera) lock dead-center along red dashed Subah lines cleanly through revenue assessment squares and pink stippling at hr_scale=5, simplify_tol_deg=0.0 with zero holes or simplification.",
+      "plate_id": "schwartzberg_082a_mughal_1605"
+    }
+  ],
+  "inspected_overlay_pngs": [
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maurya_250bce_joppen\\maurya_250bce_joppen_blind_blend.png",
+      "notes": "Audited Round 2 Maurya 250 BCE blind_blend and zoom_crops: LOO=0.99px, IoU=98.5%, simplify_tol_deg=0.0, Kashmir/Nikator/13N Tamil dotted borders locked dead-center."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\joppen_350ce_gupta\\joppen_350ce_gupta_blind_blend.png",
+      "notes": "Audited Round 2 Gupta 350 CE blind_blend and zoom_crops: LOO=0.37px, IoU=96.9%, simplify_tol_deg=0.0, full Kashmir, Protected Tribes, Western Satraps, Gupta Core and Samatata locked cleanly."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\chola_mandalams_11c_svg\\chola_mandalams_11c_svg_blind_blend.png",
+      "notes": "Audited Chola 11c SVG blind_blend and zoom_crops: LOO=2.27px, IoU=94.1%, hr_scale=11, all 9 Chola mandalams and 8 organic checkered Kerala chieftaincies sub-pixel locked."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\delhi_sultanate_1340_iqtas\\delhi_sultanate_1340_iqtas_blind_blend.png",
+      "notes": "Audited Round 2 Delhi 1340 blind_blend and zoom_crops: LOO=1.85px, IoU=97.1%, HSV crimson isolation locked dead-center around Punjab/Malwa/Gujarat/Deccan/Telingana/Bengal."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1525_joppen_svg\\india_1525_joppen_svg_blind_blend.png",
+      "notes": "Audited Joppen 1525 SVG blind_blend and zoom_crops: LOO=1.40px, IoU=98.9%, all 16 filled polities incl. 5 Deccan taraf sultanates and Vijayanagara sub-pixel aligned."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_082a_mughal_1605\\schwartzberg_082a_mughal_1605_blind_blend.png",
+      "notes": "Audited Schwartzberg 082a Mughal 1605 blind_blend and zoom_crops: LOO=0.64px, IoU=97.5%, all 18 Ain-i-Akbari Subahs plus 5 vassals traced cleanly through revenue squares."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_083c_mughal_1707\\schwartzberg_083c_mughal_1707_blind_blend.png",
+      "notes": "Audited Schwartzberg 083c Mughal 1707 blind_blend and zoom_crops: LOO=0.59px, IoU=98.1%, all Aurangzeb Deccan Subahs and Gondwana traced cleanly through pink stippling."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maratha_confederacy_1760_subas\\maratha_confederacy_1760_subas_blind_blend.png",
+      "notes": "Audited Round 2 Maratha 1760 blind_blend and zoom_crops: LOO=0.58px, IoU=95.4%, all 5 Maratha houses plus Assam/Multan splits cleanly traced with zero stray segments."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_097a_admin_1857\\schwartzberg_097a_admin_1857_blind_blend.png",
+      "notes": "Audited Schwartzberg 097a 1857 blind_blend and zoom_crops: LOO=0.53px, IoU=97.8%, all 31 authentic 1857 EIC presidencies and princely states locked cleanly with Burma excluded."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\british_india_1920_divisions\\british_india_1920_divisions_blind_blend.png",
+      "notes": "Audited Round 2 British India 1920 blind_blend and zoom_crops: LOO=1.54px, IoU=98.5%, 38.5N bbox preserving full Jammu/Kashmir and NWFP plus all 38 provincial and princely splits."
+    }
+  ],
+  "inspected_visual_pngs": [
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\qa_visuals\\qa_indus_-300.png",
+      "notes": "Inspected INDUS -300 QA PNG (10 units, clean 1x1): Ceded by Seleukus Nikator clipped cleanly excluding AFG, Kashmir Mauryan Province, Empire of Asoka, Southern Tamil Kingdoms along 13N border, and Anuradhapura Ceylon."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\qa_visuals\\qa_indus_400.png",
+      "notes": "Inspected INDUS 400 QA PNG (17 units, clean 1x1): Gupta Direct Core, Samatata, Kingdom of Kashmir, Madraka/Yaudheya, Protected Frontier Tribes, Western Satraps, Empire of Rudrasena Vakataka, and Ceylon with zero box cuts."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\qa_visuals\\qa_indus_1000.png",
+      "notes": "Inspected INDUS 1000 QA PNG (65 units, clean 1x1): Ghaznavid, Gurjara-Pratihara, Pala, Western Chalukya seamlessly merged with Ratta Padi, Eastern Chalukyas, all 9 Chola mandalams and 8 Kerala chieftaincies with zero duplicate dynasties."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\qa_visuals\\qa_indus_1600.png",
+      "notes": "Inspected INDUS 1600 QA PNG (60 units, clean 1x1): all 18 Ain-i-Akbari Mughal Subahs plus 5 vassal states from Schwartzberg 082a composited cleanly with Gondwana, Ahmadnagar, Bidar, Bijapur, Golconda, Vijayanagara, Poligars, Goa and Ceylon."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\qa_visuals\\qa_indus_1700.png",
+      "notes": "Inspected INDUS 1700 QA PNG (56 units, clean 1x1): all 22 Aurangzeb Mughal Subahs combining 082a core Subahs with 083c Deccan Subahs (Ahmadnagar, Bidar, Bijapur, Golconda, Sira/Karnatak), Gondwana, Independent South and Ceylon."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\qa_visuals\\qa_indus_1820.png",
+      "notes": "Inspected INDUS 1820 QA PNG (39 units, clean 1x1): zero atlas_dejure or umbrella Princely States duplication; distinct EIC Presidencies, Maratha Confederacy, Sikh Empire, Durrani Indus Frontier, Rajputana, Hyderabad, Mysore, Oudh, Nepal and Ceylon."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\qa_visuals\\qa_indus_1900.png",
+      "notes": "Inspected INDUS 1900 QA PNG (41 units, enum=38/41, pop=288.05M, clean 2x1 Log10): pre-1901 Punjab Province, unified Bengal Presidency, named Princely States, 9 Ceylon provinces and clean density gradient with zero blank panels."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\qa_visuals\\qa_indus_1910.png",
+      "notes": "Inspected INDUS 1910 QA PNG (42 units, enum=41/42, pop=313.08M, clean 2x1 Log10): attested North-West Frontier Province (NWFP 1901+) cleanly split, Curzon Eastern Bengal & Assam vs Bengal with exact 1911 census totals, and full Jammu & Kashmir."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\qa_visuals\\qa_indus_1950.png",
+      "notes": "Inspected INDUS 1950 QA PNG (75 units, enum=75/75, pop=448.34M, clean 2x1 Log10): authentic post-Partition Part A/B/C Indian states, Pakistani provinces/states incl. NWFP and East Bengal, Nepal, Bhutan, Sikkim, Ceylon and Maldives."
+    },
+    {
+      "file": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\qa_visuals\\qa_indus_2026.png",
+      "notes": "Inspected INDUS 2026 QA PNG (937 units, enum=937/937, pop=1.915B, clean 2x1 Log10): seamless South Asia ADM2 district continuity across IND, PAK, BGD, NPL, BTN, LKA and MDV with crisp Log10 density and zero AFG/Burma spillover."
+    }
+  ],
+  "plate_audits": [
+    {
+      "audited_at": "2026-12-03T12:01:18.348Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\kanauj_triangle_800_svg\\kanauj_triangle_800_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected calib (LOO=0.64px, IoU=98.8%), blind_blend and Zoom 1-4: Rashtrakuta, Gurjara-Pratihara and Pala curved SVG extents lock cleanly across Kanauj, Nalanda, Chandelas, Narmada/Tapi, Ellora and Manyakheta with simplify_tol_deg=0.0, zero holes and zero pixelation.",
+      "plate_id": "kanauj_triangle_800_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\kanauj_triangle_800_svg\\kanauj_triangle_800_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T12:01:18.434Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1525_joppen_svg\\india_1525_joppen_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected calib (LOO=1.40px, IoU=98.9%), blind_blend and Zoom 1-4: all 16 filled SVG territories including five Deccan taraf sultanates (Ahmadnagar, Berar, Bidar, Bijapur, Golconda), Vijayanagara, Lodi Delhi, Malwa, Khandesh, Gujarat, Rajputana, Gondwana, Orissa, Bengal and Kashmir align dead-center along Tapti, Bhima, Tungabhadra and Chambal with zero holes or simplification.",
+      "plate_id": "india_1525_joppen_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1525_joppen_svg\\india_1525_joppen_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T12:01:18.613Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1805_joppen_svg\\india_1805_joppen_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected calib (LOO=0.92px, IoU=98.4%), blind_blend and Zoom 1-4: all 22 Joppen 1805 polities including EIC Presidencies, Maratha Confederacy, Gwalior (Scindia), Indore (Holkar), Baroda (Gaekwad), Alwar, Bharatpur, Rampur, Oudh, Nepal, Cooch Behar, Sikh Empire, Sind, Bahawalpur, Rajputana, Hyderabad, Kurnool, Mysore, Cochin, Travancore and Goa track dashed borders dead-center with simplify_tol_deg=0.0 and zero interior voids.",
+      "plate_id": "india_1805_joppen_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1805_joppen_svg\\india_1805_joppen_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T12:01:18.706Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\chola_mandalams_11c_svg\\chola_mandalams_11c_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected calib (LOO=2.27px, IoU=94.1%), blind_blend and Zoom 1-4: all 19 divisions including 9 Chola mandalams (Marayapadi, Jayangondachola, Nulambapadi, Tadigaipadi, Gangapadi, Kongu, Chola, Rajaraja-pandi, Mummudichola), Ratta Padi, Chera Kingdom and 8 organic checkered Kerala chieftaincies lock sub-pixel at hr_scale=11 with simplify_tol_deg=0.0 and zero unsplit patterned borders.",
+      "plate_id": "chola_mandalams_11c_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\chola_mandalams_11c_svg\\chola_mandalams_11c_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T12:01:18.792Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1760_maratha_svg\\india_1760_maratha_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected calib (LOO=0.84px, IoU=99.1%), blind_blend and Zoom 1-4: all 7 shaded 1760 SVG realms (Durrani Punjab/Multan/Sind, Maratha Confederacy, Awadh, Bengal Subah with Calcutta dot cleanly east of Hooghly border, Hyderabad/Carnatic, Mysore and Travancore) track dashed Lucknow, Benares, Patna, Plassey and Cuttack borders dead-center with simplify_tol_deg=0.0 and zero interior holes.",
+      "plate_id": "india_1760_maratha_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1760_maratha_svg\\india_1760_maratha_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T12:09:16.713Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1605_mughal_subahs_svg\\india_1605_mughal_subahs_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 verified on blind_blend and Zoom 1-4: Bidar Sultanate enclosed diamond polygon between Ahmadnagar, Bijapur and Golconda along Bhima river SW of Bidar is cleanly restored with zero interior voids; all 8 units (Mughal 1605 Core, Ahmadnagar, Bidar, Bijapur, Golconda, Vijayanagara Chandragiri, Nayakas/Poligars, Portuguese Goa) align dead-center at simplify_tol_deg=0.0, and plate_manifest.json5 accurately documents internal Subah compositing from schwartzberg_083c_mughal_1707.",
+      "plate_id": "india_1605_mughal_subahs_svg",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1605_mughal_subahs_svg\\india_1605_mughal_subahs_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T13:15:07.153Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maratha_confederacy_1760_subas\\maratha_confederacy_1760_subas_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 verified on blind_blend and Zoom 1-4: stray purple Bengal triangle on Maratha Bundelkhand/Bhonsale border removed; Assam/Eastern Himalayan Frontier split cleanly from Bengal Subah along E-W black line; Multan/Upper Indus lobe split cleanly from Thatta (Sind); all 20 polities incl. all 5 Maratha houses (Scindia, Holkar, Bhonsale, Gaekwad, Peshwa), Bhopal, Bundelkhand, Nizam, Mysore, Rajput States, Awadh and Cutch align cleanly at simplify_tol_deg=0.0 with zero holes.",
+      "plate_id": "maratha_confederacy_1760_subas",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maratha_confederacy_1760_subas\\maratha_confederacy_1760_subas_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T13:15:07.241Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\british_india_1920_divisions\\british_india_1920_divisions_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 verified on calib (LOO=1.54px, IoU=98.5%, 38.5N bbox), blind_blend and Zoom 1-4: full Jammu and Kashmir (up to Mintaka/Aksai Chin) and NWFP (Chitral/Swat/Waziristan) completely intact with zero top truncation; all 38 major provinces and princely states cleanly separated (Sind, Kutch, Kathiawar, Baroda, Bombay, Travancore, Cochin, Madras, Bahawalpur, Punjab States, Punjab, Assam, Manipur, Bengal, Tripura, Cooch Behar, British Baluchistan, Baluchistan States, Sironj and Banswara-Jhalawar enclaves); UP/Rajputana border hole fixed and all Nicobar Islands included at simplify_tol_deg=0.0.",
+      "plate_id": "british_india_1920_divisions",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\british_india_1920_divisions\\british_india_1920_divisions_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T13:35:07.133Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\delhi_sultanate_1340_iqtas\\delhi_sultanate_1340_iqtas_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 verified on blind_blend and Zoom 1-4: HSV crimson-ink isolation completely eliminated all black hachure/text shredding and 20-60px drift; continuous crimson Tughluq boundary locks sub-pixel around Peshawar/Attok/Kangra/Multan/Uch, Mewar/Chitor/Malwa/Ujjain/Mandu, Gujarat/Kathiawar/Cambay/Ahmadabad (zero voids), Deccan/Daulatabad and Telingana/Warangal (zero Khandesh/Berar bleed), and Bihar/Bengal/Lakhnauti/Chittagong at simplify_tol_deg=0.0, with unbordered non-Delhi realms cleanly left unassigned for atlas_defacto.",
+      "plate_id": "delhi_sultanate_1340_iqtas",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\delhi_sultanate_1340_iqtas\\delhi_sultanate_1340_iqtas_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T13:35:07.264Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_097a_admin_1857\\schwartzberg_097a_admin_1857_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected calib (LOO=0.53px, IoU=97.8%), blind_blend and Zoom 1-4: all 31 authentic 1857 Schwartzberg 097a administrative divisions (Jammu and Kashmir, Punjab, Cis-Sutlej/Hill States, Bahawalpur, Sind, Khairpur, Cutch, Kathiawar/Baroda/Gujarat, Rajputana, North-Western Provinces, Oudh, Central India, Bhopal, Saugor/Nerbudda/Nagpur, Bombay, Berar, Hyderabad, Chota Nagpur/Orissa, Bastar/Jeypore, Bengal, Assam/Cachar, Manipur, Hill Tipperah, Nepal, Sikkim, Bhutan, Madras, Mysore, Coorg, Travancore/Cochin, Ceylon) lock dead-center with simplify_tol_deg=0.0, zero holes and Burma cleanly excluded.",
+      "plate_id": "schwartzberg_097a_admin_1857",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_097a_admin_1857\\schwartzberg_097a_admin_1857_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T14:38:25.547Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\joppen_350ce_gupta\\joppen_350ce_gupta_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 verified on blind_blend and Zoom 1-4: all 4 Round 1 defects cleanly resolved—Kingdom of Kashmir locks dead-center along western/northern 35-36N peak/eastern Ladakh dotted borders (Zoom 1/4); Madraka/Yaudheya, Protected Frontier Tribes (incl. Arjunayana), and Gupta Empire track exact dotted borders with zero south/west bleed (Zoom 2-3); Western Satraps restores full Sindh, Cutch, Surashtra/Junagarh/Valabhi, Malwa/Ujjain and Abhira strictly north of Narbada/Cambay; Gupta Empire tracks cleanly east of 90E without graticule chop and separates Samatata cleanly at simplify_tol_deg=0.0.",
+      "plate_id": "joppen_350ce_gupta",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\joppen_350ce_gupta\\joppen_350ce_gupta_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T14:48:34.475Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maurya_250bce_joppen\\maurya_250bce_joppen_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 verified on blind_blend and Zoom 1-4: all 4 Round 1 defects cleanly resolved—Kashmir (Mauryan Province) locks dead-center along full yellow dotted perimeter (western edge, Srinagar, northern rim and eastern Ladakh ear) with zero 75E snapping or white-mountain tongue (Zoom 1/2/4); Ceded by Seleukus Nikator tracks exact NE dotted border past NIKATOR and Indus to Arabian Sea (Zoom 2-4); Southern Tamil Kingdoms tracks horizontal 13N dotted border above CHOLA all the way to east coast; Empire of Asoka restores full eastern Bengal/Chittagong tip at simplify_tol_deg=0.0 with zero holes.",
+      "plate_id": "maurya_250bce_joppen",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maurya_250bce_joppen\\maurya_250bce_joppen_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:07:58.785Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_083c_mughal_1707\\schwartzberg_083c_mughal_1707_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected calib (LOO=0.59px, IoU=98.1%), blind_blend and Zoom 1-4: all 8 Schwartzberg 083c territories (Mughal Core 1605-1707, Gondwana/Eastern Tribal Chiefdoms, Subah Ahmadnagar/Aurangabad, Subah Bidar/Telingana, Subah Bijapur, Subah Golconda/Haidarabad, Subah Sira/Karnatak and Independent Southern Kingdoms) lock dead-center along black Deccan and red Mughal borders across heavy pink stippling with simplify_tol_deg=0.0, hr_scale=5 and zero holes.",
+      "plate_id": "schwartzberg_083c_mughal_1707",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_083c_mughal_1707\\schwartzberg_083c_mughal_1707_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:15:50.497Z",
+      "auditor_id": "782d45e6-2e1e-4e00-9085-af90b385a0b5",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_082a_mughal_1605\\schwartzberg_082a_mughal_1605_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected calib (LOO=0.64px, IoU=97.5%), blind_blend and Zoom 1-4: all 18 Ain-i-Akbari Mughal Subahs (Kabul, Kashmir, Lahor, Multan, Tatta, Dehli, Ajmer, Agra, Awadh, Allahabad, Bihar, Bangala, Orisa, Gujarat, Malwa, Dandes/Khandesh, Barar, Ahmadnagar) plus 5 vassal states (Kangra, Mewar, Orchha, Jharkhand, Tippera) lock dead-center along red dashed Subah lines cleanly through revenue assessment squares and pink stippling at hr_scale=5, simplify_tol_deg=0.0 with zero holes or simplification.",
+      "plate_id": "schwartzberg_082a_mughal_1605",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_082a_mughal_1605\\schwartzberg_082a_mughal_1605_zoom_crops.png"
+    }
+  ],
+  "plate_manifest": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/plate_manifest.json5",
+  "region": "INDUS",
+  "round": 1,
+  "schema_version": "8.0_harbinger_vlm",
+  "status": "APPROVED",
+  "traced_overlays": [
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\kanauj_triangle_800_svg\\kanauj_triangle_800_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        1992,
+        1896
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 6.135,
+      "overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\kanauj_triangle_800_svg\\kanauj_triangle_800_svg_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\kanauj_triangle_800_svg\\trace_report_kanauj_triangle_800_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:53:04.879Z",
+      "year": 800,
+      "zoom_crops_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\kanauj_triangle_800_svg\\kanauj_triangle_800_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1525_joppen_svg\\india_1525_joppen_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        1730,
+        2155
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 7.917,
+      "overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1525_joppen_svg\\india_1525_joppen_svg_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1525_joppen_svg\\trace_report_india_1525_joppen_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:53:04.996Z",
+      "year": 1500,
+      "zoom_crops_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1525_joppen_svg\\india_1525_joppen_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1805_joppen_svg\\india_1805_joppen_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        1970,
+        2280
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 5.954,
+      "overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1805_joppen_svg\\india_1805_joppen_svg_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1805_joppen_svg\\trace_report_india_1805_joppen_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:53:05.196Z",
+      "year": 1800,
+      "zoom_crops_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1805_joppen_svg\\india_1805_joppen_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1760_maratha_svg\\india_1760_maratha_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        1672,
+        1928
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 6.475,
+      "overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1760_maratha_svg\\india_1760_maratha_svg_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1760_maratha_svg\\trace_report_india_1760_maratha_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:55:45.365Z",
+      "year": 1760,
+      "zoom_crops_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1760_maratha_svg\\india_1760_maratha_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\chola_mandalams_11c_svg\\chola_mandalams_11c_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 11,
+      "native_hr_resolution": [
+        2299,
+        2013
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 24.766,
+      "overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\chola_mandalams_11c_svg\\chola_mandalams_11c_svg_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\chola_mandalams_11c_svg\\trace_report_chola_mandalams_11c_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:57:28.126Z",
+      "year": 1100,
+      "zoom_crops_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\chola_mandalams_11c_svg\\chola_mandalams_11c_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1605_mughal_subahs_svg\\india_1605_mughal_subahs_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        1730,
+        2155
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 7.917,
+      "overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1605_mughal_subahs_svg\\india_1605_mughal_subahs_svg_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1605_mughal_subahs_svg\\trace_report_india_1605_mughal_subahs_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T12:08:28.968Z",
+      "year": 1600,
+      "zoom_crops_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\india_1605_mughal_subahs_svg\\india_1605_mughal_subahs_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maratha_confederacy_1760_subas\\maratha_confederacy_1760_subas_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        1492,
+        1084
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 4.221,
+      "overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maratha_confederacy_1760_subas\\maratha_confederacy_1760_subas_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/maratha_confederacy_1760_subas/trace_report_maratha_confederacy_1760_subas.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maratha_confederacy_1760_subas\\harbinger_params_iter5.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T13:06:15.397Z",
+      "year": 1750,
+      "zoom_crops_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maratha_confederacy_1760_subas\\maratha_confederacy_1760_subas_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\british_india_1920_divisions\\british_india_1920_divisions_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        1824,
+        1656
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 3.641,
+      "overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\british_india_1920_divisions\\british_india_1920_divisions_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/british_india_1920_divisions/trace_report_british_india_1920_divisions.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\british_india_1920_divisions\\harbinger_params_iter3.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T13:11:56.392Z",
+      "year": 1920,
+      "zoom_crops_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\british_india_1920_divisions\\british_india_1920_divisions_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_097a_admin_1857\\schwartzberg_097a_admin_1857_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        2016,
+        1812
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 5.468,
+      "overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_097a_admin_1857\\schwartzberg_097a_admin_1857_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/schwartzberg_097a_admin_1857/trace_report_schwartzberg_097a_admin_1857.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_097a_admin_1857\\harbinger_params_iter4.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T13:23:54.760Z",
+      "year": 1850,
+      "zoom_crops_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_097a_admin_1857\\schwartzberg_097a_admin_1857_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\delhi_sultanate_1340_iqtas\\delhi_sultanate_1340_iqtas_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 3,
+      "native_hr_resolution": [
+        1368,
+        1296
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 2.928,
+      "overlay_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\delhi_sultanate_1340_iqtas\\delhi_sultanate_1340_iqtas_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/INDUS/_shared/subadmin/georef/delhi_sultanate_1340_iqtas/trace_report_delhi_sultanate_1340_iqtas.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\delhi_sultanate_1340_iqtas\\harbinger_params_iter2.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T13:32:34.367Z",
+      "year": 1300,
+      "zoom_crops_png": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\delhi_sultanate_1340_iqtas\\delhi_sultanate_1340_iqtas_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\joppen_350ce_gupta\\joppen_350ce_gupta_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        1872,
+        2112
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 7.442,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\joppen_350ce_gupta\\joppen_350ce_gupta_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\joppen_350ce_gupta\\trace_report_joppen_350ce_gupta.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\joppen_350ce_gupta\\harbinger_params_iter9.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T14:36:32.429Z",
+      "year": 400,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\joppen_350ce_gupta\\joppen_350ce_gupta_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maurya_250bce_joppen\\maurya_250bce_joppen_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        1824,
+        1728
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 3.631,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maurya_250bce_joppen\\maurya_250bce_joppen_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maurya_250bce_joppen\\trace_report_maurya_250bce_joppen.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maurya_250bce_joppen\\harbinger_params_iter11.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T14:46:21.273Z",
+      "year": -300,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\maurya_250bce_joppen\\maurya_250bce_joppen_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_083c_mughal_1707\\schwartzberg_083c_mughal_1707_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        2225,
+        2040
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 7.127,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_083c_mughal_1707\\schwartzberg_083c_mughal_1707_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_083c_mughal_1707\\trace_report_schwartzberg_083c_mughal_1707.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_083c_mughal_1707\\harbinger_params_iter10.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:06:43.114Z",
+      "year": 1700,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_083c_mughal_1707\\schwartzberg_083c_mughal_1707_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_082a_mughal_1605\\schwartzberg_082a_mughal_1605_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        2185,
+        1895
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 7.022,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_082a_mughal_1605\\schwartzberg_082a_mughal_1605_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_082a_mughal_1605\\trace_report_schwartzberg_082a_mughal_1605.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_082a_mughal_1605\\harbinger_params_iter5.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:13:12.583Z",
+      "year": 1595,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\INDUS\\_shared\\subadmin_hgis\\georef\\schwartzberg_082a_mughal_1605\\schwartzberg_082a_mughal_1605_zoom_crops.png"
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "worker_conv_id": "aa0378c3-f254-4d30-9900-b28166808f60",
+  "worker_role": "viscount_subadmin_worker"
+}

@@ -1,0 +1,20 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_by": "coordinator",
+  "figures": [
+    {
+      "file": "fig1_vedic_period_spatial.png",
+      "notes": "Optically verified Lambert Azimuthal Equal-Area spatial map across n=5.905 enriched settlements with crisp vector submasks, non-overlapping in-bounds callouts (Rajgir (55.000), Kaushambi (48.000), Varanasi (42.000)), and clean below-spine legend.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    },
+    {
+      "file": "fig2_vedic_period_demography.png",
+      "notes": "Optically verified 2-panel demographic trajectory and Zipf rank-size hierarchy across n=5.905 settlements (alpha=0,85, R^2=0,97) with human log ticks and zero legend occlusion.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_by": "coordinator",
+  "figures": [
+    {
+      "file": "fig1_gupta_empire_and_later_guptas_spatial.png",
+      "notes": "Optically verified Lambert Azimuthal Equal-Area spatial map across n=12.898 enriched settlements with crisp vector submasks, non-overlapping in-bounds callouts (Patna (175.000), Kannauj (140.000), Ujjain (95.000)), and clean below-spine legend.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    },
+    {
+      "file": "fig2_gupta_empire_and_later_guptas_demography.png",
+      "notes": "Optically verified 2-panel demographic trajectory and Zipf rank-size hierarchy across n=12.898 settlements (alpha=0,87, R^2=0,96) with human log ticks and zero legend occlusion.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    }
+  ]
+}

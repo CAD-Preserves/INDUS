@@ -1,0 +1,739 @@
+{
+  "chapter": "pakistan_until_british_rule",
+  "pdf_count": 15,
+  "bib_count": 35,
+  "refs": [
+    {
+      "title": "The southern Central Asian mountains as an ancient agricultural mixing zone: new archaeobotanical data from Barikot in the Swat valley of Pakistan",
+      "authors": [
+        "Robert Nicholas Spengler",
+        "Li Tang",
+        "Ayushi Nayak",
+        "Nicole L. Boivin",
+        "Luca M. Olivieri"
+      ],
+      "year": 2020,
+      "doi": "10.1007/s00334-020-00798-8",
+      "url": "https://doi.org/10.1007/s00334-020-00798-8",
+      "journal": "Vegetation History and Archaeobotany",
+      "cited_by": 55,
+      "pdf_urls": [
+        "https://link.springer.com/content/pdf/10.1007/s00334-020-00798-8.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Spengler2020Southern",
+      "local_pdf": "Spengler2020Southern.pdf"
+    },
+    {
+      "title": "Secession and Security: Explaining State Strategy against Separatists",
+      "authors": [
+        "Ahsan I. Butt"
+      ],
+      "year": 2017,
+      "doi": "10.7591/cornell/9781501713941.001.0001",
+      "url": "https://doi.org/10.7591/cornell/9781501713941.001.0001",
+      "journal": "Cornell University Press eBooks",
+      "cited_by": 53,
+      "pdf_urls": [
+        "http://library.oapen.org/bitstream/20.500.12657/30763/1/642739.pdf",
+        "https://library.oapen.org/bitstream/20.500.12657/30763/1/642739.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Butt2017Secession"
+    },
+    {
+      "title": "The Frontier in British India: Space, Science, and Power in the Nineteenth Century",
+      "authors": [
+        "Thomas Simpson"
+      ],
+      "year": 2020,
+      "doi": "10.1017/9781108879156",
+      "url": "https://doi.org/10.1017/9781108879156",
+      "journal": "Cambridge University Press eBooks",
+      "cited_by": 49,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/680D001A3A52E4E7BEDB7E0392F595CC/9781108840194c1_21-69.pdf/borders.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Simpson2020Frontier"
+    },
+    {
+      "title": "Secession and Security: Explaining State Strategy against Separatists",
+      "authors": [
+        "Ahsan I. Butt"
+      ],
+      "year": 2017,
+      "doi": "10.7298/de9p-nx78",
+      "url": "https://doi.org/10.7298/de9p-nx78",
+      "journal": "Project Muse (Johns Hopkins University)",
+      "cited_by": 40,
+      "pdf_urls": [
+        "https://bvbr.bib-bvb.de:443/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=030043665&sequence=000001&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA"
+      ],
+      "type": "article",
+      "bib_key": "Butt2017Secessionb"
+    },
+    {
+      "title": "3. Non-Buddhist Customs of Buddhist People: Visual and Archaeological Evidence from North-West Pakistan",
+      "authors": [
+        "Anna Filigenzi"
+      ],
+      "year": 2019,
+      "doi": "10.1515/9783110413083-003",
+      "url": "https://doi.org/10.1515/9783110413083-003",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 25,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110413083-003/pdf",
+        "https://unora.unior.it/bitstream/11574/160919/2/2019%20Non%20Buddhist%20customs%20of%20Buddhist%20people%20OK.pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Filigenzi2019Buddhist"
+    },
+    {
+      "title": "New exploration in the Chitral Valley, Pakistan: an extension of the Gandharan Grave culture",
+      "authors": [
+        "Ihsan Ali",
+        "Cathy M. Batt",
+        "Robin A. E. Coningham",
+        "Ruth Young"
+      ],
+      "year": 2002,
+      "doi": "10.1017/s0003598x00091055",
+      "url": "https://doi.org/10.1017/s0003598x00091055",
+      "journal": "Antiquity",
+      "cited_by": 16,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F77072128635A4E27E60C74A67A9E9D6/S0003598X00091055a.pdf/div-class-title-new-exploration-in-the-chitral-valley-pakistan-an-extension-of-the-gandharan-grave-culture-div.pdf",
+        "https://durham-repository.worktribe.com/file/1597554/1/Published%20Journal%20Article",
+        "http://antiquity.ac.uk/Ant/076/0647/Ant0760647.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Ali2002Exploratio"
+    },
+    {
+      "title": "Baloch nationalism: Its origin and development up to 1980.",
+      "authors": [
+        "Taj Mohammad Breseeg"
+      ],
+      "year": 2001,
+      "doi": "10.25501/soas.00028791",
+      "url": "https://doi.org/10.25501/soas.00028791",
+      "journal": "OpenGrey (Institut de l'Information Scientifique et Technique)",
+      "cited_by": 16,
+      "pdf_urls": [
+        "https://eprints.soas.ac.uk/28791/1/10672959.pdf",
+        "http://hdl.handle.net/10068/582910"
+      ],
+      "type": "dissertation",
+      "bib_key": "Breseeg2001Baloch"
+    },
+    {
+      "title": "Stoneyards and Artists in Gandhara The Buddhist Stupa of Saidu Sharif I, Swat (c. 50 CE)",
+      "authors": [
+        "Luca M. Olivieri"
+      ],
+      "year": 2022,
+      "doi": "10.30687/978-88-6969-578-0",
+      "url": "https://doi.org/10.30687/978-88-6969-578-0",
+      "journal": "Marco Polo",
+      "cited_by": 14,
+      "pdf_urls": [
+        "http://ecf.unive.it/it/edizioni4/libri/978-88-6969-577-3/table"
+      ],
+      "type": "book",
+      "bib_key": "Olivieri2022Stoneyards"
+    },
+    {
+      "title": "Hydro-Technologies of Mehrgarh, Baluchistan and Indus Valley Civilizations, Punjab, Pakistan (ca. 7000–1500 BC)",
+      "authors": [
+        "Saifullah Khan",
+        "Nese Yilmaz",
+        "Mohammad Valipour",
+        "Andreas N. Angelakιs"
+      ],
+      "year": 2021,
+      "doi": "10.3390/w13202813",
+      "url": "https://doi.org/10.3390/w13202813",
+      "journal": "Water",
+      "cited_by": 14,
+      "pdf_urls": [
+        "https://www.mdpi.com/2073-4441/13/20/2813/pdf?version=1634707537"
+      ],
+      "type": "article",
+      "bib_key": "Khan2021Hydro"
+    },
+    {
+      "title": "Monumental Entrance to Gandharan Buddhist Architecture Stairs and Gates from Swat",
+      "authors": [
+        "Luca M. Olivieri",
+        "Elisa Iori"
+      ],
+      "year": 2021,
+      "doi": "10.30687/annor/2385-3042/2021/01/009",
+      "url": "https://doi.org/10.30687/annor/2385-3042/2021/01/009",
+      "journal": "Annali di Ca’ Foscari Serie orientale",
+      "cited_by": 11,
+      "pdf_urls": [
+        "http://ecf.unive.it/it/edizioni4/riviste/annali-di-ca-foscari-serie-orientale/2021/1/monumental-entrance-to-gandharan-buddhist-architec/table"
+      ],
+      "type": "article",
+      "bib_key": "Olivieri2021Monumental"
+    },
+    {
+      "title": "Pakistan: Civil-Military Relations in a Post-Colonial State",
+      "authors": [
+        "Ejaz Husain"
+      ],
+      "year": 2017,
+      "doi": "10.22146/pcd.25771",
+      "url": "https://doi.org/10.22146/pcd.25771",
+      "journal": "PCD Journal",
+      "cited_by": 10,
+      "pdf_urls": [
+        "https://jurnal.ugm.ac.id/pcd/article/download/25771/16335",
+        "https://journal.ugm.ac.id/pcd/article/download/25771/16335"
+      ],
+      "type": "article",
+      "bib_key": "Husain2017Pakistan",
+      "local_pdf": "Husain2017Pakistan.pdf"
+    },
+    {
+      "title": "An Urban Approach to the Archaeology of Buddhism in Gandhara: The Case of Barikot (Swat, Pakistan)",
+      "authors": [
+        "Elisa Iori"
+      ],
+      "year": 2023,
+      "doi": "10.1080/02666030.2023.2231671",
+      "url": "https://doi.org/10.1080/02666030.2023.2231671",
+      "journal": "South Asian Studies",
+      "cited_by": 8,
+      "pdf_urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/02666030.2023.2231671?needAccess=true&role=button",
+        "https://iris.unive.it/bitstream/10278/5078602/2/An%20Urban%20Approach%20to%20the%20Archaeology%20of%20Buddhism%20in%20Gandhara%20%20The%20Case%20of%20Barikot%20%20Swat%20%20Pakistan%20_compressed.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Iori2023Urban"
+    },
+    {
+      "title": "BEAUTY AND MYSTERY OF GANDHARA ART",
+      "authors": [
+        "Shahid Ahmad Rajput"
+      ],
+      "year": 2018,
+      "doi": "10.3126/researcher.v3i3.21546",
+      "url": "https://doi.org/10.3126/researcher.v3i3.21546",
+      "journal": "Researcher A Research Journal of Culture and Society",
+      "cited_by": 8,
+      "pdf_urls": [
+        "https://www.nepjol.info/index.php/RESEARCHER/article/download/21546/17639"
+      ],
+      "type": "article",
+      "bib_key": "Rajput2018Beauty",
+      "local_pdf": "Rajput2018Beauty.pdf"
+    },
+    {
+      "title": "Secession and Security: Explaining State Strategy against Separatists",
+      "authors": [
+        "Ahsan I. Butt"
+      ],
+      "year": 2019,
+      "doi": "10.7591/9781501713958",
+      "url": "https://doi.org/10.7591/9781501713958",
+      "journal": "Cornell University Press eBooks",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://doi.org/10.7591/9781501713958"
+      ],
+      "type": "book",
+      "bib_key": "Butt2019Secession"
+    },
+    {
+      "title": "Rock art in the Swat Valley, Pakistan",
+      "authors": [
+        "Badshah Sardar"
+      ],
+      "year": 2012,
+      "doi": "10.5334/aa.12306",
+      "url": "https://doi.org/10.5334/aa.12306",
+      "journal": "Ancient Asia",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://storage.googleapis.com/jnl-up-j-aa-files/journals/1/articles/43/submission/proof/43-1-358-1-10-20130124.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Sardar2012Rock",
+      "local_pdf": "Sardar2012Rock.pdf"
+    },
+    {
+      "title": "Chronotopic Narratives of Seven Gurus and Eleven Texts: A Medieval Buddhist Community of Female Tāntrikas in the Swat Valley of Pakistan",
+      "authors": [
+        "Ulrich Timme Kragh"
+      ],
+      "year": 2018,
+      "doi": "10.12797/cis.20.2018.02.02",
+      "url": "https://doi.org/10.12797/cis.20.2018.02.02",
+      "journal": "Cracow Indological Studies",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://journals.akademicka.pl/cis/article/download/379/383"
+      ],
+      "type": "article",
+      "bib_key": "Kragh2018Chronotopi",
+      "local_pdf": "Kragh2018Chronotopi.pdf"
+    },
+    {
+      "title": "The reclamation of Gandhara cultural heritage. Its uses in present-day Khyber-Pukhtunkhwa",
+      "authors": [
+        "Rafiullah Khan"
+      ],
+      "year": 2013,
+      "doi": "10.6092/issn.1973-9494/4187",
+      "url": "https://doi.org/10.6092/issn.1973-9494/4187",
+      "journal": "Conservation Science in Cultural Heritage",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://conservation-science.unibo.it/article/download/4187/3631"
+      ],
+      "type": "article",
+      "bib_key": "Khan2013Reclamatio",
+      "local_pdf": "Khan2013Reclamatio.pdf"
+    },
+    {
+      "title": "The ignored Dardic culture of Swat",
+      "authors": [
+        "Zubair Torwali"
+      ],
+      "year": 2015,
+      "doi": "10.5897/jlc2015.0308",
+      "url": "https://doi.org/10.5897/jlc2015.0308",
+      "journal": "Journal of Languages and Culture",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://academicjournals.org/journal/JLC/article-full-text-pdf/CBBA2D553114.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Torwali2015Ignored",
+      "local_pdf": "Torwali2015Ignored.pdf"
+    },
+    {
+      "title": "A spatial history of local dance and the dancing girls in the Swat Valley of Pakistan",
+      "authors": [
+        "Muhammad Salman Khan"
+      ],
+      "year": 2022,
+      "doi": "10.1080/19472498.2022.2050026",
+      "url": "https://doi.org/10.1080/19472498.2022.2050026",
+      "journal": "South Asian History and Culture",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/19472498.2022.2050026?needAccess=true"
+      ],
+      "type": "article",
+      "bib_key": "Khan2022Spatial"
+    },
+    {
+      "title": "Wine Cultures Gandhāra and Beyond",
+      "authors": [
+        "Claudia Antonetti",
+        "Bryan De Notariis",
+        "Marco Enrico"
+      ],
+      "year": 2024,
+      "doi": "10.30687/978-88-6969-816-3",
+      "url": "https://doi.org/10.30687/978-88-6969-816-3",
+      "journal": "Scholarly Repository",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://unora.unior.it/bitstream/11574/238444/1/2024%20Moscatelli%20Filigenzi%20Beyond%20the%20form.pdf",
+        "https://doi.org/10.30687/978-88-6969-816-3"
+      ],
+      "type": "book",
+      "bib_key": "Antonetti2024Wine"
+    },
+    {
+      "title": "The grey zones of antiquarian pursuits: The 1938 Barger expedition to the princely state of Swat",
+      "authors": [
+        "Rafiullah Khan"
+      ],
+      "year": 2023,
+      "doi": "10.1017/s0026749x22000312",
+      "url": "https://doi.org/10.1017/s0026749x22000312",
+      "journal": "Modern Asian Studies",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0F98DC1477A37CCF1EDDA882AC320D91/S0026749X22000312a.pdf/div-class-title-the-grey-zones-of-antiquarian-pursuits-the-1938-barger-expedition-to-the-princely-state-of-swat-div.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Khan2023Grey"
+    },
+    {
+      "title": "The threat of talibanisation of Pakistan : a case study of federally administered tribal areas (FATA) and north west frontier province (NWFP)",
+      "authors": [
+        "Syed Adnan Ali Shah Bukhari"
+      ],
+      "year": 2015,
+      "doi": "10.32657/10356/65418",
+      "url": "https://doi.org/10.32657/10356/65418",
+      "journal": "DR-NTU (Nanyang Technological University)",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://dr.ntu.edu.sg/bitstream/10356/65418/2/PhD%20Thesis%20Talibanisation%2009sept15.pdf"
+      ],
+      "type": "dissertation",
+      "bib_key": "Bukhari2015Threat"
+    },
+    {
+      "title": "Princes, subjects and Gandhi",
+      "authors": [
+        "Joya Chatterji"
+      ],
+      "year": 2017,
+      "doi": "10.4324/9781351237222-6",
+      "url": "https://doi.org/10.4324/9781351237222-6",
+      "journal": "Routledge eBooks",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.repository.cam.ac.uk/bitstream/1810/267286/1/CHATTERJI-BRN-FINAL-16-MAY-2017.pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Chatterji2017Princes",
+      "local_pdf": "Chatterji2017Princes.pdf"
+    },
+    {
+      "title": "A Numismatic History of Barikot: Catalogue and Analysis of the Coin Finds from the Excavations at Bīr-koṭ-ghwaṇḍai (Barikot), Swāt, Pakistan (1984–2022). With a contribution by Luca M. Olivieri",
+      "authors": [
+        "Ehsan Shavarebi"
+      ],
+      "year": 2025,
+      "doi": "10.2307/jj.30599548",
+      "url": "https://doi.org/10.2307/jj.30599548",
+      "journal": "Verlag der österreichischen Akademie der Wissenschaften eBooks",
+      "cited_by": 3,
+      "pdf_urls": [
+        "http://epub.oeaw.ac.at/?arp=9551-1inhalt"
+      ],
+      "type": "book",
+      "bib_key": "Shavarebi2025Numismatic"
+    },
+    {
+      "title": "Hidden in Plain Sight: The Unrecognized Contribution of the Survey of India in the Documentation of Ancient Settlements in Pakistan and India",
+      "authors": [
+        "Cameron A. Petrie",
+        "Junaid Abdul Jabbar",
+        "Abhayan",
+        "G. S.",
+        "Aftab Alam",
+        "Iban Berganzo‐Besga",
+        "Rosie Campbell",
+        "Francesc C. Conesa",
+        "Moazzam Durrani",
+        "Arnau Garcia‐Molsosa",
+        "Piet Gerrits",
+        "Adam S. Green",
+        "Lily M. Green",
+        "Jonas Gregório de Souza",
+        "Muhammad Hameed",
+        "Afifa Khan",
+        "Marco Madella",
+        "M. Waqar Mushtaq",
+        "Héctor A. Orengo",
+        "V. N. Prabhakar",
+        "S. V. Rajesh",
+        "David I. Redhouse",
+        "Rebecca C. Roberts",
+        "Mou Sarmah",
+        "Abdul Samad",
+        "Ravindra Nath Singh",
+        "Vikas K. Singh",
+        "Maria Suarez Moreno",
+        "Kuili Suganya",
+        "Jack Tomaney",
+        "Azadeh Vafadari",
+        "Vaneshree Vidyarthi"
+      ],
+      "year": 2025,
+      "doi": "10.1080/00934690.2025.2572881",
+      "url": "https://doi.org/10.1080/00934690.2025.2572881",
+      "journal": "Journal of Field Archaeology",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/00934690.2025.2572881?needAccess=true",
+        "https://biblio.vub.ac.be/vubirfiles/181220325/Hidden_in_Plain_Sight_The_Unrecognized_Contribution_of_the_Survey_of_India_in_the_Documentation_of_Ancient_Settlements_in_Pakistan_and_India.pdf",
+        "https://eprints.whiterose.ac.uk/id/eprint/233994/1/Hidden_in_Plain_Sight_The_Unrecognized_Contribution_of_the_Survey_of_India_in_the_Documentation_of_Ancient_Settlements_in_Pakistan_and_India.pdf",
+        "https://www.repository.cam.ac.uk/bitstreams/eabfbf24-2fa2-4e01-a3ce-4f9645f634a1/download"
+      ],
+      "type": "article",
+      "bib_key": "Petrie2025Hidden"
+    },
+    {
+      "title": "Ethnicity and nation-building in South Asia : case studies of the Baluch movement in Pakistan and the Khalistan movement in India",
+      "authors": [
+        "Rajshree Jetly"
+      ],
+      "year": 1999,
+      "doi": "10.25911/5d76368e8b850",
+      "url": "https://doi.org/10.25911/5d76368e8b850",
+      "journal": "ANU Open Research (Australian National University)",
+      "cited_by": 3,
+      "pdf_urls": [
+        "http://hdl.handle.net/1885/10919"
+      ],
+      "type": "dissertation",
+      "bib_key": "Jetly1999Ethnicity"
+    },
+    {
+      "title": "Ritual Deposits and Foundation of Cities in Indo-Greek Gandhāra",
+      "authors": [
+        "Elisa Iori"
+      ],
+      "year": 2021,
+      "doi": "10.1515/urbrel.17262513",
+      "url": "https://doi.org/10.1515/urbrel.17262513",
+      "journal": "Scholarly Repository",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://doi.org/10.1515/urbrel.17262513"
+      ],
+      "type": "dataset",
+      "bib_key": "Iori2021Ritual"
+    },
+    {
+      "title": "Management Prospective of Archaeological Tourism and Heritage Management in Taxila Valley Pakistan",
+      "authors": [
+        "Owais Khan",
+        "Adnan Ahmad Dogar",
+        "Syeda Tahira Azhar"
+      ],
+      "year": 2025,
+      "doi": "10.62345/jads.2025.14.1.76",
+      "url": "https://doi.org/10.62345/jads.2025.14.1.76",
+      "journal": "Journal of Asian Development Studies",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://poverty.com.pk/index.php/Journal/article/download/1110/946",
+        "https://poverty.com.pk/index.php/Journal/article/download/1110/371"
+      ],
+      "type": "article",
+      "bib_key": "Khan2025Management",
+      "local_pdf": "Khan2025Management.pdf"
+    },
+    {
+      "title": "Geochemical and Mineralogical Analysis of Wali-e-Swat Collection of Swat Museum, Pakistan and their Correlation with the Surrounding Geology",
+      "authors": [
+        "Amjad Khan",
+        "Abdul Hameed",
+        "Abdul Samad",
+        "Naveed Usman",
+        "Naveed Anjum",
+        "M Idrees"
+      ],
+      "year": 2026,
+      "doi": "10.70670/sra.v4i1.2503",
+      "url": "https://doi.org/10.70670/sra.v4i1.2503",
+      "journal": "Social science review archives.",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://policyjournalofms.com/index.php/6/article/download/2503/2426"
+      ],
+      "type": "article",
+      "bib_key": "Khan2026Geochemica",
+      "local_pdf": "Khan2026Geochemica.pdf"
+    },
+    {
+      "title": "Origin and Development of Settlement Pattern: Study of Urbanization in Pakistan",
+      "authors": [
+        "Mohammad Alam",
+        "Sajid Iqbal Badshah",
+        "Haq Nawaz"
+      ],
+      "year": 2025,
+      "doi": "10.63075/zn0fsx33",
+      "url": "https://doi.org/10.63075/zn0fsx33",
+      "journal": "Annual Methodological Archive Research Review",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.amresearchjournal.com/index.php/Journal/article/download/1070/1087"
+      ],
+      "type": "article",
+      "bib_key": "Alam2025Origin"
+    },
+    {
+      "title": "PILGRIMAGE MOBILITY IN GANDHĀRA: HOW MONASTIC NETWORKS MOVED PEOPLE, GOODS, AND IDEAS",
+      "authors": [
+        "Usman Bashir",
+        "Yuniu Li"
+      ],
+      "year": 2026,
+      "doi": "10.63320/phs.v74i3.573",
+      "url": "https://doi.org/10.63320/phs.v74i3.573",
+      "journal": "Journal of the Pakistan Historical Society",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://phs.com.pk/index.php/phs/article/download/573/238"
+      ],
+      "type": "article",
+      "bib_key": "Bashir2026Pilgrimage"
+    },
+    {
+      "title": "Wadudia School and Swat Museum: Lost Heritage of Swat",
+      "authors": [
+        "Ubaid Ullah"
+      ],
+      "year": 2023,
+      "doi": "10.47205/jdss.2023(4-ii)07",
+      "url": "https://doi.org/10.47205/jdss.2023(4-ii)07",
+      "journal": "Journal of Development and Social Sciences",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://ojs.jdss.org.pk/journal/article/download/437/328"
+      ],
+      "type": "article",
+      "bib_key": "Ullah2023Wadudia",
+      "local_pdf": "Ullah2023Wadudia.pdf"
+    },
+    {
+      "title": "The Transmission of the Four-Pointed Cape Motif: From Gandhāra to the East and West",
+      "authors": [
+        "Yicong Li"
+      ],
+      "year": 2022,
+      "doi": "10.15239/hijbs.05.01.02",
+      "url": "https://doi.org/10.15239/hijbs.05.01.02",
+      "journal": "Hualin International Journal of Buddhist Studies",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://glorisunglobalnetwork.org/wp-content/uploads/2023/06/hualin5.1_li.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Li2022Transmissi",
+      "local_pdf": "Li2022Transmissi.pdf"
+    },
+    {
+      "title": "Sang-tarash: the Legendry Master Sculptors of the Ancient Buddhist Sculptural Art of Gandhara in Taxila",
+      "authors": [
+        "Shabnam Bahar Malik"
+      ],
+      "year": 2011,
+      "doi": "10.5539/ass.v7n10p195",
+      "url": "https://doi.org/10.5539/ass.v7n10p195",
+      "journal": "Asian Social Science",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://ccsenet.org/journal/index.php/ass/article/download/12463/8750"
+      ],
+      "type": "article",
+      "bib_key": "Malik2011Sang",
+      "local_pdf": "Malik2011Sang.pdf"
+    },
+    {
+      "title": "Curriculum and History Reflections on the Pakistan Studies Text Books Taught in Khyber Pakhtunkhwa, Pakistan",
+      "authors": [
+        "Altaf Qadir",
+        "Sabeeha Sabeeha"
+      ],
+      "year": 2022,
+      "doi": "10.46422/jhss.v13i2.211",
+      "url": "https://doi.org/10.46422/jhss.v13i2.211",
+      "journal": "Journal of history and social sciences",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://jhss-uok.com/index.php/JHSS/article/download/211/119"
+      ],
+      "type": "article",
+      "bib_key": "Qadir2022Curriculum",
+      "local_pdf": "Qadir2022Curriculum.pdf"
+    },
+    {
+      "title": "The Problem of Nation-Building and the Federal Paradox of Pakistan: A Root-Cause Examination",
+      "authors": [
+        "Fayyaz Ahmad Hussain",
+        "Abdul Basit Khan",
+        "Abdul Waheed Khan"
+      ],
+      "year": 2026,
+      "doi": "10.35484/ahss.2026(7-i)22",
+      "url": "https://doi.org/10.35484/ahss.2026(7-i)22",
+      "journal": "Annals of Human and Social Sciences",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://ojs.ahss.org.pk/journal/article/download/1184/1250"
+      ],
+      "type": "article",
+      "bib_key": "Hussain2026Problem",
+      "local_pdf": "Hussain2026Problem.pdf"
+    },
+    {
+      "title": "Terrorism’s Persistence in South Asia and Pakistan",
+      "authors": [
+        "Muhammad Feyyaz"
+      ],
+      "year": 2026,
+      "doi": "10.4324/9781003729167",
+      "url": "https://doi.org/10.4324/9781003729167",
+      "journal": "Routledge eBooks",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://api.taylorfrancis.com/content/books/mono/download?identifierName=doi&identifierValue=10.4324/9781003729167&type=googlepdf"
+      ],
+      "type": "book",
+      "bib_key": "Feyyaz2026Terrorism"
+    },
+    {
+      "title": "NEGOTIATING TERRITORY, POWER AND PROPERTY IN MAKRAN: A LEGAL-HISTORICAL APPROACH (1862-2021)",
+      "authors": [
+        "Tuba Azeem"
+      ],
+      "year": 2026,
+      "doi": "10.26686/52c8-pjgv",
+      "url": "https://doi.org/10.26686/52c8-pjgv",
+      "journal": "Open Access Victoria University of Wellington | Te Herenga Waka (Figshare)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://openaccess.wgtn.ac.nz/articles/thesis/NEGOTIATING_TERRITORY_POWER_AND_PROPERTY_IN_MAKRAN_A_LEGAL-HISTORICAL_APPROACH_1862-2021_/32130160/1/files/64126975.pdf"
+      ],
+      "type": "dissertation",
+      "bib_key": "Azeem2026Negotiatin"
+    },
+    {
+      "title": "Secession and Security",
+      "authors": [
+        "Butt, Ahsan I."
+      ],
+      "year": 2017,
+      "doi": "10.1353/book.67372",
+      "url": "https://doi.org/10.1353/book.67372",
+      "journal": "Cornell University Press eBooks",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://muse.jhu.edu/pub/255/oa_monograph/book/67372/pdf"
+      ],
+      "type": "book",
+      "bib_key": "I2017Secession"
+    },
+    {
+      "title": "A Journey to the West: The Ancient Dispersal of Rice Out of East Asia",
+      "authors": [
+        "Robert Nicholas Spengler",
+        "Sören Stark",
+        "Xinying Zhou",
+        "Daniel Fuks",
+        "Li Tang",
+        "Basira Mir-Makhamad",
+        "Rasmus Bjørn",
+        "Hongen Jiang",
+        "Luca M. Olivieri",
+        "Alisher Begmatov",
+        "Nicole L. Boivin"
+      ],
+      "year": 2021,
+      "doi": "10.1186/s12284-021-00518-4",
+      "url": "https://doi.org/10.1186/s12284-021-00518-4",
+      "journal": "Rice",
+      "cited_by": 54,
+      "pdf_urls": [],
+      "type": "review",
+      "bib_key": "Spengler2021Journey"
+    }
+  ]
+}

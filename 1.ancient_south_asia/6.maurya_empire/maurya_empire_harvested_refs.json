@@ -1,0 +1,559 @@
+{
+  "chapter": "maurya_empire",
+  "pdf_count": 17,
+  "bib_count": 36,
+  "refs": [
+    {
+      "title": "2. Central Asian Empires",
+      "authors": [
+        "Lauren Morris"
+      ],
+      "year": 2019,
+      "doi": "10.1515/9783110607741-004",
+      "url": "https://doi.org/10.1515/9783110607741-004",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 19,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607741-004/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Morris2019Central"
+    },
+    {
+      "title": "Ex Occidente imperium. Alexander the Great and the Mauryan Empire",
+      "authors": [
+        "Bram Fauconnier"
+      ],
+      "year": 2015,
+      "doi": "10.29173/histos288",
+      "url": "https://doi.org/10.29173/histos288",
+      "journal": "Histos",
+      "cited_by": 18,
+      "pdf_urls": [
+        "https://histos.org/index.php/histos/article/download/288/282"
+      ],
+      "type": "article",
+      "bib_key": "Fauconnier2015Occidente",
+      "local_pdf": "Fauconnier2015Occidente.pdf"
+    },
+    {
+      "title": "Pilgrimage and procession: temporary gatherings and journeys between the tangible and intangible through the archaeology of South Asia",
+      "authors": [
+        "Christopher E. Davis",
+        "Robin A. E. Coningham"
+      ],
+      "year": 2018,
+      "doi": "10.1080/00438243.2018.1490199",
+      "url": "https://doi.org/10.1080/00438243.2018.1490199",
+      "journal": "World Archaeology",
+      "cited_by": 18,
+      "pdf_urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/00438243.2018.1490199?needAccess=true",
+        "https://durham-repository.worktribe.com/preview/1328436/25258.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Davis2018Pilgrimage"
+    },
+    {
+      "title": "One Thousand Years of Mediterranean Silver Trade to the Levant: A Review and Synthesis of Analytical Studies",
+      "authors": [
+        "Tzilla Eshel",
+        "Yigal Erel",
+        "Naama Yahalom‐Mack",
+        "Ayelet Gilboa"
+      ],
+      "year": 2024,
+      "doi": "10.1007/s10814-024-09200-x",
+      "url": "https://doi.org/10.1007/s10814-024-09200-x",
+      "journal": "Journal of Archaeological Research",
+      "cited_by": 15,
+      "pdf_urls": [
+        "https://link.springer.com/content/pdf/10.1007/s10814-024-09200-x.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Eshel2024Thousand",
+      "local_pdf": "Eshel2024Thousand.pdf"
+    },
+    {
+      "title": "Back to basics: returning to the evidence and mapping knowledge in south Asian archaeology",
+      "authors": [
+        "Jason Hawkes",
+        "Anne Casile"
+      ],
+      "year": 2020,
+      "doi": "10.1007/s41826-020-00032-4",
+      "url": "https://doi.org/10.1007/s41826-020-00032-4",
+      "journal": "Asian Archaeology",
+      "cited_by": 8,
+      "pdf_urls": [
+        "https://link.springer.com/content/pdf/10.1007/s41826-020-00032-4.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Hawkes2020Back",
+      "local_pdf": "Hawkes2020Back.pdf"
+    },
+    {
+      "title": "10 Tools of Economic Connectivity in Early Historic South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2021,
+      "doi": "10.1515/9783110607642-015",
+      "url": "https://doi.org/10.1515/9783110607642-015",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607642-015/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2021Tools"
+    },
+    {
+      "title": "Religions and Trade: Religious Formation, Transformation and Cross-Cultural Exchange between East and West",
+      "authors": [
+        "Peter Wick",
+        "Volker Rabens"
+      ],
+      "year": 2013,
+      "doi": "10.1163/9789004255302",
+      "url": "https://doi.org/10.1163/9789004255302",
+      "journal": "BRILL eBooks",
+      "cited_by": 7,
+      "pdf_urls": [
+        "https://brill.com/downloadpdf/display/title/24347.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Wick2013Religions"
+    },
+    {
+      "title": "5 Territorial and Transterritorial Economic Actors in Early Historic South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2021,
+      "doi": "10.1515/9783110607642-008",
+      "url": "https://doi.org/10.1515/9783110607642-008",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 6,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607642-008/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2021Territoria"
+    },
+    {
+      "title": "Landscapes, Linkages, and Luminescence: First-Millennium CE Environmental and Social Change in Mainland Southeast Asia",
+      "authors": [
+        "Miriam T. Stark"
+      ],
+      "year": 2020,
+      "doi": "10.1515/9783110674088-008",
+      "url": "https://doi.org/10.1515/9783110674088-008",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110674088-008/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Stark2020Landscapes"
+    },
+    {
+      "title": "3. Early Historic South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2019,
+      "doi": "10.1515/9783110607741-005",
+      "url": "https://doi.org/10.1515/9783110607741-005",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607741-005/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2019Early"
+    },
+    {
+      "title": "14 Political, Corporate, and Ritual Economic Processes of Early Historic South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2021,
+      "doi": "10.1515/9783110607642-022",
+      "url": "https://doi.org/10.1515/9783110607642-022",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607642-022/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2021Political"
+    },
+    {
+      "title": "In Search of a Settlement Pattern for Bengal Delta Through Theoretical Re-Interpretations",
+      "authors": [
+        "Masud Ur Rashid"
+      ],
+      "year": 2020,
+      "doi": "10.15415/cs.2020.81003",
+      "url": "https://doi.org/10.15415/cs.2020.81003",
+      "journal": "CREATIVE SPACE",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://cs.chitkara.edu.in/index.php/cs/article/download/177/152"
+      ],
+      "type": "article",
+      "bib_key": "Rashid2020Search"
+    },
+    {
+      "title": "Sisupalgarh: An Early Historic Fortress in Coastal Orissa and its Cousins",
+      "authors": [
+        "Paul Alan Yule",
+        "Wolfgang Böhler"
+      ],
+      "year": 2009,
+      "doi": "10.11588/xarep.00000222",
+      "url": "https://doi.org/10.11588/xarep.00000222",
+      "journal": "CrossAsia-Repository (Universität Heidelberg)",
+      "cited_by": 3,
+      "pdf_urls": [
+        "http://crossasia-repository.ub.uni-heidelberg.de/222/1/bava_24.pdf",
+        "https://fid4sa-repository.ub.uni-heidelberg.de/222/1/bava_24.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Yule2009Sisupalgar"
+    },
+    {
+      "title": "15. Trends in Economic History Writing of Early South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2019,
+      "doi": "10.1515/9783110607741-024",
+      "url": "https://doi.org/10.1515/9783110607741-024",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607741-024/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2019Trends"
+    },
+    {
+      "title": "Early Historic Sites in Orissa",
+      "authors": [
+        "Paul Alan Yule"
+      ],
+      "year": 2008,
+      "doi": "10.11588/xarep.00000147",
+      "url": "https://doi.org/10.11588/xarep.00000147",
+      "journal": "CrossAsia-Repository (Universität Heidelberg)",
+      "cited_by": 2,
+      "pdf_urls": [
+        "http://crossasia-repository.ub.uni-heidelberg.de/147/3/yule_ehso_text.pdf",
+        "https://fid4sa-repository.ub.uni-heidelberg.de/147/2/yule_ehso_plates62_96.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Yule2008Early"
+    },
+    {
+      "title": "Digital mapping of the ancient port city of Kaverippumpattinam and its trade routes",
+      "authors": [
+        "R. Neelakantan",
+        "Veerasamy Selvakumar",
+        "S. Rajavelu",
+        "S. Thamarai Kannan",
+        "Matthew Wesley"
+      ],
+      "year": 2025,
+      "doi": "10.18520/cs/v129/i4/350-361",
+      "url": "https://doi.org/10.18520/cs/v129/i4/350-361",
+      "journal": "Current Science",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://doi.org/10.18520/cs/v129/i4/350-361"
+      ],
+      "type": "article",
+      "bib_key": "Neelakantan2025Digital",
+      "local_pdf": "Neelakantan2025Digital.pdf"
+    },
+    {
+      "title": "9. Evidence for Central Asia",
+      "authors": [
+        "Lauren Morris"
+      ],
+      "year": 2019,
+      "doi": "10.1515/9783110607741-014",
+      "url": "https://doi.org/10.1515/9783110607741-014",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607741-014/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Morris2019Evidence"
+    },
+    {
+      "title": "Historical And Archaeological Study Of Ancient Forts In Odisha",
+      "authors": [
+        "Satyanarayana Acharjaya"
+      ],
+      "year": 2026,
+      "doi": "10.55248/gengpi.07.0226.0411",
+      "url": "https://doi.org/10.55248/gengpi.07.0226.0411",
+      "journal": "International Journal of Research Publication and Reviews",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.55248/gengpi.07.0226.0411"
+      ],
+      "type": "article",
+      "bib_key": "Acharjaya2026Historical"
+    },
+    {
+      "title": "EKAMRA KSHETRA AND THE TEMPLE TOWN TRADITION OF ODISHA: A HISTORICAL AND CULTURAL STUDY",
+      "authors": [
+        "Gayatri Mukherjee",
+        "Madhumita Roy",
+        "Sourovee Dutta"
+      ],
+      "year": 2025,
+      "doi": "10.29121/ijetmr.v12.i8.2025.1659",
+      "url": "https://doi.org/10.29121/ijetmr.v12.i8.2025.1659",
+      "journal": "International Journal of Engineering Technologies and Management Research",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.granthaalayahpublication.org/ijetmr-ojms/ijetmr/article/download/1659/1371"
+      ],
+      "type": "article",
+      "bib_key": "Mukherjee2025Ekamra"
+    },
+    {
+      "title": "Coastal Shrines of Odisha and Maritime Networks in the Bay of Bengal: 2nd Century BCE-12th Century CE",
+      "authors": [
+        "Umakanta Mishra",
+        "Madhusmita Chhotray",
+        "Kishor K. Basa"
+      ],
+      "year": 2026,
+      "doi": "10.47509/aa.2026.v17i.01",
+      "url": "https://doi.org/10.47509/aa.2026.v17i.01",
+      "journal": "Ancient Asia",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.47509/aa.2026.v17i.01"
+      ],
+      "type": "article",
+      "bib_key": "Mishra2026Coastal",
+      "local_pdf": "Mishra2026Coastal.pdf"
+    },
+    {
+      "title": "Environmental resources and economic life in post-Mauryan India (200 BCE-300 CE)",
+      "authors": [
+        "Manoj Kumar"
+      ],
+      "year": 2026,
+      "doi": "10.22271/27069109.2026.v8.i1a.618",
+      "url": "https://doi.org/10.22271/27069109.2026.v8.i1a.618",
+      "journal": "International Journal of History",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.historyjournal.net/article/618/8-1-10-109.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Kumar2026Environmen"
+    },
+    {
+      "title": "Geopolitics of the Mahajanapadas: Trade Routes and Early State Formation in the Gangetic Plain",
+      "authors": [
+        "Nazakat Hussain"
+      ],
+      "year": 2026,
+      "doi": "10.33545/26647699.2026.v8.i7a.423",
+      "url": "https://doi.org/10.33545/26647699.2026.v8.i7a.423",
+      "journal": "International Journal of Humanities and Arts",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.humanitiesjournals.net/archives/2026/vol8issue7/PartA/8-7-2-537.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Hussain2026Geopolitic"
+    },
+    {
+      "title": "Traditional Trade Routes in India: A Comprehensive Study",
+      "authors": [
+        "Geeta Rani"
+      ],
+      "year": 2026,
+      "doi": "10.59231/edumania/9250",
+      "url": "https://doi.org/10.59231/edumania/9250",
+      "journal": "Edumania-An International Multidisciplinary Journal",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://press.icert.org.in/wp-content/uploads/2026/08/289-Traditional-Trade-Routes-in-India-A-Comprehensive-Study.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Rani2026Traditiona",
+      "local_pdf": "Rani2026Traditiona.pdf"
+    },
+    {
+      "title": "Autonomous Southern Kingdoms within a Mauryan-Centred Order AND Emperor Aśoka's Relations with the Cholas, Pandyas, Keralaputras and Satiyaputras in the Third Century BCE",
+      "authors": [
+        "Vijayalaxmi Shinde"
+      ],
+      "year": 2026,
+      "doi": "10.36948/ijfmr.2026.v08i05.91057",
+      "url": "https://doi.org/10.36948/ijfmr.2026.v08i05.91057",
+      "journal": "International Journal For Multidisciplinary Research",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.ijfmr.com/papers/2026/5/91057.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Shinde2026Autonomous",
+      "local_pdf": "Shinde2026Autonomous.pdf"
+    },
+    {
+      "title": "Teaching South Asia beyond Colonial Boundaries",
+      "authors": [
+        "Brian Caton"
+      ],
+      "year": 2014,
+      "doi": "10.16995/ane.118",
+      "url": "https://doi.org/10.16995/ane.118",
+      "journal": "ASIANetwork Exchange A Journal for Asian Studies in the Liberal Arts",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.asianetworkexchange.org/article/id/7792/download/pdf/"
+      ],
+      "type": "article",
+      "bib_key": "Caton2014Teaching"
+    },
+    {
+      "title": "The Kārṣāpaṇa and the King's Share: Currency, Taxation and Fiscal Administration in the Empire of Aśoka",
+      "authors": [
+        "Vijayalaxmi Shinde"
+      ],
+      "year": 2026,
+      "doi": "10.36948/ijfmr.2026.v08i05.89573",
+      "url": "https://doi.org/10.36948/ijfmr.2026.v08i05.89573",
+      "journal": "International Journal For Multidisciplinary Research",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.ijfmr.com/papers/2026/5/89573.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Shinde2026King",
+      "local_pdf": "Shinde2026King.pdf"
+    },
+    {
+      "title": "An Unpublished Late Mughal Mosque Inscription: Exploring the Local History of Greater Cumilla",
+      "authors": [
+        "Mohammad Mahmudul Hasan Khan",
+        "Nazmul Alam Ridoy"
+      ],
+      "year": 2026,
+      "doi": "10.3329/jasbh.v70i2.87532",
+      "url": "https://doi.org/10.3329/jasbh.v70i2.87532",
+      "journal": "Journal of the Asiatic Society of Bangladesh Humanities",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.banglajol.info/index.php/JASBH/article/download/87532/56885"
+      ],
+      "type": "article",
+      "bib_key": "Khan2026Unpublishe",
+      "local_pdf": "Khan2026Unpublishe.pdf"
+    },
+    {
+      "title": "9 Indian Ocean Trade through Buddhist Iconographies",
+      "authors": [
+        "Osmund Bopearachchi"
+      ],
+      "year": 2022,
+      "doi": "10.1515/9789048552429-011",
+      "url": "https://doi.org/10.1515/9789048552429-011",
+      "journal": "Amsterdam University Press eBooks",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9789048552429-011/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Bopearachchi2022Indian"
+    },
+    {
+      "title": "The mid south’s fathomable past",
+      "authors": [
+        "Craig J. Reynolds"
+      ],
+      "year": 2019,
+      "doi": "10.22459/ppmt.2019.03",
+      "url": "https://doi.org/10.22459/ppmt.2019.03",
+      "journal": "ANU Press eBooks",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.22459/ppmt.2019.03"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Reynolds2019South",
+      "local_pdf": "Reynolds2019South.pdf"
+    },
+    {
+      "title": "Ancient tax tokens, trade licenses and metrological records?: Making sense of Indus inscribed objects through script-internal, contextual, linguistic, and ethnohistorical lenses.",
+      "authors": [
+        "Bahata Ansumali Mukhopadhyay"
+      ],
+      "year": 2021,
+      "doi": "10.31235/osf.io/h8ct7",
+      "url": "https://doi.org/10.31235/osf.io/h8ct7",
+      "journal": "SocArXiv (OSF Preprints)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://osf.io/h8ct7/download"
+      ],
+      "type": "preprint",
+      "bib_key": "Mukhopadhyay2021Ancient",
+      "local_pdf": "Mukhopadhyay2021Ancient.pdf"
+    },
+    {
+      "bib_key": "Joshi2025Internatio",
+      "title": "Internationalizing India: from sub-empire to the Nation State",
+      "doi": "10.5287/ora-noaw1a1kp",
+      "local_pdf": "Joshi2025Internatio.pdf",
+      "year": 2025
+    },
+    {
+      "bib_key": "Kovacs2024Bengal",
+      "title": "Bengal: From a Periphery to the Heartland of South Asia",
+      "doi": "10.24193/subbgeogr.2024.2.07",
+      "local_pdf": "Kovacs2024Bengal.pdf",
+      "year": 2024
+    },
+    {
+      "bib_key": "Kumar2025Investigat",
+      "title": "Investigating the demographic history of Sindhi population inhabited in West Coast India",
+      "doi": "10.1186/s40246-025-00822-w",
+      "local_pdf": "Kumar2025Investigat.pdf",
+      "year": 2025
+    },
+    {
+      "bib_key": "Mishra2026Historical",
+      "title": "Historical Geography of India: From Indus Valley to Colonial Cartographies",
+      "doi": "10.66871/trf-j.v1i2.014",
+      "local_pdf": "Mishra2026Historical.pdf",
+      "year": 2026
+    },
+    {
+      "bib_key": "Siddiqui2017Hindutva",
+      "title": "Hindutva, Neoliberalism and the Reinventing of India",
+      "doi": "10.1453/jest.v4i2.1280",
+      "local_pdf": "Siddiqui2017Hindutva.pdf",
+      "year": 2017
+    },
+    {
+      "bib_key": "Blackwell1996Incorporat",
+      "title": "Incorporating Asia in the General Education Curriculum",
+      "doi": "10.65959/eaa.43",
+      "local_pdf": "Blackwell1996Incorporat.pdf",
+      "year": 1996
+    }
+  ]
+}

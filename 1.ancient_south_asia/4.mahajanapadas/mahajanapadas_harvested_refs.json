@@ -1,0 +1,233 @@
+{
+  "chapter": "mahajanapadas",
+  "pdf_count": 8,
+  "bib_count": 16,
+  "refs": [
+    {
+      "title": "The development of the Vedic canon and its schools: the social and political milieu",
+      "authors": [
+        "Michael E. J. Witzel"
+      ],
+      "year": 2008,
+      "doi": "10.11588/xarep.00000110",
+      "url": "https://doi.org/10.11588/xarep.00000110",
+      "journal": "CrossAsia-Repository (Universität Heidelberg)",
+      "cited_by": 91,
+      "pdf_urls": [
+        "http://crossasia-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf",
+        "https://fid4sa-repository.ub.uni-heidelberg.de/110/1/VedicCanon_1997.pdf"
+      ],
+      "type": "preprint",
+      "bib_key": "Witzel2008Developmen"
+    },
+    {
+      "title": "Early Buddhist Architecture in Context: The Great Stūpa at Amarāvatī (ca. 300 BCE-300 CE)",
+      "authors": [
+        "Akira Shimada"
+      ],
+      "year": 2012,
+      "doi": "10.1163/9789004233263",
+      "url": "https://doi.org/10.1163/9789004233263",
+      "journal": "BRILL eBooks",
+      "cited_by": 39,
+      "pdf_urls": [
+        "https://library.oapen.org/bitstream/20.500.12657/105313/1/9789004233263.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Shimada2012Early"
+    },
+    {
+      "title": "Of rags and riches : Indian Buddhist patronage networks in the Early Historic Period",
+      "authors": [
+        "Matthew D. Milligan"
+      ],
+      "year": 2016,
+      "doi": "10.15781/t2xp6v506",
+      "url": "https://doi.org/10.15781/t2xp6v506",
+      "journal": "Texas ScholarWorks (Texas Digital Library)",
+      "cited_by": 8,
+      "pdf_urls": [
+        "https://doi.org/10.15781/t2xp6v506"
+      ],
+      "type": "dissertation",
+      "bib_key": "Milligan2016Rags"
+    },
+    {
+      "title": "3. Early Historic South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2019,
+      "doi": "10.1515/9783110607741-005",
+      "url": "https://doi.org/10.1515/9783110607741-005",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607741-005/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2019Early"
+    },
+    {
+      "title": "14 Political, Corporate, and Ritual Economic Processes of Early Historic South Asia",
+      "authors": [
+        "Mamta Dwivedi"
+      ],
+      "year": 2021,
+      "doi": "10.1515/9783110607642-022",
+      "url": "https://doi.org/10.1515/9783110607642-022",
+      "journal": "De Gruyter eBooks",
+      "cited_by": 4,
+      "pdf_urls": [
+        "https://www.degruyter.com/document/doi/10.1515/9783110607642-022/pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Dwivedi2021Political"
+    },
+    {
+      "title": "Archaeoceramic Traditions of India: Markers of Cultural Change and Continuity",
+      "authors": [
+        "Indira Malapaka"
+      ],
+      "year": 2025,
+      "doi": "10.21275/sr25924085646",
+      "url": "https://doi.org/10.21275/sr25924085646",
+      "journal": "International Journal of Science and Research (IJSR)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.ijsr.net/archive/v14i10/SR25924085646.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Malapaka2025Archaeocer",
+      "local_pdf": "Malapaka2025Archaeocer.pdf"
+    },
+    {
+      "title": "Mauryan Intervention in the Deccan: A Study of Archaeological Data",
+      "authors": [
+        "Avantika Sharma"
+      ],
+      "year": 2018,
+      "doi": "10.29070/jasrae.v14.i2.2018.1-6",
+      "url": "https://doi.org/10.29070/jasrae.v14.i2.2018.1-6",
+      "journal": "Journal of Advances and Scholarly Researches in Allied Education",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.ignited.in/index.php/jasrae/article/download/7159/14120"
+      ],
+      "type": "article",
+      "bib_key": "Sharma2018Mauryan",
+      "local_pdf": "Sharma2018Mauryan.pdf"
+    },
+    {
+      "title": "Geopolitics of the Mahajanapadas: Trade Routes and Early State Formation in the Gangetic Plain",
+      "authors": [
+        "Nazakat Hussain"
+      ],
+      "year": 2026,
+      "doi": "10.33545/26647699.2026.v8.i7a.423",
+      "url": "https://doi.org/10.33545/26647699.2026.v8.i7a.423",
+      "journal": "International Journal of Humanities and Arts",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.humanitiesjournals.net/archives/2026/vol8issue7/PartA/8-7-2-537.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Hussain2026Geopolitic"
+    },
+    {
+      "title": "Unmasking Hegemony: Interrogating Power and Inequality in Ancient Nepalese Oligarchic Republics",
+      "authors": [
+        "Peshal Kumar Niraula",
+        "Neel Kumar Chetri"
+      ],
+      "year": 2026,
+      "doi": "10.62047/css.2026.03.31.55",
+      "url": "https://doi.org/10.62047/css.2026.03.31.55",
+      "journal": "Contemporary Social Sciences",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.62047/css.2026.03.31.55"
+      ],
+      "type": "article",
+      "bib_key": "Niraula2026Unmasking"
+    },
+    {
+      "title": "Buddha on Politics, Democracy, and Deliberation",
+      "authors": [
+        "William J. Long"
+      ],
+      "year": 2026,
+      "doi": "10.1007/978-3-032-20691-6_4",
+      "url": "https://doi.org/10.1007/978-3-032-20691-6_4",
+      "journal": "Palgrave Studies in Religion, Politics, and Policy",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://link.springer.com/content/pdf/10.1007/978-3-032-20691-6_4.pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "Long2026Buddha",
+      "local_pdf": "Long2026Buddha.pdf"
+    },
+    {
+      "title": "Cosmos, Consciousness, and Epistemology in the Vedic Sage Tradition: A Shaiva Hermeneutical Perspective",
+      "authors": [
+        "Himal Giri"
+      ],
+      "year": 2026,
+      "doi": "10.2139/ssrn.7562898",
+      "url": "https://doi.org/10.2139/ssrn.7562898",
+      "journal": "SSRN Electronic Journal",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.2139/ssrn.7562898"
+      ],
+      "type": "preprint",
+      "bib_key": "Giri2026Cosmos"
+    },
+    {
+      "title": "Buddhism and Deliberative Democracy",
+      "authors": [
+        "William J. Long"
+      ],
+      "year": 2026,
+      "doi": "10.1007/978-3-032-20691-6",
+      "url": "https://doi.org/10.1007/978-3-032-20691-6",
+      "journal": "Palgrave Studies in Religion, Politics, and Policy",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://link.springer.com/content/pdf/10.1007/978-3-032-20691-6.pdf"
+      ],
+      "type": "book",
+      "bib_key": "Long2026Buddhism",
+      "local_pdf": "Long2026Buddhism.pdf"
+    },
+    {
+      "bib_key": "Mishra2026Historical",
+      "title": "Historical Geography of India: From Indus Valley to Colonial Cartographies",
+      "doi": "10.66871/trf-j.v1i2.014",
+      "local_pdf": "Mishra2026Historical.pdf",
+      "year": 2026
+    },
+    {
+      "bib_key": "Pratap2024Ideas",
+      "title": "Ideas and Images: A Historical Interpretation of Eastern Vindhyan Rock Art, India",
+      "doi": "10.32028/9781803277028",
+      "local_pdf": "Pratap2024Ideas.pdf",
+      "year": 2024
+    },
+    {
+      "bib_key": "Donnelly2012Splendour",
+      "title": "Splendour of the world: representations of the urban environment in Sanskrit literature",
+      "doi": "10.25911/sdp6-1k77",
+      "local_pdf": "Donnelly2012Splendour.pdf",
+      "year": 2012
+    },
+    {
+      "bib_key": "Smith2016Finding",
+      "title": "Finding history: the locational geography of Ashokan inscriptions in the Indian subcontinent",
+      "doi": "10.15184/aqy.2016.6",
+      "local_pdf": "Smith2016Finding.pdf",
+      "year": 2016
+    }
+  ]
+}

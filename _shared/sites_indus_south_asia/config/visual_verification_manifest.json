@@ -1,0 +1,31 @@
+{
+  "domain": "sites_indus_south_asia",
+  "verified_by": "visual_auditor_agent",
+  "verified_at_utc": "2026-12-05T10:04:05Z",
+  "inspected_sheets": [
+    {
+      "file": "06_velkscala_indus_verification.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Inspected all four freshly regenerated panels A-D via read_file (2026-12-05 Hollinger-aware INDUS rasters): Panel A (2000 BCE Harappan Core) shows sharp fluvial structure across the Indus, Ghaggar-Hakra, Gujarat, and Peninsular rivers with zero circular settlement halos, zero (24N, 80E) crater, and zero Tibetan blobs; Panels B-D (1600 CE, 1900 CE, 2025 CE) confirm masked Karakoram/Himalayan glaciers, crisp Maldives/Andaman-Nicobar islands, and zero border cliffs."
+    },
+    {
+      "file": "kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Inspected all four panels A-D via read_file (2026-12-05): Panel A plots 3,368 observation catchments with rivers; Panels B-C (06_indo_greek_kushan_satavahana_sangam.png and popc_1000.png) display crisp 5-arcminute fluvial and coastal ridges across the Indo-Gangetic plain, Indus-Punjab, Gujarat, Krishna-Godavari, Kaveri, Malabar, and Sri Lanka with alpine/Thar suppression, masked glaciers/lakes, zero Voronoi blobs, and smooth Panel D gradients across international borders."
+    },
+    {
+      "file": "population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Inspected all four panels A-D via read_file (2026-12-05): Panel A shows 3,368 catchments; Panels B-C (09_sultanate_vijayanagara_regional.png and popc_900.png) resolve the Delhi-Doab-Bengal axis, Gujarat-Malwa corridor, Deccan, Vijayanagara-Tungabhadra, Kaveri, Indus alluvium, and Brahmaputra valley with plain European colorbar numerals (0,01; 0,1; 100; 1k), clean glacier/lake masking, zero Voronoi halos, and continuous cross-border gradients in Panel D."
+    }
+  ]
+}

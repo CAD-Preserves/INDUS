@@ -1,0 +1,620 @@
+{
+  "chapter": "sultanate_of_delhi_and_successor_states",
+  "pdf_count": 17,
+  "bib_count": 40,
+  "refs": [
+    {
+      "title": "India in the Persianate Age",
+      "authors": [
+        "Richard M. Eaton"
+      ],
+      "year": 2019,
+      "doi": "10.1525/9780520974234",
+      "url": "https://doi.org/10.1525/9780520974234",
+      "journal": "University of California Press eBooks",
+      "cited_by": 154,
+      "pdf_urls": [
+        "https://zenodo.org/record/5119357"
+      ],
+      "type": "book",
+      "bib_key": "Eaton2019India"
+    },
+    {
+      "title": "Forms of Knowledge in Early Modern Asia: Explorations in the Intellectual History of India and Tibet, 1500–1800",
+      "authors": [
+        "Sumit Guha",
+        "Velcheru Narayana Rao",
+        "David Dean Shulman",
+        "Sunjay Subrahmanyam"
+      ],
+      "year": 2011,
+      "doi": "10.2307/j.ctv11cw6b7",
+      "url": "https://doi.org/10.2307/j.ctv11cw6b7",
+      "journal": "Duke University Press eBooks",
+      "cited_by": 33,
+      "pdf_urls": [
+        "https://doi.org/10.2307/j.ctv11cw6b7",
+        "https://doi.org/10.1215/9780822393580"
+      ],
+      "type": "book",
+      "bib_key": "Guha2011Forms"
+    },
+    {
+      "title": "The Taking and Making of a Forest—Socio-Ecological Transformations of the Aravalli Hills, India",
+      "authors": [
+        "S. Amir",
+        "Kelly Shannon"
+      ],
+      "year": 2023,
+      "doi": "10.15302/j-laf-1-020074",
+      "url": "https://doi.org/10.15302/j-laf-1-020074",
+      "journal": "Landscape Architecture Frontiers",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://journal.hep.com.cn/laf/EN/PDF/10.15302/J-LAF-1-020074",
+        "https://lirias.kuleuven.be/retrieve/e8cc7377-1d01-40bd-8f4e-3b3ea4faf637"
+      ],
+      "type": "article",
+      "bib_key": "Amir2023Taking",
+      "local_pdf": "Amir2023Taking.pdf"
+    },
+    {
+      "title": "For a New Periodization of Indian History: The History of India as Part of the History of the World",
+      "authors": [
+        "Michelguglielmo Torri"
+      ],
+      "year": 2014,
+      "doi": "10.1177/0257643014520737",
+      "url": "https://doi.org/10.1177/0257643014520737",
+      "journal": "Studies in History",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://iris.unito.it/bitstream/2318/145772/1/Michelguglielmo%20Torri%2c%20For%20a%20New%20Periodization%20of%20Indian%20History_The%20History%20of%20India%20as%20Part%20of%20the%20History%20of%20the%20World%20-%20Studies%20in%20History%202014.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Torri2014Periodizat"
+    },
+    {
+      "title": "Economic engagement of religious ethics in a global economy: the rise of Islamic capital in Central Anatolia as a new economic power, 1980-present",
+      "authors": [
+        "Başak Özoral"
+      ],
+      "year": 2011,
+      "doi": "10.82308/18227",
+      "url": "https://doi.org/10.82308/18227",
+      "journal": "Scholarly Repository",
+      "cited_by": 5,
+      "pdf_urls": [
+        "https://escholarship.mcgill.ca/concern/theses/0c483p38v"
+      ],
+      "type": "dissertation",
+      "bib_key": "Ozoral2011Economic"
+    },
+    {
+      "title": "Persian in the Villages, or, the Language of Jamiat Rai’s Account Books",
+      "authors": [
+        "Samira Sheikh"
+      ],
+      "year": 2021,
+      "doi": "10.1163/15685209-12341551",
+      "url": "https://doi.org/10.1163/15685209-12341551",
+      "journal": "Journal of the Economic and Social History of the Orient",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://brill.com/downloadpdf/journals/jesh/64/5-6/article-p693_9.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Sheikh2021Persian"
+    },
+    {
+      "title": "South Asian Historiography from the British Period to Today",
+      "authors": [
+        "Ramesha Jayaneththi"
+      ],
+      "year": 2025,
+      "doi": "10.15848/hh.v18.2587",
+      "url": "https://doi.org/10.15848/hh.v18.2587",
+      "journal": "História da Historiografia International Journal of Theory and History of Historiography",
+      "cited_by": 3,
+      "pdf_urls": [
+        "https://www.historiadahistoriografia.com.br/revista/article/download/2587/1153"
+      ],
+      "type": "article",
+      "bib_key": "Jayaneththi2025South"
+    },
+    {
+      "title": "A geoarchaeological timeline of India",
+      "authors": [
+        "Deepak Kumar Jha",
+        "Sujit Dasgupta",
+        "Rajat Sanyal"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.qeh.2025.100089",
+      "url": "https://doi.org/10.1016/j.qeh.2025.100089",
+      "journal": "Quaternary Environments and Humans",
+      "cited_by": 2,
+      "pdf_urls": [
+        "https://hdl.handle.net/21.11116/0000-0012-05D4-7",
+        "https://doi.org/10.1016/j.qeh.2025.100089"
+      ],
+      "type": "article",
+      "bib_key": "Jha2025Geoarchaeo"
+    },
+    {
+      "title": "Historical View of the Political Role of Delhi Sultanates in the Punjab",
+      "authors": [
+        "Yasir Ali",
+        "Abida Ali",
+        "Safdar Ali"
+      ],
+      "year": 2023,
+      "doi": "10.55627/jhd.001.01.0693",
+      "url": "https://doi.org/10.55627/jhd.001.01.0693",
+      "journal": "Journal of human dynamics",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://rootspress.org/journals/index.php/JHD/article/download/693/848"
+      ],
+      "type": "article",
+      "bib_key": "Ali2023Historical",
+      "local_pdf": "Ali2023Historical.pdf"
+    },
+    {
+      "title": "A Study of The Paradigm Shift in The Land Ownership and The Provision of Land Grants in Ancient India",
+      "authors": [
+        "Jasmer Singh",
+        "Tabish Hashmi"
+      ],
+      "year": 2023,
+      "doi": "10.17762/jaz.v44is-5.1862",
+      "url": "https://doi.org/10.17762/jaz.v44is-5.1862",
+      "journal": "Journal Of Advanced Zoology",
+      "cited_by": 1,
+      "pdf_urls": [
+        "http://jazindia.com/index.php/jaz/article/download/1862/1417",
+        "https://jazindia.com/index.php/jaz/article/download/1862/1417"
+      ],
+      "type": "article",
+      "bib_key": "Singh2023Paradigm"
+    },
+    {
+      "title": "State and society in Gujarat, c. 1200-1500",
+      "authors": [
+        "Samira Sheikh"
+      ],
+      "year": 2004,
+      "doi": "10.5287/ora-g21bdrjvo",
+      "url": "https://doi.org/10.5287/ora-g21bdrjvo",
+      "journal": "Oxford University Research Archive (ORA) (University of Oxford)",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://ora.ox.ac.uk/objects/uuid:9d9736d6-dc29-4911-833d-d30786199a3f/files/m01a00bc6b4b31a89e3b2a39943d9f719"
+      ],
+      "type": "dissertation",
+      "bib_key": "Sheikh2004State",
+      "local_pdf": "Sheikh2004State.pdf"
+    },
+    {
+      "title": "ANALYZING THE ARCHITECTURE TIMELINE OF INDIA ON SOCIAL, CULTURAL AND ECOLOGICAL PARAMETERS TO COMMENT ON FUTURE TRENDS",
+      "authors": [
+        "Aarzoo Kadian Akshay Bhandral"
+      ],
+      "year": 2023,
+      "doi": "10.5151/ead2023-3son_paper_12akshay-bhandral-et-al",
+      "url": "https://doi.org/10.5151/ead2023-3son_paper_12akshay-bhandral-et-al",
+      "journal": "Scholarly Repository",
+      "cited_by": 1,
+      "pdf_urls": [
+        "https://pdf.blucher.com.br/designproceedings/ead2023/3SON_Paper_12Akshay Bhandral et al.pdf"
+      ],
+      "type": "conference-paper",
+      "bib_key": "Bhandral2023Analyzing",
+      "local_pdf": "Bhandral2023Analyzing.pdf"
+    },
+    {
+      "title": "Sacred valleys and imperial capitals: Kurmanchal and the Delhi Sultanate in Medieval India (1200–1500 CE) – An exploratory analysis",
+      "authors": [
+        "Kaatyayani Joshi"
+      ],
+      "year": 2026,
+      "doi": "10.31893/humanitj.2026037",
+      "url": "https://doi.org/10.31893/humanitj.2026037",
+      "journal": "Humanities Journal.",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://malque.pub/ojs/index.php/hj/article/download/16987/6772"
+      ],
+      "type": "article",
+      "bib_key": "Joshi2026Sacred"
+    },
+    {
+      "title": "Trade, urbanization, and socio-economic change in medieval India (1200-1700 CE)",
+      "authors": [
+        "Ekta Malik"
+      ],
+      "year": 2026,
+      "doi": "10.33545/26649845.2026.v8.i4a.597",
+      "url": "https://doi.org/10.33545/26649845.2026.v8.i4a.597",
+      "journal": "International Journal of Social Science and Education Research",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.socialsciencejournals.net/archives/2026/vol8issue4/PartA/8-4-18-469.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Malik2026Trade"
+    },
+    {
+      "title": "The Sufic and the Sultanic: The role of Bahā’ al-Dīn Zakariyā in Iltutmish’s dual religious projection in the early Delhi Sultanate",
+      "authors": [
+        "Ahsan, Abdullah Hannan"
+      ],
+      "year": 2025,
+      "doi": "10.82308/33915",
+      "url": "https://doi.org/10.82308/33915",
+      "journal": "eScholarship@McGill (McGill)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "http://escholarship.mcgill.ca/downloads/ft848w97b"
+      ],
+      "type": "dissertation",
+      "bib_key": "Hannan2025Sufic"
+    },
+    {
+      "title": "BLENDED LEARNING: A HISTORICAL OVERVIEW AND TYPOLOGIES",
+      "authors": [
+        "Muskan"
+      ],
+      "year": 2025,
+      "doi": "10.5281/zenodo.16914694",
+      "url": "https://doi.org/10.5281/zenodo.16914694",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.5281/zenodo.16914694"
+      ],
+      "type": "article",
+      "bib_key": "Muskan2025Blended"
+    },
+    {
+      "title": "The Hydraulic Empire: River Systems and Agrarian Expansion in the Upper Ganga-Yamuna Doab, during the 16th and 17th centuries",
+      "authors": [
+        "Zubair Khan"
+      ],
+      "year": 2024,
+      "doi": "10.46609/ijsser.2024.v09i12.051",
+      "url": "https://doi.org/10.46609/ijsser.2024.v09i12.051",
+      "journal": "International Journal of Social Science and Economic Research",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.46609/ijsser.2024.v09i12.051"
+      ],
+      "type": "article",
+      "bib_key": "Khan2024Hydraulic",
+      "local_pdf": "Khan2024Hydraulic.pdf"
+    },
+    {
+      "title": "Canal Irrigation and Agricultural Development Under Firoz Shah Tughlaq",
+      "authors": [
+        "MOHD GANI",
+        "RAVINDRA VERMA"
+      ],
+      "year": 2026,
+      "doi": "10.36948/ijfmr.2026.v08i01.67056",
+      "url": "https://doi.org/10.36948/ijfmr.2026.v08i01.67056",
+      "journal": "International Journal For Multidisciplinary Research",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.ijfmr.com/papers/2026/1/67056.pdf"
+      ],
+      "type": "article",
+      "bib_key": "GANI2026Canal"
+    },
+    {
+      "title": "Mahatma Gandhi National Rural Employment Guarantee Act: A Novel Parliament Guaranteed Employment Programme of India for Rural Households in a Long-Term Stagnant Agricultural Economy",
+      "authors": [
+        "Om Mahala"
+      ],
+      "year": 2020,
+      "doi": "10.15640/ppar.v8n1a3",
+      "url": "https://doi.org/10.15640/ppar.v8n1a3",
+      "journal": "Public Policy and Administration Review",
+      "cited_by": 0,
+      "pdf_urls": [
+        "http://pparnet.com/journals/ppar/Vol_8_No_1_June_2020/3.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Mahala2020Mahatma"
+    },
+    {
+      "title": "Bibliography of India History up to 1750",
+      "authors": [
+        "Hermann Kulke"
+      ],
+      "year": 2009,
+      "doi": "10.11588/xarep.00000780",
+      "url": "https://doi.org/10.11588/xarep.00000780",
+      "journal": "CrossAsia-Repository (Universität Heidelberg)",
+      "cited_by": 0,
+      "pdf_urls": [
+        "http://crossasia-repository.ub.uni-heidelberg.de/780/1/Bibliographie_30_06_05_drei.pdf"
+      ],
+      "type": "paratext",
+      "bib_key": "Kulke2009Bibliograp"
+    },
+    {
+      "title": "Healing and Faith: Popular Healing Practices in Delhi and Mewat in the 19th and 20th Century",
+      "authors": [
+        "Mitali Rao"
+      ],
+      "year": 2026,
+      "doi": "10.47772/ijriss.2026.100600190",
+      "url": "https://doi.org/10.47772/ijriss.2026.100600190",
+      "journal": "International Journal of Research and Innovation in Social Science",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss6-pg2552-2586-202606_pdf.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Rao2026Healing"
+    },
+    {
+      "title": "Historical Geography of India: From Indus Valley to Colonial Cartographies",
+      "authors": [
+        "Ishita Mishra",
+        "Smaranika Samal",
+        "Dipanshu Sharma"
+      ],
+      "year": 2026,
+      "doi": "10.66871/trf-j.v1i2.014",
+      "url": "https://doi.org/10.66871/trf-j.v1i2.014",
+      "journal": "The Research Frontline - Journal",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://trfjournal.cdfaindia.org/index.php/trfjournal/article/download/91/48"
+      ],
+      "type": "article",
+      "bib_key": "Mishra2026Historical",
+      "local_pdf": "Mishra2026Historical.pdf"
+    },
+    {
+      "title": "The “Golden Peak” of India’s Economic Development during the Mughal Empire",
+      "authors": [
+        "Nguyen Phuong Lan"
+      ],
+      "year": 2026,
+      "doi": "10.59573/emsj.9(6).2025.21",
+      "url": "https://doi.org/10.59573/emsj.9(6).2025.21",
+      "journal": "European Modern Studies Journal",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://lorojournals.com/index.php/emsj/article/download/1730/1682"
+      ],
+      "type": "article",
+      "bib_key": "Lan2026Golden",
+      "local_pdf": "Lan2026Golden.pdf"
+    },
+    {
+      "title": "Constitution of India: Unveiling the Indigenous Inspiration Behind the Indian Constitution.",
+      "authors": [
+        "SANSKRITI ABHAY SINHA"
+      ],
+      "year": 2025,
+      "doi": "10.55041/ijsrem51405",
+      "url": "https://doi.org/10.55041/ijsrem51405",
+      "journal": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://ijsrem.com/download/constitution-of-india-unveiling-the-indigenous-inspiration-behind-the-indian-constitution/?wpdmdl=57461&refresh=695127f6a88331766926326"
+      ],
+      "type": "article",
+      "bib_key": "SINHA2025Constituti"
+    },
+    {
+      "title": "“Changing Social Structures in Contemporary Karnataka Society: A Sociological Analysis”",
+      "authors": [
+        "Chandrashekara C"
+      ],
+      "year": 2026,
+      "doi": "10.63363/aijfr.2026.v07i03.6171",
+      "url": "https://doi.org/10.63363/aijfr.2026.v07i03.6171",
+      "journal": "Advanced International Journal for Research",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://aijfr.com/papers/2026/3/6171.pdf"
+      ],
+      "type": "article",
+      "bib_key": "C2026Changing",
+      "local_pdf": "C2026Changing.pdf"
+    },
+    {
+      "title": "Geography as a determinant of historical development in Sonipat: A study from the Harappan age to the modern state",
+      "authors": [
+        "Naveen Vashishta",
+        "Naresh Kumar"
+      ],
+      "year": 2026,
+      "doi": "10.33545/26648652.2026.v8.i1a.377",
+      "url": "https://doi.org/10.33545/26648652.2026.v8.i1a.377",
+      "journal": "International Journal of Arts Humanities and Social Studies",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://www.socialstudiesjournal.com/archives/2026/vol8issue1/PartA/8-1-13-882.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Vashishta2026Geography"
+    },
+    {
+      "title": "Across Sea and Ocean: Transmitting and Receiving Caliphal Sovereignty Claims between the Late Medieval Cairo Sultanate and the Sultanates of India",
+      "authors": [
+        "Mustafa Banister"
+      ],
+      "year": 2025,
+      "doi": "10.52214/uw.v33i.13013",
+      "url": "https://doi.org/10.52214/uw.v33i.13013",
+      "journal": "Al-ʿUsur al-Wusta",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://journals.library.columbia.edu/index.php/alusur/article/download/uw33banister/uw33banister"
+      ],
+      "type": "article",
+      "bib_key": "Banister2025Across"
+    },
+    {
+      "title": "Distinctive Muslim Architectural Style of The Delhi Sultanate Period : A Fusion of Ideas of Persian and Indian Artists",
+      "authors": [
+        "Soroj Mahata"
+      ],
+      "year": 2024,
+      "doi": "10.70798/bijmrd/02070001",
+      "url": "https://doi.org/10.70798/bijmrd/02070001",
+      "journal": "Bharati International Journal of Multidisciplinary Research and Development (BIJMRD).",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://bijmrd.com/wp-content/uploads/2026/02/August-2024-Vol-2-Issue-7-1-13.pdf"
+      ],
+      "type": "article",
+      "bib_key": "Mahata2024Distinctiv",
+      "local_pdf": "Mahata2024Distinctiv.pdf"
+    },
+    {
+      "title": "Documentation",
+      "authors": [
+        "John Burton-Page",
+        "George B. Michell"
+      ],
+      "year": 2008,
+      "doi": "10.1163/ej.9789004163393.i-258.55",
+      "url": "https://doi.org/10.1163/ej.9789004163393.i-258.55",
+      "journal": "BRILL eBooks",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://brill.com/downloadpdf/book/edcoll/9789047423652/Bej.9789004163393.i-258_005.pdf"
+      ],
+      "type": "book-chapter",
+      "bib_key": "BurtonPage2008Documentat"
+    },
+    {
+      "title": "The Slave Mamluk: Role of Qutbuddin Aibak",
+      "authors": [
+        "Sana Aamir"
+      ],
+      "year": 2026,
+      "doi": "10.54121/2021111483",
+      "url": "https://doi.org/10.54121/2021111483",
+      "journal": "International Journal of Interdisciplinary and Multidisciplinary Research",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://doi.org/10.54121/2021111483"
+      ],
+      "type": "article",
+      "bib_key": "Aamir2026Slave",
+      "local_pdf": "Aamir2026Slave.pdf"
+    },
+    {
+      "title": "Social transformation and Cross-Cultural Perspectives on Sultanate Bengal: Insights from Travelers",
+      "authors": [
+        "Md. Adnan Arif Salim",
+        "Khan Md. Monoarul Islam"
+      ],
+      "year": 2026,
+      "doi": "10.59185/tjr.v50i1.461",
+      "url": "https://doi.org/10.59185/tjr.v50i1.461",
+      "journal": "The Jahangirnagar Review",
+      "cited_by": 0,
+      "pdf_urls": [
+        "https://journals.juniv.edu/tjr/article/download/461/386"
+      ],
+      "type": "article",
+      "bib_key": "Salim2026Social",
+      "local_pdf": "Salim2026Social.pdf"
+    },
+    {
+      "title": "Pre-Colonial Religious Institutions and Development: Evidence through a Military Coup",
+      "authors": [
+        "Adeel Malik",
+        "Rinchan Ali Mirza"
+      ],
+      "year": 2021,
+      "doi": "10.1093/jeea/jvab050",
+      "url": "https://doi.org/10.1093/jeea/jvab050",
+      "journal": "Journal of the European Economic Association",
+      "cited_by": 18,
+      "pdf_urls": [],
+      "type": "article",
+      "bib_key": "Malik2021Colonial"
+    },
+    {
+      "title": "A Discourse on the Institutions and Organizations of the Mughal Empire",
+      "authors": [
+        "Hamza Akram",
+        "Zarwish Bint E Ishaq"
+      ],
+      "year": 2024,
+      "doi": "10.51263/jameb.v7i2.162",
+      "url": "https://doi.org/10.51263/jameb.v7i2.162",
+      "journal": "Jurnal Aplikasi Manajemen Ekonomi dan Bisnis",
+      "cited_by": 5,
+      "pdf_urls": [],
+      "type": "article",
+      "bib_key": "Akram2024Discourse"
+    },
+    {
+      "title": "Slavery & South Asian history",
+      "authors": [
+        "Indrani Chatterjee",
+        "Richard M. Eaton"
+      ],
+      "year": 2006,
+      "doi": "10.5281/zenodo.4603189",
+      "url": "https://doi.org/10.5281/zenodo.4603189",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 4,
+      "pdf_urls": [],
+      "type": "book",
+      "bib_key": "Chatterjee2006Slavery"
+    },
+    {
+      "bib_key": "Hawkes2020Back",
+      "title": "Back to basics: returning to the evidence and mapping knowledge in south Asian archaeology",
+      "doi": "10.1007/s41826-020-00032-4",
+      "local_pdf": "Hawkes2020Back.pdf",
+      "year": 2020
+    },
+    {
+      "bib_key": "Garcia2017South",
+      "title": "South-East Asian Fortified Stone Walls: Angkor Thom (Cambodia), Ho Citadel (Vietnam) and Ratu Boko (Indonesia)",
+      "doi": "10.22146/jh.v28i3.22275",
+      "local_pdf": "Garcia2017South.pdf",
+      "year": 2017
+    },
+    {
+      "bib_key": "Anon2019Chennai",
+      "title": "Chennai (Madras), India",
+      "doi": "10.1057/978-1-349-95839-9_974",
+      "local_pdf": "Anon2019Chennai.pdf",
+      "year": 2019
+    },
+    {
+      "bib_key": "Anon2019Bangalore",
+      "title": "Bangalore, India",
+      "doi": "10.1057/978-1-349-95839-9_919",
+      "local_pdf": "Anon2019Chennai.pdf",
+      "year": 2019
+    },
+    {
+      "bib_key": "Joshi2025Internatio",
+      "title": "Internationalizing India: from sub-empire to the Nation State",
+      "doi": "10.5287/ora-noaw1a1kp",
+      "local_pdf": "Joshi2025Internatio.pdf",
+      "year": 2025
+    },
+    {
+      "bib_key": "Anon2019Bloemfonte",
+      "title": "Bloemfontein, South Africa",
+      "doi": "10.1057/978-1-349-95839-9_941",
+      "local_pdf": "Anon2019Chennai.pdf",
+      "year": 2019
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_by": "coordinator",
+  "figures": [
+    {
+      "file": "fig1_tamil_nadu_and_kerala_until_mughal_empire_spatial.png",
+      "notes": "Optically verified Lambert Azimuthal Equal-Area spatial map across n=3.855 enriched settlements with crisp vector submasks, non-overlapping in-bounds callouts (Thanjavur (95.000), Kanchipuram (83.551), Madurai (80.388)), and clean below-spine legend.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    },
+    {
+      "file": "fig2_tamil_nadu_and_kerala_until_mughal_empire_demography.png",
+      "notes": "Optically verified 2-panel demographic trajectory and Zipf rank-size hierarchy across n=3.855 settlements (alpha=0,94, R^2=0,95) with human log ticks and zero legend occlusion.",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true
+    }
+  ]
+}
