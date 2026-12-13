@@ -1,7 +1,7 @@
 {
   "schema_version": "4.0_adm123_attestation",
   "region": "INDUS",
-  "updated_at_utc": "2026-12-07T03:53:30Z",
+  "updated_at_utc": "2026-12-12T14:00:00Z",
   "entries": [
     {
       "year_start": -10000,
@@ -65,7 +65,7 @@
       "adm1": "attested",
       "adm2": "attested",
       "adm3": "partially_attested",
-      "reason": "Full South Asia ADM1/ADM2 plus Bangladesh 544 Upazilas attested at ADM3 following the 1982-1984 Local Government Ordinance."
+      "reason": "South Asia ADM1/ADM2 attested (India, Pakistan, Bangladesh, Sri Lanka, Nepal, Maldives; Bhutan dzongkhags unenumerated prior to 2005); Bangladesh Upazilas attested at ADM3 from the 1991 BBS Census (1984–1990 boundaries-only)."
     },
     {
       "year_start": 1998,
@@ -73,15 +73,15 @@
       "adm1": "attested",
       "adm2": "attested",
       "adm3": "partially_attested",
-      "reason": "Full South Asia ADM1/ADM2 plus Bangladesh Upazilas (544) and Pakistan Tehsils (554) attested at ADM3 (1998 PBS Census / geoBoundaries)."
+      "reason": "South Asia ADM1/ADM2 plus Bangladesh Upazilas (1991–2001 BBS intercensal) and Pakistan Tehsils (1998 PBS Census) attested at ADM3."
     },
     {
       "year_start": 2001,
       "year_end": 2026,
       "adm1": "attested",
-      "adm2": "attested",
+      "adm2": "partially_attested",
       "adm3": "partially_attested",
-      "reason": "Full South Asia ADM1/ADM2 plus modern ADM3 across India (6,820 sub-districts, Census 2011 / Saket), Pakistan (554 tehsils, PBS 1998/2017), and Bangladesh (544 upazilas, BBS 2001/2011/2022); Sri Lanka DS divisions, Nepal municipalities, and Bhutan gewogs lack polygon caches on disk."
+      "reason": "ADM1 attested across India (2001/2011 Census + 2012–2026 MoHFW projections), Pakistan (1998/2017/2023), Bangladesh (2001/2011/2022), Sri Lanka (2001/2012/2024), Nepal (2001/2011/2021), Bhutan (2005/2017), and Maldives (2000–2022). At ADM2, India is unenumerated post-2011 (2021 Census postponed). At ADM3, India is enumerated strictly in 2011 (6,820 sub-districts, Saket/Census 2011), Pakistan across 1998–2017, and Bangladesh across 1991–2022; all unenumerated unit-years are marked unenumerated_boundaries_only."
     }
   ]
 }

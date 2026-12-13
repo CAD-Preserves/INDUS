@@ -17,16 +17,16 @@
   "total_area_km2": 981558,
   "summary": {
     "headline_population_by_benchmark": {
-      "1947": 73000000,
-      "1951": 75842165,
-      "1961": 93720613,
-      "1971": 129000000,
-      "1972": 65309340,
-      "1981": 84253644,
-      "1998": 132352279,
-      "2017": 207684626,
-      "2023": 241499431,
-      "2026": 254000000
+      "1947": 71455000,
+      "1951": 76472000,
+      "1961": 94999300,
+      "1971": 130836166,
+      "1972": 67298340,
+      "1981": 86810644,
+      "1998": 136195126,
+      "2017": 213222917,
+      "2023": 247541947,
+      "2026": 266742939
     }
   },
   "regions": {
@@ -46,59 +46,60 @@
         "max_lon": 75.33
       },
       "population": {
-        "1947": 17714103,
-        "1951": 19028205,
-        "1961": 24284615,
-        "1971": 32326923,
-        "1972": 34329268,
-        "1981": 44287172,
-        "1998": 69569788,
-        "2017": 109167560,
-        "2023": 126942009,
-        "2026": 133512821
+        "1947": 18900000,
+        "1951": 20651000,
+        "1961": 25488000,
+        "1971": 36509140,
+        "1972": 37844972,
+        "1981": 47632727,
+        "1998": 74426525,
+        "2017": 111993023,
+        "2023": 130052785,
+        "2026": 140147310
       },
       "population_bounds": {
         "1947": [
-          17005539,
-          18422667
+          18144000,
+          19656000
         ],
         "1951": [
-          18742782,
-          19313628
+          20341235,
+          20960765
         ],
         "1961": [
-          23920346,
-          24648884
+          25105680,
+          25870320
         ],
         "1971": [
-          31842019,
-          32811827
+          35961503,
+          37056777
         ],
         "1972": [
-          33814329,
-          34844207
+          37277297,
+          38412647
         ],
         "1981": [
-          43622864,
-          44951480
+          46918236,
+          48347218
         ],
         "1998": [
-          68526241,
-          70613335
+          73310127,
+          75542923
         ],
         "2017": [
-          107530047,
-          110805073
+          110313128,
+          113672918
         ],
         "2023": [
-          125037879,
-          128846139
+          128101993,
+          132003577
         ],
         "2026": [
-          131510129,
-          135515513
+          136643627,
+          143650993
         ]
-      }
+      },
+      "source": "Pakistan Bureau of Statistics (PBS) and Office of the Census Commissioner. *Population and Housing Census of Pakistan (1951, 1961, 1972, 1981, 1998, 2017, and 2023 Final Results): Provincial and Territorial Reports*, Government of Pakistan, [pbs.gov.pk/](https://www.pbs.gov.pk/); National Institute of Population Studies (NIPS), *Population Projections 2023–2050*."
     },
     "ipb_pak_sindh_muhajir": {
       "name": "2. Sindh & Karachi (1947 Muhajir Resettlement Corridor)",
@@ -116,59 +117,60 @@
         "max_lon": 71.08
       },
       "population": {
-        "1947": 7344872,
-        "1951": 7889744,
-        "1961": 10069231,
-        "1971": 13403846,
-        "1972": 14234087,
-        "1981": 18362974,
-        "1998": 28846010,
-        "2017": 45264598,
-        "2023": 52634491,
-        "2026": 55358974
+        "1947": 5450000,
+        "1951": 6048000,
+        "1961": 8367000,
+        "1971": 13495129,
+        "1972": 14155909,
+        "1981": 19028666,
+        "1998": 30439893,
+        "2017": 47854510,
+        "2023": 55696147,
+        "2026": 60086415
       },
       "population_bounds": {
         "1947": [
-          7051077,
-          7638667
+          5232000,
+          5668000
         ],
         "1951": [
-          7771398,
-          8008090
+          5957280,
+          6138720
         ],
         "1961": [
-          9918193,
-          10220269
+          8241495,
+          8492505
         ],
         "1971": [
-          13202788,
-          13604904
+          13292702,
+          13697556
         ],
         "1972": [
-          14020576,
-          14447598
+          13943570,
+          14368248
         ],
         "1981": [
-          18087529,
-          18638419
+          18743236,
+          19314096
         ],
         "1998": [
-          28413320,
-          29278700
+          29983295,
+          30896491
         ],
         "2017": [
-          44585629,
-          45943567
+          47136692,
+          48572328
         ],
         "2023": [
-          51844974,
-          53424008
+          54860705,
+          56531589
         ],
         "2026": [
-          54528589,
-          56189359
+          58584255,
+          61588575
         ]
-      }
+      },
+      "source": "Pakistan Bureau of Statistics (PBS) and Office of the Census Commissioner. *Population and Housing Census of Pakistan (1951, 1961, 1972, 1981, 1998, 2017, and 2023 Final Results): Provincial and Territorial Reports*, Government of Pakistan, [pbs.gov.pk/](https://www.pbs.gov.pk/); National Institute of Population Studies (NIPS), *Population Projections 2023–2050*."
     },
     "ipb_pak_kp_balochistan": {
       "name": "3. Khyber-Pakhtunkhwa, FATA & Balochistan (Afghan Refugee & Western Frontier)",
@@ -186,59 +188,60 @@
         "max_lon": 74.08
       },
       "population": {
-        "1947": 7344872,
-        "1951": 7889744,
-        "1961": 10069231,
-        "1971": 13403846,
-        "1972": 14234087,
-        "1981": 18362974,
-        "1998": 28846010,
-        "2017": 45264598,
-        "2023": 52634491,
-        "2026": 55358974
+        "1947": 6550000,
+        "1951": 7086000,
+        "1961": 8931000,
+        "1971": 12834525,
+        "1972": 13308459,
+        "1981": 17592251,
+        "1998": 27485861,
+        "2017": 47837093,
+        "2023": 55750499,
+        "2026": 60195516
       },
       "population_bounds": {
         "1947": [
-          7051077,
-          7638667
+          6288000,
+          6812000
         ],
         "1951": [
-          7771398,
-          8008090
+          6979710,
+          7192290
         ],
         "1961": [
-          9918193,
-          10220269
+          8797035,
+          9064965
         ],
         "1971": [
-          13202788,
-          13604904
+          12642007,
+          13027043
         ],
         "1972": [
-          14020576,
-          14447598
+          13108832,
+          13508086
         ],
         "1981": [
-          18087529,
-          18638419
+          17328367,
+          17856135
         ],
         "1998": [
-          28413320,
-          29278700
+          27073573,
+          27898149
         ],
         "2017": [
-          44585629,
-          45943567
+          47119537,
+          48554649
         ],
         "2023": [
-          51844974,
-          53424008
+          54914242,
+          56586756
         ],
         "2026": [
-          54528589,
-          56189359
+          58690628,
+          61700404
         ]
-      }
+      },
+      "source": "Pakistan Bureau of Statistics (PBS) and Office of the Census Commissioner. *Population and Housing Census of Pakistan (1951, 1961, 1972, 1981, 1998, 2017, and 2023 Final Results): Provincial and Territorial Reports*, Government of Pakistan, [pbs.gov.pk/](https://www.pbs.gov.pk/); National Institute of Population Studies (NIPS), *Population Projections 2023–2050*."
     },
     "ipb_kashmir_loc_theatre": {
       "name": "4. Kashmir Line-of-Control Theatre (Azad Kashmir, Gilgit-Baltistan & J&K Border)",
@@ -256,59 +259,60 @@
         "max_lon": 77
       },
       "population": {
-        "1947": 1296154,
-        "1951": 1392308,
-        "1961": 1776923,
-        "1971": 2365385,
-        "1972": 2511898,
-        "1981": 3240525,
-        "1998": 5090472,
-        "2017": 7987870,
-        "2023": 9288440,
-        "2026": 9769231
+        "1947": 1055000,
+        "1951": 1138000,
+        "1961": 1373000,
+        "1971": 1923099,
+        "1972": 1989000,
+        "1981": 2557000,
+        "1998": 3842847,
+        "2017": 5538291,
+        "2023": 6042516,
+        "2026": 6313698
       },
       "population_bounds": {
         "1947": [
-          1244308,
-          1348000
+          1012800,
+          1097200
         ],
         "1951": [
-          1371423,
-          1413193
+          1120930,
+          1155070
         ],
         "1961": [
-          1750269,
-          1803577
+          1352405,
+          1393595
         ],
         "1971": [
-          2329904,
-          2400866
+          1894253,
+          1951945
         ],
         "1972": [
-          2474220,
-          2549576
+          1959165,
+          2018835
         ],
         "1981": [
-          3191917,
-          3289133
+          2518645,
+          2595355
         ],
         "1998": [
-          5014115,
-          5166829
+          3785204,
+          3900490
         ],
         "2017": [
-          7868052,
-          8107688
+          5455217,
+          5621365
         ],
         "2023": [
-          9149113,
-          9427767
+          5951878,
+          6133154
         ],
         "2026": [
-          9622693,
-          9915769
+          6155856,
+          6471540
         ]
-      }
+      },
+      "source": "Pakistan Bureau of Statistics (PBS) and Office of the Census Commissioner. *Population and Housing Census of Pakistan (1951, 1961, 1972, 1981, 1998, 2017, and 2023 Final Results): Provincial and Territorial Reports*, Government of Pakistan, [pbs.gov.pk/](https://www.pbs.gov.pk/); National Institute of Population Studies (NIPS), *Population Projections 2023–2050*."
     },
     "ipb_east_pakistan_1971": {
       "name": "5. East Pakistan / 1971 Bangladesh Liberation War Theatre (1947-1971 Bridge)",
@@ -326,10 +330,10 @@
         "max_lon": 92.67
       },
       "population": {
-        "1947": 41500000,
-        "1951": 42062610,
-        "1961": 50840235,
-        "1971": 67500000,
+        "1947": 39500000,
+        "1951": 41549000,
+        "1961": 50840300,
+        "1971": 66074273,
         "1972": 0,
         "1981": 0,
         "1998": 0,
@@ -339,20 +343,20 @@
       },
       "population_bounds": {
         "1947": [
-          40255000,
-          42745000
+          37920000,
+          41080000
         ],
         "1951": [
-          40800732,
-          43324488
+          40925765,
+          42172235
         ],
         "1961": [
-          49315028,
-          52365442
+          50077696,
+          51602904
         ],
         "1971": [
-          65475000,
-          69525000
+          65083159,
+          67065387
         ],
         "1972": [
           0,
@@ -378,7 +382,9 @@
           0,
           0
         ]
-      }
+      },
+      "source": "Office of the Census Commissioner, Pakistan. *Census of Pakistan, 1951 & 1961: East Bengal / East Pakistan*; Bangladesh Bureau of Statistics (BBS), *1974 Population Census of Bangladesh*, [bbs.gov.bd/](https://www.bbs.gov.bd/)."
     }
-  }
+  },
+  "source": "Pakistan Bureau of Statistics (PBS) and Office of the Census Commissioner. *Population and Housing Census of Pakistan (1951, 1961, 1972, 1981, 1998, 2017, and 2023 Final Results): Provincial and Territorial Reports*, Government of Pakistan, [pbs.gov.pk/](https://www.pbs.gov.pk/); National Institute of Population Studies (NIPS), *Population Projections 2023–2050*. Office of the Census Commissioner, Pakistan. *Census of Pakistan, 1951 & 1961: East Bengal / East Pakistan*; Bangladesh Bureau of Statistics (BBS), *1974 Population Census of Bangladesh*, [bbs.gov.bd/](https://www.bbs.gov.bd/)."
 }
